@@ -15,6 +15,10 @@
     #quiz-container{display:none;}
     .question{border:1px solid #333;padding:15px;margin-bottom:20px;border-radius:5px;background:#1e1e1e;}
     .question h3{margin:0 0 10px;}
+.solution mjx-container[display="true"], #scoreTable mjx-container[display="true"], .option-item mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:4px 0;}
+.option-item mjx-container[display="true"]{text-align:left;margin:0.3em 0 0;}
+.quiz-option-text{flex:1;min-width:0;}
+@media (max-width:360px){.question{padding-inline:11px}.question .solution{padding-inline:8px}.question mjx-container[display="true"]{font-size:90% !important;}}
     .option-item { display: flex; align-items: center; gap: 8px; margin: 6px 0; padding: 6px 8px; border-radius: 4px; background: #2a2a2a; color: #ccc; cursor: pointer; }
     .option-item input[type="radio"] { margin: 0; }
     .submit-button,.toggle-button,.dontknow-button{margin-top:10px;padding:6px 12px;background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer;margin-right:5px;}
@@ -423,55 +427,55 @@ const Q = [
       "Potential difference"
     ],
     "correct": "A",
-    "solution": "Q = It, with amperes times seconds giving coulombs."
+    "solution": "\\(Q = It\\), with amperes times seconds giving coulombs."
   },
   {
     "id": "q2",
-    "text": "A current of 2.0 A passes for 30 s. What charge passes?",
+    "text": "A current of \\(2.0 \\,\\mathrm{A}\\) passes for \\(30 \\,\\mathrm{s}\\). What charge passes?",
     "options": [
-      "32 C",
-      "60 C",
-      "2.0 C",
-      "15 C"
+      "\\(32 \\,\\mathrm{C}\\)",
+      "\\(60 \\,\\mathrm{C}\\)",
+      "\\(2.0 \\,\\mathrm{C}\\)",
+      "\\(15 \\,\\mathrm{C}\\)"
     ],
     "correct": "B",
-    "solution": "Q = 2.0 × 30 = 60 C."
+    "solution": "\\[Q=It=(2.0\\,\\mathrm A)(30\\,\\mathrm s)=60\\,\\mathrm C\\]"
   },
   {
     "id": "q3",
-    "text": "A current of 0.50 A flows for 2 minutes. How much charge passes?",
+    "text": "A current of \\(0.50 \\,\\mathrm{A}\\) flows for \\(2\\) minutes. How much charge passes?",
     "options": [
-      "30 C",
-      "120 C",
-      "60 C",
-      "1 C"
+      "\\(30 \\,\\mathrm{C}\\)",
+      "\\(120 \\,\\mathrm{C}\\)",
+      "\\(60 \\,\\mathrm{C}\\)",
+      "\\(1 \\,\\mathrm{C}\\)"
     ],
     "correct": "C",
-    "solution": "Two minutes equals 120 s, so Q = 0.50 × 120 = 60 C."
+    "solution": "Convert the time first. \\(2\\,\\mathrm{min}=120\\,\\mathrm s\\). \\[Q=It=(0.50\\,\\mathrm A)(120\\,\\mathrm s)=60\\,\\mathrm C\\]"
   },
   {
     "id": "q4",
     "text": "What charge is carried by one mole of electrons, in magnitude and rounded to three significant figures?",
     "options": [
-      "9.65 × 10⁴ C",
-      "9.65 × 10³ C",
-      "1.60 × 10⁻¹⁹ C",
-      "6.02 × 10²³ C"
+      "\\(9.65 \\times 10^{4} \\,\\mathrm{C}\\)",
+      "\\(9.65 \\times 10^{3} \\,\\mathrm{C}\\)",
+      "\\(1.60 \\times 10^{-19} \\,\\mathrm{C}\\)",
+      "\\(6.02 \\times 10^{23} \\,\\mathrm{C}\\)"
     ],
     "correct": "A",
-    "solution": "One Faraday is about 96,500 coulombs per mole of electrons."
+    "solution": "The Faraday constant is the charge per mole of electrons. \\[F\\approx9.65\\times10^4\\,\\mathrm{C\\,mol^{-1}}\\]"
   },
   {
     "id": "q5",
-    "text": "How many moles of electrons correspond to 193,000 C? Use F = 96,500 C mol⁻¹.",
+    "text": "How many moles of electrons correspond to \\(193{,}000 \\,\\mathrm{C}\\)? Use \\(F = 96{,}500 \\,\\mathrm{C\\,mol^{-1}}\\).",
     "options": [
-      "0.500 mol",
-      "2.00 mol",
-      "1.00 mol",
-      "4.00 mol"
+      "\\(0.500 \\,\\mathrm{mol}\\)",
+      "\\(2.00 \\,\\mathrm{mol}\\)",
+      "\\(1.00 \\,\\mathrm{mol}\\)",
+      "\\(4.00 \\,\\mathrm{mol}\\)"
     ],
     "correct": "B",
-    "solution": "Amount of electrons = Q/F = 193,000/96,500 = 2.00 mol."
+    "solution": "\\[\\begin{aligned}n(\\mathrm{e^-})&=\\frac{Q}{F} \\\\ &=\\frac{193{,}000}{96{,}500} \\\\ &=2.00\\,\\mathrm{mol}\\end{aligned}\\]"
   },
   {
     "id": "q6",
@@ -487,7 +491,7 @@ const Q = [
   },
   {
     "id": "q7",
-    "text": "In m = ZQ, what does Z stand for?",
+    "text": "In \\(m = ZQ\\), what does \\(Z\\) stand for?",
     "options": [
       "Atomic number of the electrode",
       "Standard reduction potential",
@@ -495,19 +499,19 @@ const Q = [
       "Electrochemical equivalent"
     ],
     "correct": "D",
-    "solution": "Z is the deposited mass per unit charge for the specified reaction."
+    "solution": "\\(Z\\) is the deposited mass per unit charge for the specified reaction."
   },
   {
     "id": "q8",
     "text": "Which unit can express electrochemical equivalent if mass is measured in grams?",
     "options": [
-      "C g⁻¹",
-      "g C⁻¹",
-      "A s⁻¹",
-      "g mol⁻¹"
+      "\\(\\mathrm{C\\,g^{-1}}\\)",
+      "\\(\\mathrm{g\\,C^{-1}}\\)",
+      "\\(\\mathrm{A\\,s^{-1}}\\)",
+      "\\(\\mathrm{g\\,mol^{-1}}\\)"
     ],
     "correct": "B",
-    "solution": "Z = m/Q, so it can be measured as grams per coulomb."
+    "solution": "\\(Z=\\frac{m}{Q}\\), so it can be measured as grams per coulomb."
   },
   {
     "id": "q9",
@@ -535,123 +539,123 @@ const Q = [
   },
   {
     "id": "q11",
-    "text": "For metal ions Mⁿ⁺ reduced to M, what is the equivalent mass in terms of molar mass M<sub>m</sub> and electron number n?",
+    "text": "For metal ions \\(\\mathrm{M^{n+}}\\) reduced to \\(M\\), what is the equivalent mass in terms of molar mass \\(M_{\\mathrm{m}}\\) and electron number \\(n\\)?",
     "options": [
-      "nM<sub>m</sub>",
-      "n/M<sub>m</sub>",
-      "M<sub>m</sub> + n",
-      "M<sub>m</sub>/n"
+      "\\(nM_{\\mathrm m}\\)",
+      "\\(\\frac{n}{M_{\\mathrm{m}}}\\)",
+      "\\(M_{\\mathrm{m}} + n\\)",
+      "\\(\\frac{M_{\\mathrm{m}}}{n}\\)"
     ],
     "correct": "D",
-    "solution": "One mole of metal requires n moles of electrons."
+    "solution": "One mole of metal requires \\(n\\) moles of electrons."
   },
   {
     "id": "q12",
-    "text": "What is the equivalent mass of Al in the reduction of Al³⁺? Use M(Al) = 27 g mol⁻¹.",
+    "text": "What is the equivalent mass of \\(\\mathrm{Al}\\) in the reduction of \\(\\mathrm{Al^{3+}}\\)? Use \\(M ( \\mathrm{Al} ) = 27 \\,\\mathrm{g\\,mol^{-1}}\\).",
     "options": [
-      "27 g equiv⁻¹",
-      "3 g equiv⁻¹",
-      "81 g equiv⁻¹",
-      "9 g equiv⁻¹"
+      "\\(27 \\,\\mathrm{g\\,equiv^{-1}}\\)",
+      "\\(3 \\,\\mathrm{g\\,equiv^{-1}}\\)",
+      "\\(81 \\,\\mathrm{g\\,equiv^{-1}}\\)",
+      "\\(9 \\,\\mathrm{g\\,equiv^{-1}}\\)"
     ],
     "correct": "D",
-    "solution": "Al³⁺ requires three electrons, so 27/3 = 9 g per equivalent."
+    "solution": "Three electrons are needed per aluminium ion. \\[\\begin{aligned}M_{\\mathrm{eq}}&=\\frac{M_{\\mathrm m}}{n} \\\\ &=\\frac{27}{3} \\\\ &=9\\,\\mathrm{g\\,equiv^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q13",
-    "text": "Which ion requires the most electrons per atom deposited among Ag⁺, Cu²⁺ and Al³⁺?",
+    "text": "Which ion requires the most electrons per atom deposited among \\(\\mathrm{Ag^{+}}\\), \\(\\mathrm{Cu^{2+}}\\) and \\(\\mathrm{Al^{3+}}\\)?",
     "options": [
-      "Ag⁺",
+      "\\(\\mathrm{Ag^{+}}\\)",
       "All require the same number",
-      "Cu²⁺",
-      "Al³⁺"
+      "\\(\\mathrm{Cu^{2+}}\\)",
+      "\\(\\mathrm{Al^{3+}}\\)"
     ],
     "correct": "D",
     "solution": "The ions require three, two, and one electrons respectively to form the neutral metals."
   },
   {
     "id": "q14",
-    "text": "How many faradays are needed to deposit 1 mol of Cu from Cu²⁺ at 100% current efficiency?",
+    "text": "How many faradays are needed to deposit \\(1 \\,\\mathrm{mol}\\) of \\(\\mathrm{Cu}\\) from \\(\\mathrm{Cu^{2+}}\\) at \\(100 \\%\\) current efficiency?",
     "options": [
-      "1 F",
-      "2 F",
-      "4 F",
-      "0.5 F"
+      "\\(1 \\,\\mathrm{F}\\)",
+      "\\(2 \\,\\mathrm{F}\\)",
+      "\\(4 \\,\\mathrm{F}\\)",
+      "\\(0.5 \\,\\mathrm{F}\\)"
     ],
     "correct": "B",
-    "solution": "Cu²⁺ + 2e⁻ → Cu requires two moles of electrons per mole of copper."
+    "solution": "One mole of copper needs two moles of electrons, or two faradays. \\[\\begin{aligned}&\\mathrm{Cu^{2+}}+2\\mathrm{e^-}\\longrightarrow\\mathrm{Cu} \\\\ &n(\\mathrm{e^-})=2\\,\\mathrm{mol}\\end{aligned}\\]"
   },
   {
     "id": "q15",
-    "text": "At 100% current efficiency, how many moles of Ag deposit from Ag⁺ when 1 F passes?",
+    "text": "At \\(100 \\%\\) current efficiency, how many moles of \\(\\mathrm{Ag}\\) deposit from \\(\\mathrm{Ag^{+}}\\) when \\(1 \\,\\mathrm{F}\\) passes?",
     "options": [
-      "1.0 mol",
-      "2.0 mol",
-      "3.0 mol",
-      "0.50 mol"
+      "\\(1.0 \\,\\mathrm{mol}\\)",
+      "\\(2.0 \\,\\mathrm{mol}\\)",
+      "\\(3.0 \\,\\mathrm{mol}\\)",
+      "\\(0.50 \\,\\mathrm{mol}\\)"
     ],
     "correct": "A",
-    "solution": "One electron reduces one Ag⁺ to one atom of silver."
+    "solution": "\\[\\begin{aligned}&\\mathrm{Ag^+}+\\mathrm{e^-}\\longrightarrow\\mathrm{Ag} \\\\ &n(\\mathrm{Ag})=1.0\\,\\mathrm{mol}\\end{aligned}\\]"
   },
   {
     "id": "q16",
-    "text": "At 100% current efficiency, how many moles of Al are deposited from Al³⁺ by 1 F?",
+    "text": "At \\(100 \\%\\) current efficiency, how many moles of \\(\\mathrm{Al}\\) are deposited from \\(\\mathrm{Al^{3+}}\\) by \\(1 \\,\\mathrm{F}\\)?",
     "options": [
-      "3 mol",
-      "2 mol",
-      "1/3 mol",
-      "1 mol"
+      "\\(3 \\,\\mathrm{mol}\\)",
+      "\\(2 \\,\\mathrm{mol}\\)",
+      "\\(\\frac{1}{3}\\,\\mathrm{mol}\\)",
+      "\\(1 \\,\\mathrm{mol}\\)"
     ],
     "correct": "C",
-    "solution": "One mole of electrons can reduce one-third of a mole of Al³⁺."
+    "solution": "Each aluminium ion requires three electrons. \\[\\begin{aligned}n(\\mathrm{Al})&=\\frac{n(\\mathrm{e^-})}{3} \\\\ &=\\frac{1}{3}\\,\\mathrm{mol}\\end{aligned}\\]"
   },
   {
     "id": "q17",
-    "text": "What mass of Cu deposits from Cu²⁺ when 1 F passes at 100% efficiency? Use M(Cu) = 63.5 g mol⁻¹.",
+    "text": "What mass of \\(\\mathrm{Cu}\\) deposits from \\(\\mathrm{Cu^{2+}}\\) when \\(1 \\,\\mathrm{F}\\) passes at \\(100 \\%\\) efficiency? Use \\(M ( \\mathrm{Cu} ) = 63.5 \\,\\mathrm{g\\,mol^{-1}}\\).",
     "options": [
-      "127 g",
-      "31.75 g",
-      "15.875 g",
-      "63.5 g"
+      "\\(127 \\,\\mathrm{g}\\)",
+      "\\(31.75 \\,\\mathrm{g}\\)",
+      "\\(15.875 \\,\\mathrm{g}\\)",
+      "\\(63.5 \\,\\mathrm{g}\\)"
     ],
     "correct": "B",
-    "solution": "One faraday deposits half a mole of Cu, giving 63.5/2 = 31.75 g."
+    "solution": "One faraday deposits half a mole of copper from copper(II) ions. \\[m=\\frac{1}{2}(63.5\\,\\mathrm g)=31.75\\,\\mathrm g\\]"
   },
   {
     "id": "q18",
-    "text": "Which expression gives deposited mass m at 100% current efficiency for an ion requiring n electrons?",
+    "text": "Which expression gives deposited mass m at \\(100 \\%\\) current efficiency for an ion requiring \\(n\\) electrons?",
     "options": [
-      "m = M<sub>m</sub>It/(nF)",
-      "m = nFIt/M<sub>m</sub>",
-      "m = (I + t)M<sub>m</sub>/F",
-      "m = nM<sub>m</sub>F/(It)"
+      "\\(m=\\frac{M_{\\mathrm m}It}{nF}\\)",
+      "\\(m=\\frac{nFIt}{M_{\\mathrm m}}\\)",
+      "\\(m=\\frac{(I+t)M_{\\mathrm m}}{F}\\)",
+      "\\(m=\\frac{nM_{\\mathrm m}F}{It}\\)"
     ],
     "correct": "A",
-    "solution": "Divide charge by nF to find moles of metal, then multiply by its molar mass."
+    "solution": "Divide charge by \\(nF\\) to find moles of metal, then multiply by its molar mass."
   },
   {
     "id": "q19",
-    "text": "At 100% efficiency, what charge deposits 0.10 mol of Ag from Ag⁺? Use F = 96,500 C mol⁻¹.",
+    "text": "At \\(100 \\%\\) efficiency, what charge deposits \\(0.10 \\,\\mathrm{mol}\\) of \\(\\mathrm{Ag}\\) from \\(\\mathrm{Ag^{+}}\\)? Use \\(F = 96{,}500 \\,\\mathrm{C\\,mol^{-1}}\\).",
     "options": [
-      "965 C",
-      "96,500 C",
-      "9,650 C",
-      "193,000 C"
+      "\\(965 \\,\\mathrm{C}\\)",
+      "\\(96{,}500 \\,\\mathrm{C}\\)",
+      "\\(9{,}650 \\,\\mathrm{C}\\)",
+      "\\(193{,}000 \\,\\mathrm{C}\\)"
     ],
     "correct": "C",
-    "solution": "The required charge is 0.10 × 1 × 96,500 = 9,650 C."
+    "solution": "\\[Q=(0.10)(1)(96{,}500)=9{,}650\\,\\mathrm C\\]"
   },
   {
     "id": "q20",
-    "text": "How much time is needed to pass 600 C at a current of 2 A?",
+    "text": "How much time is needed to pass \\(600 \\,\\mathrm{C}\\) at a current of \\(2 \\,\\mathrm{A}\\)?",
     "options": [
-      "60 s",
-      "602 s",
-      "300 s",
-      "1200 s"
+      "\\(60 \\,\\mathrm{s}\\)",
+      "\\(602 \\,\\mathrm{s}\\)",
+      "\\(300 \\,\\mathrm{s}\\)",
+      "\\(1200 \\,\\mathrm{s}\\)"
     ],
     "correct": "C",
-    "solution": "t = Q/I = 600/2 = 300 s."
+    "solution": "\\[\\begin{aligned}t&=\\frac{Q}{I} \\\\ &=\\frac{600\\,\\mathrm C}{2\\,\\mathrm A} \\\\ &=300\\,\\mathrm s\\end{aligned}\\]"
   }
 ];
 
@@ -670,7 +674,7 @@ function startQuiz() {
   document.getElementById('name-container').style.display = 'none';
   document.getElementById('quiz-container').style.display = 'block';
   buildQuestions();
-  window.MathJax?.typesetPromise?.();
+  window.MathJax?.typesetPromise?.([document.getElementById('questions-container')]);
   startTimer();
 }
 
@@ -743,7 +747,7 @@ if (q.type === "fill") {
     const optionsHTML = entries.map(([letter, opt]) => {
       return `<label class="option-item" for="${q.id}-${letter}">
                 <input type="radio" id="${q.id}-${letter}" name="${q.id}" value="${letter}" onchange="enableSubmit('${q.id}')">
-                ${letter}. ${opt}
+                <span class="quiz-option-text">${letter}. ${opt}</span>
               </label>`;
     }).join('');
 
@@ -780,7 +784,7 @@ if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.leng
     `);
   });
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+
 }
 
 
@@ -850,8 +854,6 @@ const correct = getCorrectLetter(q);
   const btnSol = document.getElementById(`btn-sol-${q.id}`);
   if (btnSol) btnSol.style.display = "none";
 
-  // re-typeset MathJax for solution if it contains LaTeX
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
 }
 
 
@@ -1000,7 +1002,7 @@ if (chosen === null || chosen === "") {
   document.getElementById('printScoreBtn').style.display = 'inline-block';
   document.getElementById('shareWhatsappBtn').style.display = 'inline-block';
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+  window.MathJax?.typesetPromise?.([document.getElementById('scorecard')]);
 }
 
 

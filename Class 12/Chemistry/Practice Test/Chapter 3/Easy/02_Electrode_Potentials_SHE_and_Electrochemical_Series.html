@@ -15,6 +15,10 @@
     #quiz-container{display:none;}
     .question{border:1px solid #333;padding:15px;margin-bottom:20px;border-radius:5px;background:#1e1e1e;}
     .question h3{margin:0 0 10px;}
+.solution mjx-container[display="true"], #scoreTable mjx-container[display="true"], .option-item mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:4px 0;}
+.option-item mjx-container[display="true"]{text-align:left;margin:0.3em 0 0;}
+.quiz-option-text{flex:1;min-width:0;}
+@media (max-width:360px){.question{padding-inline:11px}.question .solution{padding-inline:8px}.question mjx-container[display="true"]{font-size:90% !important;}}
     .option-item { display: flex; align-items: center; gap: 8px; margin: 6px 0; padding: 6px 8px; border-radius: 4px; background: #2a2a2a; color: #ccc; cursor: pointer; }
     .option-item input[type="radio"] { margin: 0; }
     .submit-button,.toggle-button,.dontknow-button{margin-top:10px;padding:6px 12px;background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer;margin-right:5px;}
@@ -417,10 +421,10 @@ const Q = [
     "id": "q1",
     "text": "Which value is assigned to the standard hydrogen electrode potential?",
     "options": [
-      "−1.00 V",
-      "+0.0591 V",
-      "+1.00 V",
-      "0.00 V"
+      "\\(- 1.00 \\,\\mathrm{V}\\)",
+      "\\(+ 0.0591 \\,\\mathrm{V}\\)",
+      "\\(+ 1.00 \\,\\mathrm{V}\\)",
+      "\\(0.00 \\,\\mathrm{V}\\)"
     ],
     "correct": "D",
     "solution": "The standard hydrogen electrode defines the zero of the reference scale."
@@ -459,40 +463,40 @@ const Q = [
       "Calcium"
     ],
     "correct": "B",
-    "solution": "Platinized platinum is conductive and catalyses the H⁺/H₂ equilibrium."
+    "solution": "Platinized platinum is conductive and catalyses the \\(\\mathrm{H^+/H_2}\\) equilibrium."
   },
   {
     "id": "q5",
-    "text": "What is the standard pressure of H₂ at the SHE?",
+    "text": "What is the standard pressure of \\(\\mathrm{H_{2}}\\) at the SHE?",
     "options": [
-      "10 bar",
-      "100 bar",
-      "0.01 bar",
-      "1 bar"
+      "\\(10 \\,\\mathrm{bar}\\)",
+      "\\(100 \\,\\mathrm{bar}\\)",
+      "\\(0.01 \\,\\mathrm{bar}\\)",
+      "\\(1 \\,\\mathrm{bar}\\)"
     ],
     "correct": "D",
-    "solution": "The standard state of the hydrogen gas is 1 bar."
+    "solution": "The standard state of the hydrogen gas is \\(1 \\,\\mathrm{bar}\\)."
   },
   {
     "id": "q6",
     "text": "The SHE uses a solution with which standard hydrogen-ion activity?",
     "options": [
-      "14",
-      "1",
-      "0",
-      "7"
+      "\\(14\\)",
+      "\\(1\\)",
+      "\\(0\\)",
+      "\\(7\\)"
     ],
     "correct": "B",
-    "solution": "Unit H⁺ activity corresponds to the standard state."
+    "solution": "Unit \\(\\mathrm{H^{+}}\\) activity corresponds to the standard state."
   },
   {
     "id": "q7",
     "text": "Which equation is the reduction half-reaction of the SHE?",
     "options": [
-      "2H⁺ + 2e⁻ → H₂",
-      "H₂ → 2H⁺ + 2e⁻",
-      "H⁺ + OH⁻ → H₂O",
-      "2H₂ + O₂ → 2H₂O"
+      "\\(2 \\mathrm{H^{+}} + 2 \\mathrm{e^-} \\longrightarrow \\mathrm{H_{2}}\\)",
+      "\\(\\mathrm{H_{2}} \\longrightarrow 2 \\mathrm{H^{+}} + 2 \\mathrm{e^-}\\)",
+      "\\(\\mathrm{H^{+}} + \\mathrm{OH^{-}} \\longrightarrow \\mathrm{H_{2}O}\\)",
+      "\\(2 \\mathrm{H_{2}} + \\mathrm{O_{2}} \\longrightarrow 2 \\mathrm{H_{2}O}\\)"
     ],
     "correct": "A",
     "solution": "Hydrogen ions gain electrons to produce hydrogen gas."
@@ -513,45 +517,45 @@ const Q = [
     "id": "q9",
     "text": "If both tabulated potentials are reduction potentials, how is standard cell voltage calculated?",
     "options": [
-      "E°<sub>cathode</sub> − E°<sub>anode</sub>",
-      "E°<sub>anode</sub> − E°<sub>cathode</sub>",
-      "E°<sub>cathode</sub> × E°<sub>anode</sub>",
-      "E°<sub>anode</sub> ÷ E°<sub>cathode</sub>"
+      "\\(E^{\\circ}_{\\mathrm{cathode}} - E^{\\circ}_{\\mathrm{anode}}\\)",
+      "\\(E^{\\circ}_{\\mathrm{anode}} - E^{\\circ}_{\\mathrm{cathode}}\\)",
+      "\\(E^{\\circ}_{\\mathrm{cathode}} \\times E^{\\circ}_{\\mathrm{anode}}\\)",
+      "\\(E^{\\circ}_{\\mathrm{anode}} \\div E^{\\circ}_{\\mathrm{cathode}}\\)"
     ],
     "correct": "A",
     "solution": "Subtract the anode reduction potential from the cathode reduction potential."
   },
   {
     "id": "q10",
-    "text": "Given E°(Cu²⁺/Cu) = +0.34 V and E°(Zn²⁺/Zn) = −0.76 V, what is E° for a Daniell cell?",
+    "text": "Given \\(E^{\\circ} ( \\mathrm{Cu^{2+}} / \\mathrm{Cu} ) = + 0.34 \\,\\mathrm{V}\\) and \\(E^{\\circ} ( \\mathrm{Zn^{2+}} / \\mathrm{Zn} ) = - 0.76 \\,\\mathrm{V}\\), what is \\(E^{\\circ}\\) for a Daniell cell?",
     "options": [
-      "+1.10 V",
-      "−1.10 V",
-      "+0.42 V",
-      "−0.42 V"
+      "\\(+ 1.10 \\,\\mathrm{V}\\)",
+      "\\(- 1.10 \\,\\mathrm{V}\\)",
+      "\\(+ 0.42 \\,\\mathrm{V}\\)",
+      "\\(- 0.42 \\,\\mathrm{V}\\)"
     ],
     "correct": "A",
-    "solution": "E° = 0.34 − (−0.76) = 1.10 V."
+    "solution": "\\[\\begin{aligned}E_{\\mathrm{cell}}^\\circ&=E_{\\mathrm{cathode}}^\\circ-E_{\\mathrm{anode}}^\\circ \\\\ &=0.34-(-0.76) \\\\ &=1.10\\,\\mathrm V\\end{aligned}\\]"
   },
   {
     "id": "q11",
-    "text": "Which of these couples has the greater tendency to be reduced under standard conditions, Ag⁺/Ag (+0.80 V) or Cu²⁺/Cu (+0.34 V)?",
+    "text": "Which of these couples has the greater tendency to be reduced under standard conditions, \\(\\mathrm{Ag^{+}} / \\mathrm{Ag} ( + 0.80 \\,\\mathrm{V} )\\) or \\(\\mathrm{Cu^{2+}} / \\mathrm{Cu} ( + 0.34 \\,\\mathrm{V} )\\)?",
     "options": [
-      "Cu²⁺/Cu",
+      "\\(\\mathrm{Cu^{2+}} / \\mathrm{Cu}\\)",
       "Both have identical tendencies",
       "Neither couple can be reduced",
-      "Ag⁺/Ag"
+      "\\(\\mathrm{Ag^{+}} / \\mathrm{Ag}\\)"
     ],
     "correct": "D",
     "solution": "The more positive standard reduction potential favours reduction."
   },
   {
     "id": "q12",
-    "text": "Which couple acts as the anode when Ag⁺/Ag (+0.80 V) and Cu²⁺/Cu (+0.34 V) form a spontaneous cell?",
+    "text": "Which couple acts as the anode when \\(\\mathrm{Ag^{+}} / \\mathrm{Ag} ( + 0.80 \\,\\mathrm{V} )\\) and \\(\\mathrm{Cu^{2+}} / \\mathrm{Cu} ( + 0.34 \\,\\mathrm{V} )\\) form a spontaneous cell?",
     "options": [
-      "Cu²⁺/Cu",
+      "\\(\\mathrm{Cu^{2+}} / \\mathrm{Cu}\\)",
       "Both couples act as cathodes",
-      "Ag⁺/Ag",
+      "\\(\\mathrm{Ag^{+}} / \\mathrm{Ag}\\)",
       "Neither electrode undergoes oxidation"
     ],
     "correct": "A",
@@ -559,19 +563,19 @@ const Q = [
   },
   {
     "id": "q13",
-    "text": "What is E° for the spontaneous Cu/Ag cell if the reduction potentials are +0.34 V for Cu²⁺/Cu and +0.80 V for Ag⁺/Ag?",
+    "text": "What is \\(E^{\\circ}\\) for the spontaneous \\(\\mathrm{Cu} / \\mathrm{Ag}\\) cell if the reduction potentials are \\(+ 0.34 \\,\\mathrm{V}\\) for \\(\\mathrm{Cu^{2+}} / \\mathrm{Cu}\\) and \\(+ 0.80 \\,\\mathrm{V}\\) for \\(\\mathrm{Ag^{+}} / \\mathrm{Ag}\\)?",
     "options": [
-      "−1.14 V",
-      "−0.46 V",
-      "+0.46 V",
-      "+1.14 V"
+      "\\(- 1.14 \\,\\mathrm{V}\\)",
+      "\\(- 0.46 \\,\\mathrm{V}\\)",
+      "\\(+ 0.46 \\,\\mathrm{V}\\)",
+      "\\(+ 1.14 \\,\\mathrm{V}\\)"
     ],
     "correct": "C",
-    "solution": "E° = 0.80 − 0.34 = 0.46 V."
+    "solution": "\\[E_{\\mathrm{cell}}^\\circ=0.80-0.34=0.46\\,\\mathrm V\\]"
   },
   {
     "id": "q14",
-    "text": "What happens to the value of a half-cell potential when its reaction is multiplied by 2?",
+    "text": "What happens to the value of a half-cell potential when its reaction is multiplied by \\(2\\)?",
     "options": [
       "It becomes half",
       "Its sign always reverses",
@@ -583,12 +587,12 @@ const Q = [
   },
   {
     "id": "q15",
-    "text": "If a reduction potential is +0.34 V, what is the potential for the exact reverse oxidation under the same conditions?",
+    "text": "If a reduction potential is \\(+ 0.34 \\,\\mathrm{V}\\), what is the potential for the exact reverse oxidation under the same conditions?",
     "options": [
-      "+0.68 V",
-      "−0.34 V",
-      "+0.34 V",
-      "0 V"
+      "\\(+ 0.68 \\,\\mathrm{V}\\)",
+      "\\(- 0.34 \\,\\mathrm{V}\\)",
+      "\\(+ 0.34 \\,\\mathrm{V}\\)",
+      "\\(0 \\,\\mathrm{V}\\)"
     ],
     "correct": "B",
     "solution": "Reversing a half-reaction reverses the sign of its potential."
@@ -607,7 +611,7 @@ const Q = [
   },
   {
     "id": "q17",
-    "text": "Zn²⁺/Zn has E° = −0.76 V. Paired with the SHE under standard conditions, which electrode is the cathode?",
+    "text": "\\(\\mathrm{Zn^{2+}} / \\mathrm{Zn}\\) has \\(E^{\\circ} = - 0.76 \\,\\mathrm{V}\\). Paired with the SHE under standard conditions, which electrode is the cathode?",
     "options": [
       "The zinc electrode",
       "Both electrodes",
@@ -615,15 +619,15 @@ const Q = [
       "The SHE"
     ],
     "correct": "D",
-    "solution": "The SHE has the higher reduction potential, 0.00 V."
+    "solution": "The SHE has the higher reduction potential, \\(0.00 \\,\\mathrm{V}\\)."
   },
   {
     "id": "q18",
-    "text": "Which is the stronger reducing metal under standard conditions, Zn or Cu, given E°(Zn²⁺/Zn) = −0.76 V and E°(Cu²⁺/Cu) = +0.34 V?",
+    "text": "Which is the stronger reducing metal under standard conditions, \\(\\mathrm{Zn}\\) or \\(\\mathrm{Cu}\\), given \\(E^{\\circ} ( \\mathrm{Zn^{2+}} / \\mathrm{Zn} ) = - 0.76 \\,\\mathrm{V}\\) and \\(E^{\\circ} ( \\mathrm{Cu^{2+}} / \\mathrm{Cu} ) = + 0.34 \\,\\mathrm{V}\\)?",
     "options": [
-      "Zn",
+      "\\(\\mathrm{Zn}\\)",
       "Neither metal can act as a reducing agent",
-      "Cu",
+      "\\(\\mathrm{Cu}\\)",
       "Both are equally strong"
     ],
     "correct": "A",
@@ -631,15 +635,15 @@ const Q = [
   },
   {
     "id": "q19",
-    "text": "Which metal can reduce Cu²⁺ to Cu under standard conditions if E°(Mg²⁺/Mg) = −2.37 V and E°(Cu²⁺/Cu) = +0.34 V?",
+    "text": "Which metal can reduce \\(\\mathrm{Cu^{2+}}\\) to \\(\\mathrm{Cu}\\) under standard conditions if \\(E^{\\circ} ( \\mathrm{Mg^{2+}} / \\mathrm{Mg} ) = - 2.37 \\,\\mathrm{V}\\) and \\(E^{\\circ} ( \\mathrm{Cu^{2+}} / \\mathrm{Cu} ) = + 0.34 \\,\\mathrm{V}\\)?",
     "options": [
       "Neither",
-      "Mg",
+      "\\(\\mathrm{Mg}\\)",
       "Both equally",
-      "Cu reacting with its own Cu²⁺ couple to give net reaction"
+      "\\(\\mathrm{Cu}\\) reacting with its own \\(\\mathrm{Cu^{2+}}\\) couple to give net reaction"
     ],
     "correct": "B",
-    "solution": "The Mg/Cu cell voltage is positive for oxidation of Mg and reduction of Cu²⁺."
+    "solution": "The \\(\\mathrm{Mg} / \\mathrm{Cu}\\) cell voltage is positive for oxidation of \\(\\mathrm{Mg}\\) and reduction of \\(\\mathrm{Cu^{2+}}\\)."
   },
   {
     "id": "q20",
@@ -670,7 +674,7 @@ function startQuiz() {
   document.getElementById('name-container').style.display = 'none';
   document.getElementById('quiz-container').style.display = 'block';
   buildQuestions();
-  window.MathJax?.typesetPromise?.();
+  window.MathJax?.typesetPromise?.([document.getElementById('questions-container')]);
   startTimer();
 }
 
@@ -743,7 +747,7 @@ if (q.type === "fill") {
     const optionsHTML = entries.map(([letter, opt]) => {
       return `<label class="option-item" for="${q.id}-${letter}">
                 <input type="radio" id="${q.id}-${letter}" name="${q.id}" value="${letter}" onchange="enableSubmit('${q.id}')">
-                ${letter}. ${opt}
+                <span class="quiz-option-text">${letter}. ${opt}</span>
               </label>`;
     }).join('');
 
@@ -780,7 +784,7 @@ if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.leng
     `);
   });
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+
 }
 
 
@@ -850,8 +854,6 @@ const correct = getCorrectLetter(q);
   const btnSol = document.getElementById(`btn-sol-${q.id}`);
   if (btnSol) btnSol.style.display = "none";
 
-  // re-typeset MathJax for solution if it contains LaTeX
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
 }
 
 
@@ -1000,7 +1002,7 @@ if (chosen === null || chosen === "") {
   document.getElementById('printScoreBtn').style.display = 'inline-block';
   document.getElementById('shareWhatsappBtn').style.display = 'inline-block';
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+  window.MathJax?.typesetPromise?.([document.getElementById('scorecard')]);
 }
 
 

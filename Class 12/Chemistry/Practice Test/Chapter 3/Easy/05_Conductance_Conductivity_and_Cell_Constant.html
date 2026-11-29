@@ -15,6 +15,10 @@
     #quiz-container{display:none;}
     .question{border:1px solid #333;padding:15px;margin-bottom:20px;border-radius:5px;background:#1e1e1e;}
     .question h3{margin:0 0 10px;}
+.solution mjx-container[display="true"], #scoreTable mjx-container[display="true"], .option-item mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:4px 0;}
+.option-item mjx-container[display="true"]{text-align:left;margin:0.3em 0 0;}
+.quiz-option-text{flex:1;min-width:0;}
+@media (max-width:360px){.question{padding-inline:11px}.question .solution{padding-inline:8px}.question mjx-container[display="true"]{font-size:90% !important;}}
     .option-item { display: flex; align-items: center; gap: 8px; margin: 6px 0; padding: 6px 8px; border-radius: 4px; background: #2a2a2a; color: #ccc; cursor: pointer; }
     .option-item input[type="radio"] { margin: 0; }
     .submit-button,.toggle-button,.dontknow-button{margin-top:10px;padding:6px 12px;background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer;margin-right:5px;}
@@ -415,12 +419,12 @@
 const Q = [
   {
     "id": "q1",
-    "text": "What is electrical conductance G in terms of resistance R?",
+    "text": "What is electrical conductance \\(G\\) in terms of resistance \\(R\\)?",
     "options": [
-      "G = 2R",
-      "G = R",
-      "G = R²",
-      "G = 1/R"
+      "\\(G = 2 R\\)",
+      "\\(G = R\\)",
+      "\\(G = R^{2}\\)",
+      "\\(G=\\frac{1}{R}\\)"
     ],
     "correct": "D",
     "solution": "Conductance is the reciprocal of resistance."
@@ -429,46 +433,46 @@ const Q = [
     "id": "q2",
     "text": "What is the SI unit of conductance?",
     "options": [
-      "Ohm (Ω)",
-      "Siemens (S)",
-      "Volt (V)",
-      "Coulomb (C)"
+      "Ohm \\(( \\mathrm{\\Omega} )\\)",
+      "Siemens \\(( \\mathrm{S} )\\)",
+      "Volt \\(( \\mathrm{V} )\\)",
+      "Coulomb \\(( C )\\)"
     ],
     "correct": "B",
     "solution": "One siemens equals one reciprocal ohm."
   },
   {
     "id": "q3",
-    "text": "What is the conductance of a cell with resistance 50 Ω?",
+    "text": "What is the conductance of a cell with resistance \\(50 \\,\\mathrm{\\Omega}\\)?",
     "options": [
-      "50 S",
-      "2.0 S",
-      "0.020 S",
-      "0.50 S"
+      "\\(50 \\,\\mathrm{S}\\)",
+      "\\(2.0 \\,\\mathrm{S}\\)",
+      "\\(0.020 \\,\\mathrm{S}\\)",
+      "\\(0.50 \\,\\mathrm{S}\\)"
     ],
     "correct": "C",
-    "solution": "G = 1/50 = 0.020 S."
+    "solution": "\\[G=\\frac{1}{R}=\\frac{1}{50\\,\\Omega}=0.020\\,\\mathrm S\\]"
   },
   {
     "id": "q4",
-    "text": "What is the resistance of a cell with conductance 0.0050 S?",
+    "text": "What is the resistance of a cell with conductance \\(0.0050 \\,\\mathrm{S}\\)?",
     "options": [
-      "200 Ω",
-      "0.0050 Ω",
-      "20 Ω",
-      "500 Ω"
+      "\\(200 \\,\\mathrm{\\Omega}\\)",
+      "\\(0.0050 \\,\\mathrm{\\Omega}\\)",
+      "\\(20 \\,\\mathrm{\\Omega}\\)",
+      "\\(500 \\,\\mathrm{\\Omega}\\)"
     ],
     "correct": "A",
-    "solution": "R = 1/0.0050 = 200 Ω."
+    "solution": "\\[R=\\frac{1}{G}=\\frac{1}{0.0050\\,\\mathrm S}=200\\,\\Omega\\]"
   },
   {
     "id": "q5",
-    "text": "Which is the relationship between resistivity ρ and conductivity κ?",
+    "text": "Which is the relationship between resistivity \\(\\rho \\) and conductivity \\(\\kappa \\)?",
     "options": [
-      "κ = ρ",
-      "κ = 1/ρ",
-      "κ = ρ²",
-      "κ = 2ρ"
+      "\\(\\kappa  = \\rho \\)",
+      "\\(\\kappa=\\frac{1}{\\rho}\\)",
+      "\\(\\kappa  = \\rho ^{2}\\)",
+      "\\(\\kappa  = 2 \\rho \\)"
     ],
     "correct": "B",
     "solution": "Conductivity is the reciprocal of resistivity."
@@ -477,10 +481,10 @@ const Q = [
     "id": "q6",
     "text": "What is the SI unit of conductivity?",
     "options": [
-      "Ω m",
-      "S m⁻¹",
-      "S m² mol⁻¹",
-      "S m"
+      "\\(\\mathrm{\\Omega\\,m}\\)",
+      "\\(\\mathrm{S\\,m^{-1}}\\)",
+      "\\(\\mathrm{S\\,m^{2}\\,mol^{-1}}\\)",
+      "\\(\\mathrm{S} m\\)"
     ],
     "correct": "B",
     "solution": "Conductivity is conductance adjusted for sample geometry and has SI units of siemens per metre."
@@ -489,22 +493,22 @@ const Q = [
     "id": "q7",
     "text": "What is the SI unit of resistivity?",
     "options": [
-      "V m⁻¹",
-      "S m⁻¹",
-      "Ω m⁻¹",
-      "Ω m"
+      "\\(\\mathrm{V\\,m^{-1}}\\)",
+      "\\(\\mathrm{S\\,m^{-1}}\\)",
+      "\\(\\mathrm{\\Omega\\,m^{-1}}\\)",
+      "\\(\\mathrm{\\Omega\\,m}\\)"
     ],
     "correct": "D",
-    "solution": "Since R = ρl/A, the SI unit of ρ is Ω m."
+    "solution": "Since \\(R=\\rho\\frac{l}{A}\\), the SI unit of \\(\\rho \\) is \\(\\mathrm{\\Omega\\,m}\\)."
   },
   {
     "id": "q8",
     "text": "Which formula gives the cell constant for electrode separation l and electrode area A?",
     "options": [
-      "l/A",
-      "A/l",
-      "1/(l × A)",
-      "l × A"
+      "\\(\\frac{l}{A}\\)",
+      "\\(\\frac{A}{l}\\)",
+      "\\(1 / ( l \\times A )\\)",
+      "\\(l \\times A\\)"
     ],
     "correct": "A",
     "solution": "The ratio of separation to area is the cell constant."
@@ -513,82 +517,82 @@ const Q = [
     "id": "q9",
     "text": "What are the units of a cell constant calculated using lengths in centimetres and area in square centimetres?",
     "options": [
-      "cm²",
-      "cm",
-      "cm⁻¹",
-      "S cm⁻¹"
+      "\\(\\mathrm{cm^{2}}\\)",
+      "\\(\\mathrm{cm}\\)",
+      "\\(\\mathrm{cm^{-1}}\\)",
+      "\\(\\mathrm{S\\,cm^{-1}}\\)"
     ],
     "correct": "C",
-    "solution": "Dividing cm by cm² leaves cm⁻¹."
+    "solution": "Dividing cm by \\(\\mathrm{cm^{2}}\\) leaves \\(\\mathrm{cm^{-1}}\\)."
   },
   {
     "id": "q10",
-    "text": "A cell has electrode separation 2 cm and area 4 cm². What is its cell constant?",
+    "text": "A cell has electrode separation \\(2 \\,\\mathrm{cm}\\) and area \\(4 \\,\\mathrm{cm^{2}}\\). What is its cell constant?",
     "options": [
-      "4.0 cm⁻¹",
-      "2.0 cm⁻¹",
-      "8.0 cm⁻¹",
-      "0.50 cm⁻¹"
+      "\\(4.0 \\,\\mathrm{cm^{-1}}\\)",
+      "\\(2.0 \\,\\mathrm{cm^{-1}}\\)",
+      "\\(8.0 \\,\\mathrm{cm^{-1}}\\)",
+      "\\(0.50 \\,\\mathrm{cm^{-1}}\\)"
     ],
     "correct": "D",
-    "solution": "Cell constant = 2/4 = 0.50 cm⁻¹."
+    "solution": "\\[\\begin{aligned}\\frac{l}{A}&=\\frac{2\\,\\mathrm{cm}}{4\\,\\mathrm{cm^2}} \\\\ &=0.50\\,\\mathrm{cm^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q11",
-    "text": "Which relation calculates κ from measured conductance G and cell constant l/A?",
+    "text": "Which relation calculates \\(\\kappa \\) from measured conductance \\(G\\) and cell constant \\(\\frac{l}{A}\\)?",
     "options": [
-      "κ = G(l/A)",
-      "κ = G(A/l)",
-      "κ = (l/A)/G",
-      "κ = G + l/A"
+      "\\(\\kappa=G\\frac{l}{A}\\)",
+      "\\(\\kappa=G\\frac{A}{l}\\)",
+      "\\(\\kappa=\\frac{l/A}{G}\\)",
+      "\\(\\kappa=G+\\frac{l}{A}\\)"
     ],
     "correct": "A",
     "solution": "Multiplying the conductance by the cell constant gives conductivity."
   },
   {
     "id": "q12",
-    "text": "A cell constant is 1.2 cm⁻¹ and the solution resistance is 120 Ω. What is the conductivity?",
+    "text": "A cell constant is \\(1.2 \\,\\mathrm{cm^{-1}}\\) and the solution resistance is \\(120 \\,\\mathrm{\\Omega}\\). What is the conductivity?",
     "options": [
-      "144 S cm⁻¹",
-      "1.0 S cm⁻¹",
-      "0.10 S cm⁻¹",
-      "0.010 S cm⁻¹"
+      "\\(144 \\,\\mathrm{S\\,cm^{-1}}\\)",
+      "\\(1.0 \\,\\mathrm{S\\,cm^{-1}}\\)",
+      "\\(0.10 \\,\\mathrm{S\\,cm^{-1}}\\)",
+      "\\(0.010 \\,\\mathrm{S\\,cm^{-1}}\\)"
     ],
     "correct": "D",
-    "solution": "κ = (l/A)/R = 1.2/120 = 0.010 S cm⁻¹."
+    "solution": "\\[\\begin{aligned}\\kappa&=\\frac{l/A}{R} \\\\ &=\\frac{1.2\\,\\mathrm{cm^{-1}}}{120\\,\\Omega} \\\\ &=0.010\\,\\mathrm{S\\,cm^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q13",
-    "text": "A cell has conductance 0.040 S and cell constant 0.50 cm⁻¹. What is κ?",
+    "text": "A cell has conductance \\(0.040 \\,\\mathrm{S}\\) and cell constant \\(0.50 \\,\\mathrm{cm^{-1}}\\). What is \\(\\kappa \\)?",
     "options": [
-      "0.080 S cm⁻¹",
-      "0.54 S cm⁻¹",
-      "0.020 S cm⁻¹",
-      "0.040 S cm⁻¹"
+      "\\(0.080 \\,\\mathrm{S\\,cm^{-1}}\\)",
+      "\\(0.54 \\,\\mathrm{S\\,cm^{-1}}\\)",
+      "\\(0.020 \\,\\mathrm{S\\,cm^{-1}}\\)",
+      "\\(0.040 \\,\\mathrm{S\\,cm^{-1}}\\)"
     ],
     "correct": "C",
-    "solution": "κ = 0.040 × 0.50 = 0.020 S cm⁻¹."
+    "solution": "\\[\\begin{aligned}\\kappa&=G\\frac{l}{A} \\\\ &=(0.040\\,\\mathrm S)(0.50\\,\\mathrm{cm^{-1}}) \\\\ &=0.020\\,\\mathrm{S\\,cm^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q14",
-    "text": "A calibration solution has κ = 0.010 S cm⁻¹ and R = 200 Ω in a cell. What is the cell constant?",
+    "text": "A calibration solution has \\(\\kappa  = 0.010 \\,\\mathrm{S\\,cm^{-1}}\\) and \\(R = 200 \\,\\mathrm{\\Omega}\\) in a cell. What is the cell constant?",
     "options": [
-      "0.50 cm⁻¹",
-      "2.0 cm⁻¹",
-      "20 cm⁻¹",
-      "0.020 cm⁻¹"
+      "\\(0.50 \\,\\mathrm{cm^{-1}}\\)",
+      "\\(2.0 \\,\\mathrm{cm^{-1}}\\)",
+      "\\(20 \\,\\mathrm{cm^{-1}}\\)",
+      "\\(0.020 \\,\\mathrm{cm^{-1}}\\)"
     ],
     "correct": "B",
-    "solution": "Cell constant = κR = 0.010 × 200 = 2.0 cm⁻¹."
+    "solution": "\\[\\begin{aligned}\\frac{l}{A}&=\\kappa R \\\\ &=(0.010\\,\\mathrm{S\\,cm^{-1}})(200\\,\\Omega) \\\\ &=2.0\\,\\mathrm{cm^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q15",
-    "text": "Why is a reference KCl solution used when calibrating a conductivity cell?",
+    "text": "Why is a reference \\(\\mathrm{KCl}\\) solution used when calibrating a conductivity cell?",
     "options": [
-      "KCl permanently coats the electrodes",
+      "\\(\\mathrm{KCl}\\) permanently coats the electrodes",
       "Its conductivity at the specified concentration and temperature is known",
-      "KCl makes all cell constants equal to 1",
-      "KCl cannot form ions in water"
+      "\\(\\mathrm{KCl}\\) makes all cell constants equal to \\(1\\)",
+      "\\(\\mathrm{KCl}\\) cannot form ions in water"
     ],
     "correct": "B",
     "solution": "A known solution conductivity and measured resistance give the cell constant."
@@ -603,7 +607,7 @@ const Q = [
       "Conductance stays exactly the same"
     ],
     "correct": "A",
-    "solution": "G = κA/l, so conductance falls when separation increases."
+    "solution": "\\(G=\\kappa\\frac{A}{l}\\), so conductance falls when separation increases."
   },
   {
     "id": "q17",
@@ -615,7 +619,7 @@ const Q = [
       "Conductance doubles"
     ],
     "correct": "D",
-    "solution": "G is proportional to the electrode area."
+    "solution": "\\(G\\) is proportional to the electrode area."
   },
   {
     "id": "q18",
@@ -670,7 +674,7 @@ function startQuiz() {
   document.getElementById('name-container').style.display = 'none';
   document.getElementById('quiz-container').style.display = 'block';
   buildQuestions();
-  window.MathJax?.typesetPromise?.();
+  window.MathJax?.typesetPromise?.([document.getElementById('questions-container')]);
   startTimer();
 }
 
@@ -743,7 +747,7 @@ if (q.type === "fill") {
     const optionsHTML = entries.map(([letter, opt]) => {
       return `<label class="option-item" for="${q.id}-${letter}">
                 <input type="radio" id="${q.id}-${letter}" name="${q.id}" value="${letter}" onchange="enableSubmit('${q.id}')">
-                ${letter}. ${opt}
+                <span class="quiz-option-text">${letter}. ${opt}</span>
               </label>`;
     }).join('');
 
@@ -780,7 +784,7 @@ if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.leng
     `);
   });
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+
 }
 
 
@@ -850,8 +854,6 @@ const correct = getCorrectLetter(q);
   const btnSol = document.getElementById(`btn-sol-${q.id}`);
   if (btnSol) btnSol.style.display = "none";
 
-  // re-typeset MathJax for solution if it contains LaTeX
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
 }
 
 
@@ -1000,7 +1002,7 @@ if (chosen === null || chosen === "") {
   document.getElementById('printScoreBtn').style.display = 'inline-block';
   document.getElementById('shareWhatsappBtn').style.display = 'inline-block';
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+  window.MathJax?.typesetPromise?.([document.getElementById('scorecard')]);
 }
 
 

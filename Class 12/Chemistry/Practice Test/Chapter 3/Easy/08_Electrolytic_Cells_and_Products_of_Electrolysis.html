@@ -15,6 +15,10 @@
     #quiz-container{display:none;}
     .question{border:1px solid #333;padding:15px;margin-bottom:20px;border-radius:5px;background:#1e1e1e;}
     .question h3{margin:0 0 10px;}
+.solution mjx-container[display="true"], #scoreTable mjx-container[display="true"], .option-item mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:4px 0;}
+.option-item mjx-container[display="true"]{text-align:left;margin:0.3em 0 0;}
+.quiz-option-text{flex:1;min-width:0;}
+@media (max-width:360px){.question{padding-inline:11px}.question .solution{padding-inline:8px}.question mjx-container[display="true"]{font-size:90% !important;}}
     .option-item { display: flex; align-items: center; gap: 8px; margin: 6px 0; padding: 6px 8px; border-radius: 4px; background: #2a2a2a; color: #ccc; cursor: pointer; }
     .option-item input[type="radio"] { margin: 0; }
     .submit-button,.toggle-button,.dontknow-button{margin-top:10px;padding:6px 12px;background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer;margin-right:5px;}
@@ -511,7 +515,7 @@ const Q = [
   },
   {
     "id": "q9",
-    "text": "What is the cathode product of electrolysis of molten NaCl with inert electrodes?",
+    "text": "What is the cathode product of electrolysis of molten \\(\\mathrm{NaCl}\\) with inert electrodes?",
     "options": [
       "Hydrogen gas",
       "Chlorine gas",
@@ -519,11 +523,11 @@ const Q = [
       "Oxygen gas"
     ],
     "correct": "C",
-    "solution": "Without water, Na⁺ gains an electron and forms sodium."
+    "solution": "Without water, \\(\\mathrm{Na^{+}}\\) gains an electron and forms sodium."
   },
   {
     "id": "q10",
-    "text": "What is the anode product of electrolysis of molten NaCl with inert electrodes?",
+    "text": "What is the anode product of electrolysis of molten \\(\\mathrm{NaCl}\\) with inert electrodes?",
     "options": [
       "Sodium metal",
       "Chlorine gas",
@@ -531,23 +535,23 @@ const Q = [
       "Oxygen gas"
     ],
     "correct": "B",
-    "solution": "Chloride ions lose electrons and form Cl₂."
+    "solution": "Chloride ions lose electrons and form \\(\\mathrm{Cl_{2}}\\)."
   },
   {
     "id": "q11",
-    "text": "Why can aqueous NaCl give different products from molten NaCl?",
+    "text": "Why can aqueous \\(\\mathrm{NaCl}\\) give different products from molten \\(\\mathrm{NaCl}\\)?",
     "options": [
       "Sodium ions have a different charge in water",
       "Chloride becomes a neutral metal in water",
       "Water can also undergo electrode reactions",
-      "Molten NaCl contains more water"
+      "Molten \\(\\mathrm{NaCl}\\) contains more water"
     ],
     "correct": "C",
     "solution": "Water introduces competing oxidation and reduction reactions."
   },
   {
     "id": "q12",
-    "text": "What gas is normally produced at the cathode during electrolysis of concentrated aqueous NaCl with inert electrodes?",
+    "text": "What gas is normally produced at the cathode during electrolysis of concentrated aqueous \\(\\mathrm{NaCl}\\) with inert electrodes?",
     "options": [
       "Oxygen",
       "Nitrogen",
@@ -559,7 +563,7 @@ const Q = [
   },
   {
     "id": "q13",
-    "text": "Which substance typically forms at the anode during electrolysis of concentrated aqueous NaCl with inert electrodes?",
+    "text": "Which substance typically forms at the anode during electrolysis of concentrated aqueous \\(\\mathrm{NaCl}\\) with inert electrodes?",
     "options": [
       "Chlorine",
       "Sodium metal",
@@ -567,11 +571,11 @@ const Q = [
       "Sodium hydroxide as a gas"
     ],
     "correct": "A",
-    "solution": "At sufficiently high chloride concentration, oxidation of chloride produces Cl₂."
+    "solution": "At sufficiently high chloride concentration, oxidation of chloride produces \\(\\mathrm{Cl_{2}}\\)."
   },
   {
     "id": "q14",
-    "text": "What is deposited at the cathode during electrolysis of aqueous CuSO₄ with inert electrodes under usual classroom conditions?",
+    "text": "What is deposited at the cathode during electrolysis of aqueous \\(\\mathrm{CuSO_{4}}\\) with inert electrodes under usual classroom conditions?",
     "options": [
       "Sulfate salt crystals",
       "Sulfur",
@@ -579,11 +583,11 @@ const Q = [
       "Copper metal"
     ],
     "correct": "D",
-    "solution": "Cu²⁺ accepts two electrons and forms metallic copper."
+    "solution": "\\(\\mathrm{Cu^{2+}}\\) accepts two electrons and forms metallic copper."
   },
   {
     "id": "q15",
-    "text": "What gas evolves at an inert anode during electrolysis of aqueous CuSO₄ under usual classroom conditions?",
+    "text": "What gas evolves at an inert anode during electrolysis of aqueous \\(\\mathrm{CuSO_{4}}\\) under usual classroom conditions?",
     "options": [
       "Nitrogen",
       "Hydrogen",
@@ -595,15 +599,15 @@ const Q = [
   },
   {
     "id": "q16",
-    "text": "With two copper electrodes in aqueous CuSO₄, what happens to the copper anode?",
+    "text": "With two copper electrodes in aqueous \\(\\mathrm{CuSO_{4}}\\), what happens to the copper anode?",
     "options": [
       "It acts as an inert platinum surface",
-      "It dissolves to release Cu²⁺",
-      "Its mass increases as Cu²⁺ plates on it",
+      "It dissolves to release \\(\\mathrm{Cu^{2+}}\\)",
+      "Its mass increases as \\(\\mathrm{Cu^{2+}}\\) plates on it",
       "It releases sodium ions"
     ],
     "correct": "B",
-    "solution": "Copper atoms lose electrons and enter the solution as Cu²⁺."
+    "solution": "Copper atoms lose electrons and enter the solution as \\(\\mathrm{Cu^{2+}}\\)."
   },
   {
     "id": "q17",
@@ -670,7 +674,7 @@ function startQuiz() {
   document.getElementById('name-container').style.display = 'none';
   document.getElementById('quiz-container').style.display = 'block';
   buildQuestions();
-  window.MathJax?.typesetPromise?.();
+  window.MathJax?.typesetPromise?.([document.getElementById('questions-container')]);
   startTimer();
 }
 
@@ -743,7 +747,7 @@ if (q.type === "fill") {
     const optionsHTML = entries.map(([letter, opt]) => {
       return `<label class="option-item" for="${q.id}-${letter}">
                 <input type="radio" id="${q.id}-${letter}" name="${q.id}" value="${letter}" onchange="enableSubmit('${q.id}')">
-                ${letter}. ${opt}
+                <span class="quiz-option-text">${letter}. ${opt}</span>
               </label>`;
     }).join('');
 
@@ -780,7 +784,7 @@ if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.leng
     `);
   });
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+
 }
 
 
@@ -850,8 +854,6 @@ const correct = getCorrectLetter(q);
   const btnSol = document.getElementById(`btn-sol-${q.id}`);
   if (btnSol) btnSol.style.display = "none";
 
-  // re-typeset MathJax for solution if it contains LaTeX
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
 }
 
 
@@ -1000,7 +1002,7 @@ if (chosen === null || chosen === "") {
   document.getElementById('printScoreBtn').style.display = 'inline-block';
   document.getElementById('shareWhatsappBtn').style.display = 'inline-block';
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+  window.MathJax?.typesetPromise?.([document.getElementById('scorecard')]);
 }
 
 

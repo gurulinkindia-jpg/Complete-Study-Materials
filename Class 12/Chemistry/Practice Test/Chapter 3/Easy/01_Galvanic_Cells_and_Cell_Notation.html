@@ -15,6 +15,10 @@
     #quiz-container{display:none;}
     .question{border:1px solid #333;padding:15px;margin-bottom:20px;border-radius:5px;background:#1e1e1e;}
     .question h3{margin:0 0 10px;}
+.solution mjx-container[display="true"], #scoreTable mjx-container[display="true"], .option-item mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:4px 0;}
+.option-item mjx-container[display="true"]{text-align:left;margin:0.3em 0 0;}
+.quiz-option-text{flex:1;min-width:0;}
+@media (max-width:360px){.question{padding-inline:11px}.question .solution{padding-inline:8px}.question mjx-container[display="true"]{font-size:90% !important;}}
     .option-item { display: flex; align-items: center; gap: 8px; margin: 6px 0; padding: 6px 8px; border-radius: 4px; background: #2a2a2a; color: #ccc; cursor: pointer; }
     .option-item input[type="radio"] { margin: 0; }
     .submit-button,.toggle-button,.dontknow-button{margin-top:10px;padding:6px 12px;background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer;margin-right:5px;}
@@ -447,7 +451,7 @@ const Q = [
       "Copper metal loses electrons and forms copper ions"
     ],
     "correct": "C",
-    "solution": "The copper electrode is the cathode, where Cu²⁺ is reduced."
+    "solution": "The copper electrode is the cathode, where \\(\\mathrm{Cu^{2+}}\\) is reduced."
   },
   {
     "id": "q4",
@@ -507,11 +511,11 @@ const Q = [
       "Only cations"
     ],
     "correct": "A",
-    "solution": "Anions compensate for the additional Zn²⁺ produced at the anode."
+    "solution": "Anions compensate for the additional \\(\\mathrm{Zn^{2+}}\\) produced at the anode."
   },
   {
     "id": "q9",
-    "text": "As Cu²⁺ is used up in the cathode half-cell, which salt-bridge ions move toward that half-cell?",
+    "text": "As \\(\\mathrm{Cu^{2+}}\\) is used up in the cathode half-cell, which salt-bridge ions move toward that half-cell?",
     "options": [
       "Electrons",
       "Anions",
@@ -519,11 +523,11 @@ const Q = [
       "Cations"
     ],
     "correct": "D",
-    "solution": "Cations help maintain charge balance as positive Cu²⁺ ions are removed."
+    "solution": "Cations help maintain charge balance as positive \\(\\mathrm{Cu^{2+}}\\) ions are removed."
   },
   {
     "id": "q10",
-    "text": "In standard cell notation, what does the double line ∥ indicate?",
+    "text": "In standard cell notation, what does the double line \\(\\parallel\\) indicate?",
     "options": [
       "An electrode surface only",
       "A salt bridge or liquid junction",
@@ -535,7 +539,7 @@ const Q = [
   },
   {
     "id": "q11",
-    "text": "In Zn &#124; Zn²⁺, what does the single line represent?",
+    "text": "In \\(\\mathrm{Zn} \\mid \\mathrm{Zn^{2+}}\\), what does the single line represent?",
     "options": [
       "A salt bridge",
       "The direction of electron flow",
@@ -543,7 +547,7 @@ const Q = [
       "An equality of concentrations"
     ],
     "correct": "C",
-    "solution": "Zn(s) and aqueous Zn²⁺ occupy different phases."
+    "solution": "\\(\\mathrm{Zn(s)}\\) and aqueous \\(\\mathrm{Zn^{2+}}\\) occupy different phases."
   },
   {
     "id": "q12",
@@ -561,10 +565,10 @@ const Q = [
     "id": "q13",
     "text": "Which overall reaction takes place in a working Daniell cell?",
     "options": [
-      "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)",
-      "Zn(s) + Cu(s) → Zn²⁺(aq) + Cu²⁺(aq)",
-      "Zn²⁺(aq) + Cu²⁺(aq) → Zn(s) + Cu(s)",
-      "Zn²⁺(aq) + Cu(s) → Zn(s) + Cu²⁺(aq)"
+      "\\[\\begin{aligned}&\\mathrm{Zn(s)} + \\mathrm{Cu^{2+}(aq)} \\\\ &\\longrightarrow \\mathrm{Zn^{2+}(aq)} + \\mathrm{Cu(s)}\\end{aligned}\\]",
+      "\\[\\begin{aligned}&\\mathrm{Zn(s)} + \\mathrm{Cu(s)} \\\\ &\\longrightarrow \\mathrm{Zn^{2+}(aq)} + \\mathrm{Cu^{2+}(aq)}\\end{aligned}\\]",
+      "\\[\\begin{aligned}&\\mathrm{Zn^{2+}(aq)} + \\mathrm{Cu^{2+}(aq)} \\\\ &\\longrightarrow \\mathrm{Zn(s)} + \\mathrm{Cu(s)}\\end{aligned}\\]",
+      "\\[\\begin{aligned}&\\mathrm{Zn^{2+}(aq)} + \\mathrm{Cu(s)} \\\\ &\\longrightarrow \\mathrm{Zn(s)} + \\mathrm{Cu^{2+}(aq)}\\end{aligned}\\]"
     ],
     "correct": "A",
     "solution": "Adding the zinc oxidation and copper-ion reduction half-reactions gives this net equation."
@@ -579,7 +583,7 @@ const Q = [
       "It decreases"
     ],
     "correct": "D",
-    "solution": "Zinc atoms leave the electrode as dissolved Zn²⁺ ions."
+    "solution": "Zinc atoms leave the electrode as dissolved \\(\\mathrm{Zn^{2+}}\\) ions."
   },
   {
     "id": "q15",
@@ -595,7 +599,7 @@ const Q = [
   },
   {
     "id": "q16",
-    "text": "What happens to the Cu²⁺ concentration in the cathode solution during operation?",
+    "text": "What happens to the \\(\\mathrm{Cu^{2+}}\\) concentration in the cathode solution during operation?",
     "options": [
       "It increases",
       "It decreases",
@@ -603,11 +607,11 @@ const Q = [
       "It remains fixed by the wire"
     ],
     "correct": "B",
-    "solution": "Cu²⁺ leaves the solution as solid copper is deposited."
+    "solution": "\\(\\mathrm{Cu^{2+}}\\) leaves the solution as solid copper is deposited."
   },
   {
     "id": "q17",
-    "text": "How many electrons cancel when the two Daniell cell half-reactions are added as written for one Zn atom?",
+    "text": "How many electrons cancel when the two Daniell cell half-reactions are added as written for one \\(\\mathrm{Zn}\\) atom?",
     "options": [
       "Three",
       "Four",
@@ -615,7 +619,7 @@ const Q = [
       "One"
     ],
     "correct": "C",
-    "solution": "Each Zn atom releases two electrons and each Cu²⁺ ion consumes two."
+    "solution": "Each \\(\\mathrm{Zn}\\) atom releases two electrons and each \\(\\mathrm{Cu^{2+}}\\) ion consumes two."
   },
   {
     "id": "q18",
@@ -670,7 +674,7 @@ function startQuiz() {
   document.getElementById('name-container').style.display = 'none';
   document.getElementById('quiz-container').style.display = 'block';
   buildQuestions();
-  window.MathJax?.typesetPromise?.();
+  window.MathJax?.typesetPromise?.([document.getElementById('questions-container')]);
   startTimer();
 }
 
@@ -743,7 +747,7 @@ if (q.type === "fill") {
     const optionsHTML = entries.map(([letter, opt]) => {
       return `<label class="option-item" for="${q.id}-${letter}">
                 <input type="radio" id="${q.id}-${letter}" name="${q.id}" value="${letter}" onchange="enableSubmit('${q.id}')">
-                ${letter}. ${opt}
+                <span class="quiz-option-text">${letter}. ${opt}</span>
               </label>`;
     }).join('');
 
@@ -780,7 +784,7 @@ if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.leng
     `);
   });
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+
 }
 
 
@@ -850,8 +854,6 @@ const correct = getCorrectLetter(q);
   const btnSol = document.getElementById(`btn-sol-${q.id}`);
   if (btnSol) btnSol.style.display = "none";
 
-  // re-typeset MathJax for solution if it contains LaTeX
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
 }
 
 
@@ -1000,7 +1002,7 @@ if (chosen === null || chosen === "") {
   document.getElementById('printScoreBtn').style.display = 'inline-block';
   document.getElementById('shareWhatsappBtn').style.display = 'inline-block';
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+  window.MathJax?.typesetPromise?.([document.getElementById('scorecard')]);
 }
 
 

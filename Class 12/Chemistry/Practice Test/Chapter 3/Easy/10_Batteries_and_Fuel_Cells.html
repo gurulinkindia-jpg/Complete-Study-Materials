@@ -15,6 +15,10 @@
     #quiz-container{display:none;}
     .question{border:1px solid #333;padding:15px;margin-bottom:20px;border-radius:5px;background:#1e1e1e;}
     .question h3{margin:0 0 10px;}
+.solution mjx-container[display="true"], #scoreTable mjx-container[display="true"], .option-item mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:4px 0;}
+.option-item mjx-container[display="true"]{text-align:left;margin:0.3em 0 0;}
+.quiz-option-text{flex:1;min-width:0;}
+@media (max-width:360px){.question{padding-inline:11px}.question .solution{padding-inline:8px}.question mjx-container[display="true"]{font-size:90% !important;}}
     .option-item { display: flex; align-items: center; gap: 8px; margin: 6px 0; padding: 6px 8px; border-radius: 4px; background: #2a2a2a; color: #ccc; cursor: pointer; }
     .option-item input[type="radio"] { margin: 0; }
     .submit-button,.toggle-button,.dontknow-button{margin-top:10px;padding:6px 12px;background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer;margin-right:5px;}
@@ -477,10 +481,10 @@ const Q = [
     "id": "q6",
     "text": "Which compound is a principal active material in the cathode mixture of the Leclanché dry cell?",
     "options": [
-      "HgO",
-      "MnO₂",
-      "NaCl crystals alone",
-      "PbSO₄"
+      "\\(\\mathrm{HgO}\\)",
+      "\\(\\mathrm{MnO_{2}}\\)",
+      "\\(\\mathrm{NaCl}\\) crystals alone",
+      "\\(\\mathrm{PbSO_{4}}\\)"
     ],
     "correct": "B",
     "solution": "Manganese dioxide is the cathode active material in the zinc-carbon dry cell."
@@ -501,10 +505,10 @@ const Q = [
     "id": "q8",
     "text": "What is the approximate voltage of a fresh conventional zinc-carbon dry cell?",
     "options": [
-      "0.15 V",
-      "6.0 V",
-      "12 V",
-      "1.5 V"
+      "\\(0.15 \\,\\mathrm{V}\\)",
+      "\\(6.0 \\,\\mathrm{V}\\)",
+      "\\(12 \\,\\mathrm{V}\\)",
+      "\\(1.5 \\,\\mathrm{V}\\)"
     ],
     "correct": "D",
     "solution": "A single zinc-carbon cell supplies about one and a half volts."
@@ -513,10 +517,10 @@ const Q = [
     "id": "q9",
     "text": "Which compound is the cathode active material of a mercury cell?",
     "options": [
-      "ZnCl₂",
-      "PbO₂",
-      "NaCl",
-      "HgO"
+      "\\(\\mathrm{ZnCl_{2}}\\)",
+      "\\(\\mathrm{PbO_{2}}\\)",
+      "\\(\\mathrm{NaCl}\\)",
+      "\\(\\mathrm{HgO}\\)"
     ],
     "correct": "D",
     "solution": "Mercury(II) oxide is reduced at the cathode during discharge."
@@ -525,7 +529,7 @@ const Q = [
     "id": "q10",
     "text": "Why is the voltage of a mercury cell relatively steady during use?",
     "options": [
-      "Its temperature is always 0 °C",
+      "Its temperature is always \\(0 \\,{}^\\circ\\mathrm{C}\\)",
       "It is continuously recharged by a solar panel",
       "Its overall reaction does not substantially change dissolved ion concentrations",
       "Its electrodes are both made from chemically identical platinum"
@@ -555,7 +559,7 @@ const Q = [
       "Pure ethanol"
     ],
     "correct": "A",
-    "solution": "The lead-acid cell uses aqueous H₂SO₄."
+    "solution": "The lead-acid cell uses aqueous \\(\\mathrm{H_{2}SO_{4}}\\)."
   },
   {
     "id": "q13",
@@ -567,7 +571,7 @@ const Q = [
       "Zinc oxide"
     ],
     "correct": "A",
-    "solution": "PbO₂ is reduced at the positive electrode during discharge."
+    "solution": "\\(\\mathrm{PbO_{2}}\\) is reduced at the positive electrode during discharge."
   },
   {
     "id": "q14",
@@ -579,11 +583,11 @@ const Q = [
       "Lead chloride"
     ],
     "correct": "B",
-    "solution": "The overall discharge reaction produces PbSO₄ at both electrodes."
+    "solution": "The overall discharge reaction produces \\(\\mathrm{PbSO_{4}}\\) at both electrodes."
   },
   {
     "id": "q15",
-    "text": "How many nominal 2 V lead-acid cells in series make a nominal 12 V battery?",
+    "text": "How many nominal \\(2 \\,\\mathrm{V}\\) lead-acid cells in series make a nominal \\(12 \\,\\mathrm{V}\\) battery?",
     "options": [
       "Twelve",
       "Three",
@@ -591,7 +595,7 @@ const Q = [
       "Six"
     ],
     "correct": "D",
-    "solution": "The voltages add in series, so 12/2 = 6."
+    "solution": "In series, the cell voltages add. \\[\\frac{12\\,\\mathrm V}{2\\,\\mathrm{V\\ per\\ cell}}=6\\,\\text{cells}\\]"
   },
   {
     "id": "q16",
@@ -670,7 +674,7 @@ function startQuiz() {
   document.getElementById('name-container').style.display = 'none';
   document.getElementById('quiz-container').style.display = 'block';
   buildQuestions();
-  window.MathJax?.typesetPromise?.();
+  window.MathJax?.typesetPromise?.([document.getElementById('questions-container')]);
   startTimer();
 }
 
@@ -743,7 +747,7 @@ if (q.type === "fill") {
     const optionsHTML = entries.map(([letter, opt]) => {
       return `<label class="option-item" for="${q.id}-${letter}">
                 <input type="radio" id="${q.id}-${letter}" name="${q.id}" value="${letter}" onchange="enableSubmit('${q.id}')">
-                ${letter}. ${opt}
+                <span class="quiz-option-text">${letter}. ${opt}</span>
               </label>`;
     }).join('');
 
@@ -780,7 +784,7 @@ if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.leng
     `);
   });
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+
 }
 
 
@@ -850,8 +854,6 @@ const correct = getCorrectLetter(q);
   const btnSol = document.getElementById(`btn-sol-${q.id}`);
   if (btnSol) btnSol.style.display = "none";
 
-  // re-typeset MathJax for solution if it contains LaTeX
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
 }
 
 
@@ -1000,7 +1002,7 @@ if (chosen === null || chosen === "") {
   document.getElementById('printScoreBtn').style.display = 'inline-block';
   document.getElementById('shareWhatsappBtn').style.display = 'inline-block';
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+  window.MathJax?.typesetPromise?.([document.getElementById('scorecard')]);
 }
 
 

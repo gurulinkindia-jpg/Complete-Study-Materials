@@ -15,6 +15,10 @@
     #quiz-container{display:none;}
     .question{border:1px solid #333;padding:15px;margin-bottom:20px;border-radius:5px;background:#1e1e1e;}
     .question h3{margin:0 0 10px;}
+.solution mjx-container[display="true"], #scoreTable mjx-container[display="true"], .option-item mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:4px 0;}
+.option-item mjx-container[display="true"]{text-align:left;margin:0.3em 0 0;}
+.quiz-option-text{flex:1;min-width:0;}
+@media (max-width:360px){.question{padding-inline:11px}.question .solution{padding-inline:8px}.question mjx-container[display="true"]{font-size:90% !important;}}
     .option-item { display: flex; align-items: center; gap: 8px; margin: 6px 0; padding: 6px 8px; border-radius: 4px; background: #2a2a2a; color: #ccc; cursor: pointer; }
     .option-item input[type="radio"] { margin: 0; }
     .submit-button,.toggle-button,.dontknow-button{margin-top:10px;padding:6px 12px;background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer;margin-right:5px;}
@@ -439,171 +443,171 @@ const Q = [
   },
   {
     "id": "q3",
-    "text": "Which expression gives Λ°<sub>m</sub> for NaCl?",
+    "text": "Which expression gives \\(\\Lambda ^{\\circ}_{\\mathrm{m}}\\) for \\(\\mathrm{NaCl}\\)?",
     "options": [
-      "λ°(Cl⁻) alone",
-      "λ°(Na⁺) + λ°(Cl⁻)",
-      "λ°(Na⁺) − λ°(Cl⁻)",
-      "2λ°(Na⁺) + λ°(Cl⁻)"
+      "\\(\\lambda ^{\\circ} ( \\mathrm{Cl^{-}} )\\) alone",
+      "\\(\\lambda ^{\\circ} ( \\mathrm{Na^{+}} ) + \\lambda ^{\\circ} ( \\mathrm{Cl^{-}} )\\)",
+      "\\(\\lambda ^{\\circ} ( \\mathrm{Na^{+}} ) - \\lambda ^{\\circ} ( \\mathrm{Cl^{-}} )\\)",
+      "\\(2 \\lambda ^{\\circ} ( \\mathrm{Na^{+}} ) + \\lambda ^{\\circ} ( \\mathrm{Cl^{-}} )\\)"
     ],
     "correct": "B",
-    "solution": "One NaCl formula unit yields one Na⁺ and one Cl⁻."
+    "solution": "One \\(\\mathrm{NaCl}\\) formula unit yields one \\(\\mathrm{Na^{+}}\\) and one \\(\\mathrm{Cl^{-}}\\)."
   },
   {
     "id": "q4",
-    "text": "Which expression gives Λ°<sub>m</sub> for CaCl₂?",
+    "text": "Which expression gives \\(\\Lambda ^{\\circ}_{\\mathrm{m}}\\) for \\(\\mathrm{CaCl_{2}}\\)?",
     "options": [
-      "λ°(Ca²⁺) + λ°(Cl⁻)",
-      "λ°(Ca²⁺) − 2λ°(Cl⁻)",
-      "2λ°(Ca²⁺) + λ°(Cl⁻)",
-      "λ°(Ca²⁺) + 2λ°(Cl⁻)"
+      "\\(\\lambda ^{\\circ} ( \\mathrm{Ca^{2+}} ) + \\lambda ^{\\circ} ( \\mathrm{Cl^{-}} )\\)",
+      "\\(\\lambda ^{\\circ} ( \\mathrm{Ca^{2+}} ) - 2 \\lambda ^{\\circ} ( \\mathrm{Cl^{-}} )\\)",
+      "\\(2 \\lambda ^{\\circ} ( \\mathrm{Ca^{2+}} ) + \\lambda ^{\\circ} ( \\mathrm{Cl^{-}} )\\)",
+      "\\(\\lambda ^{\\circ} ( \\mathrm{Ca^{2+}} ) + 2 \\lambda ^{\\circ} ( \\mathrm{Cl^{-}} )\\)"
     ],
     "correct": "D",
     "solution": "One calcium ion and two chloride ions are formed per formula unit."
   },
   {
     "id": "q5",
-    "text": "Which expression gives Λ°<sub>m</sub> for K₂SO₄?",
+    "text": "Which expression gives \\(\\Lambda ^{\\circ}_{\\mathrm{m}}\\) for \\(\\mathrm{K_{2}SO_{4}}\\)?",
     "options": [
-      "λ°(SO₄²⁻) alone",
-      "λ°(K⁺) + 2λ°(SO₄²⁻)",
-      "λ°(K⁺) − λ°(SO₄²⁻)",
-      "2λ°(K⁺) + λ°(SO₄²⁻)"
+      "\\(\\lambda ^{\\circ} ( \\mathrm{SO_{4}^{2-}} )\\) alone",
+      "\\(\\lambda ^{\\circ} ( \\mathrm{K^{+}} ) + 2 \\lambda ^{\\circ} ( \\mathrm{SO_{4}^{2-}} )\\)",
+      "\\(\\lambda ^{\\circ} ( \\mathrm{K^{+}} ) - \\lambda ^{\\circ} ( \\mathrm{SO_{4}^{2-}} )\\)",
+      "\\(2 \\lambda ^{\\circ} ( \\mathrm{K^{+}} ) + \\lambda ^{\\circ} ( \\mathrm{SO_{4}^{2-}} )\\)"
     ],
     "correct": "D",
-    "solution": "The coefficients come from the formula K₂SO₄."
+    "solution": "The coefficients come from the formula \\(\\mathrm{K_{2}SO_{4}}\\)."
   },
   {
     "id": "q6",
-    "text": "Which expression gives Λ°<sub>m</sub> for Mg(NO₃)₂?",
+    "text": "Which expression gives \\(\\Lambda ^{\\circ}_{\\mathrm{m}}\\) for \\(\\mathrm{Mg(NO_{3})_{2}}\\)?",
     "options": [
-      "λ°(Mg²⁺) + λ°(NO₃⁻)",
-      "2λ°(Mg²⁺) + λ°(NO₃⁻)",
-      "λ°(Mg²⁺) + 2λ°(NO₃⁻)",
-      "λ°(Mg²⁺) × λ°(NO₃⁻)"
+      "\\(\\lambda ^{\\circ} ( \\mathrm{Mg^{2+}} ) + \\lambda ^{\\circ} ( \\mathrm{NO_{3}^{-}} )\\)",
+      "\\(2 \\lambda ^{\\circ} ( \\mathrm{Mg^{2+}} ) + \\lambda ^{\\circ} ( \\mathrm{NO_{3}^{-}} )\\)",
+      "\\(\\lambda ^{\\circ} ( \\mathrm{Mg^{2+}} ) + 2 \\lambda ^{\\circ} ( \\mathrm{NO_{3}^{-}} )\\)",
+      "\\(\\lambda ^{\\circ} ( \\mathrm{Mg^{2+}} ) \\times \\lambda ^{\\circ} ( \\mathrm{NO_{3}^{-}} )\\)"
     ],
     "correct": "C",
     "solution": "Each formula unit supplies two nitrate ions."
   },
   {
     "id": "q7",
-    "text": "If λ°(Na⁺) = 50 and λ°(Cl⁻) = 76 S cm² mol⁻¹, what is Λ°<sub>m</sub>(NaCl)?",
+    "text": "If \\(\\lambda ^{\\circ} ( \\mathrm{Na^{+}} ) = 50\\) and \\(\\lambda ^{\\circ} ( \\mathrm{Cl^{-}} ) = 76 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\), what is \\(\\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{NaCl} )\\)?",
     "options": [
-      "126 S cm² mol⁻¹",
-      "176 S cm² mol⁻¹",
-      "26 S cm² mol⁻¹",
-      "76 S cm² mol⁻¹"
+      "\\(126 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)",
+      "\\(176 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)",
+      "\\(26 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)",
+      "\\(76 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)"
     ],
     "correct": "A",
-    "solution": "The two ionic contributions add to 50 + 76 = 126."
+    "solution": "\\[\\begin{aligned}\\Lambda_{\\mathrm m}^\\circ(\\mathrm{NaCl})&=50+76 \\\\ &=126\\,\\mathrm{S\\,cm^2\\,mol^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q8",
-    "text": "If λ°(Ca²⁺) = 119 and λ°(Cl⁻) = 76 S cm² mol⁻¹, what is Λ°<sub>m</sub>(CaCl₂)?",
+    "text": "If \\(\\lambda ^{\\circ} ( \\mathrm{Ca^{2+}} ) = 119\\) and \\(\\lambda ^{\\circ} ( \\mathrm{Cl^{-}} ) = 76 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\), what is \\(\\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{CaCl_{2}} )\\)?",
     "options": [
-      "271 S cm² mol⁻¹",
-      "195 S cm² mol⁻¹",
-      "314 S cm² mol⁻¹",
-      "238 S cm² mol⁻¹"
+      "\\(271 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)",
+      "\\(195 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)",
+      "\\(314 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)",
+      "\\(238 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)"
     ],
     "correct": "A",
-    "solution": "119 + 2 × 76 = 271 S cm² mol⁻¹."
+    "solution": "Each formula unit supplies two chloride ions. \\[\\begin{aligned}\\Lambda_{\\mathrm m}^\\circ(\\mathrm{CaCl_2})&=119+2(76) \\\\ &=271\\,\\mathrm{S\\,cm^2\\,mol^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q9",
-    "text": "Which combination gives Λ°<sub>m</sub>(CH₃COOH)?",
+    "text": "Which combination gives \\(\\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{CH_{3}COOH} )\\)?",
     "options": [
-      "Λ°<sub>m</sub>(NaCl) + Λ°<sub>m</sub>(HCl) − Λ°<sub>m</sub>(CH₃COONa)",
-      "Λ°<sub>m</sub>(HCl) + Λ°<sub>m</sub>(CH₃COONa) − Λ°<sub>m</sub>(NaCl)",
-      "Λ°<sub>m</sub>(HCl) + Λ°<sub>m</sub>(NaCl) + Λ°<sub>m</sub>(CH₃COONa)",
-      "Λ°<sub>m</sub>(CH₃COONa) − Λ°<sub>m</sub>(HCl)"
+      "\\[\\begin{aligned}&\\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{NaCl} ) \\\\ &+ \\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{HCl} ) \\\\ &- \\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{CH_{3}COONa} )\\end{aligned}\\]",
+      "\\[\\begin{aligned}&\\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{HCl} ) \\\\ &+ \\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{CH_{3}COONa} ) \\\\ &- \\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{NaCl} )\\end{aligned}\\]",
+      "\\[\\begin{aligned}&\\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{HCl} ) \\\\ &+ \\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{NaCl} ) \\\\ &+ \\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{CH_{3}COONa} )\\end{aligned}\\]",
+      "\\[\\begin{aligned}&\\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{CH_{3}COONa} ) \\\\ &- \\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{HCl} )\\end{aligned}\\]"
     ],
     "correct": "B",
-    "solution": "Adding the first two then subtracting NaCl cancels Na⁺ and Cl⁻."
+    "solution": "Adding the first two then subtracting \\(\\mathrm{NaCl}\\) cancels \\(\\mathrm{Na^{+}}\\) and \\(\\mathrm{Cl^{-}}\\)."
   },
   {
     "id": "q10",
-    "text": "For estimating Λ°<sub>m</sub>(CH₃COOH) by combining HCl and CH₃COONa, which salt is subtracted?",
+    "text": "For estimating \\(\\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{CH_{3}COOH} )\\) by combining \\(\\mathrm{HCl}\\) and \\(\\mathrm{CH_{3}COONa}\\), which salt is subtracted?",
     "options": [
-      "NaCl",
-      "NaNO₃",
-      "KCl",
-      "CH₃COOK"
+      "\\(\\mathrm{NaCl}\\)",
+      "\\(\\mathrm{NaNO_{3}}\\)",
+      "\\(\\mathrm{KCl}\\)",
+      "\\(\\mathrm{CH_{3}COOK}\\)"
     ],
     "correct": "A",
-    "solution": "Subtracting NaCl removes the unwanted sodium and chloride contributions together."
+    "solution": "Subtracting \\(\\mathrm{NaCl}\\) removes the unwanted sodium and chloride contributions together."
   },
   {
     "id": "q11",
-    "text": "If Λ°<sub>m</sub> values for HCl, CH₃COONa and NaCl are 426, 91 and 126 S cm² mol⁻¹ respectively, what is Λ°<sub>m</sub>(CH₃COOH)?",
+    "text": "If \\(\\Lambda ^{\\circ}_{\\mathrm{m}}\\) values for \\(\\mathrm{HCl}\\), \\(\\mathrm{CH_{3}COONa}\\) and \\(\\mathrm{NaCl}\\) are \\(426\\), \\(91\\) and \\(126 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\) respectively, what is \\(\\Lambda ^{\\circ}_{\\mathrm{m}} ( \\mathrm{CH_{3}COOH} )\\)?",
     "options": [
-      "209 S cm² mol⁻¹",
-      "643 S cm² mol⁻¹",
-      "391 S cm² mol⁻¹",
-      "335 S cm² mol⁻¹"
+      "\\(209 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)",
+      "\\(643 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)",
+      "\\(391 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)",
+      "\\(335 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)"
     ],
     "correct": "C",
-    "solution": "426 + 91 − 126 = 391 S cm² mol⁻¹."
+    "solution": "Add the limiting values of hydrochloric acid and sodium acetate, then subtract sodium chloride. \\[\\begin{aligned}\\Lambda_{\\mathrm m}^\\circ(\\mathrm{CH_3COOH})&=426+91-126 \\\\ &=391\\,\\mathrm{S\\,cm^2\\,mol^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q12",
-    "text": "Which measurement ratio estimates the degree of dissociation α of a weak electrolyte?",
+    "text": "Which measurement ratio estimates the degree of dissociation \\(\\alpha \\) of a weak electrolyte?",
     "options": [
-      "Λ<sub>m</sub> − Λ°<sub>m</sub>",
-      "Λ<sub>m</sub>/Λ°<sub>m</sub>",
-      "Λ<sub>m</sub> × Λ°<sub>m</sub>",
-      "Λ°<sub>m</sub>/Λ<sub>m</sub>"
+      "\\(\\Lambda _{\\mathrm{m}} - \\Lambda ^{\\circ}_{\\mathrm{m}}\\)",
+      "\\(\\frac{\\Lambda _{\\mathrm{m}}}{\\Lambda ^{\\circ}_{\\mathrm{m}}}\\)",
+      "\\(\\Lambda _{\\mathrm{m}} \\times \\Lambda ^{\\circ}_{\\mathrm{m}}\\)",
+      "\\(\\frac{\\Lambda ^{\\circ}_{\\mathrm{m}}}{\\Lambda _{\\mathrm{m}}}\\)"
     ],
     "correct": "B",
     "solution": "The measured molar conductivity is expressed as a fraction of its limiting value."
   },
   {
     "id": "q13",
-    "text": "A weak electrolyte has Λ<sub>m</sub> = 20 and Λ°<sub>m</sub> = 400 S cm² mol⁻¹. What is α?",
+    "text": "A weak electrolyte has \\(\\Lambda _{\\mathrm{m}} = 20\\) and \\(\\Lambda ^{\\circ}_{\\mathrm{m}} = 400 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\). What is \\(\\alpha \\)?",
     "options": [
-      "0.0050",
-      "0.50",
-      "0.050",
-      "20"
+      "\\(0.0050\\)",
+      "\\(0.50\\)",
+      "\\(0.050\\)",
+      "\\(20\\)"
     ],
     "correct": "C",
-    "solution": "α = 20/400 = 0.050."
+    "solution": "\\[\\begin{aligned}\\alpha&=\\frac{\\Lambda_{\\mathrm m}}{\\Lambda_{\\mathrm m}^\\circ} \\\\ &=\\frac{20}{400} \\\\ &=0.050\\end{aligned}\\]"
   },
   {
     "id": "q14",
-    "text": "A weak acid has Λ<sub>m</sub> = 40 and Λ°<sub>m</sub> = 400 S cm² mol⁻¹. What percentage is dissociated?",
+    "text": "A weak acid has \\(\\Lambda _{\\mathrm{m}} = 40\\) and \\(\\Lambda ^{\\circ}_{\\mathrm{m}} = 400 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\). What percentage is dissociated?",
     "options": [
-      "1%",
-      "40%",
-      "90%",
-      "10%"
+      "\\(1 \\%\\)",
+      "\\(40 \\%\\)",
+      "\\(90 \\%\\)",
+      "\\(10 \\%\\)"
     ],
     "correct": "D",
-    "solution": "α = 40/400 = 0.10, equivalent to 10%."
+    "solution": "\\[\\begin{aligned}\\alpha&=\\frac{\\Lambda_{\\mathrm m}}{\\Lambda_{\\mathrm m}^\\circ} \\\\ &=\\frac{40}{400} \\\\ &=0.10 \\\\ &=10\\%\\end{aligned}\\]"
   },
   {
     "id": "q15",
-    "text": "Which expression gives K<sub>a</sub> for a dilute monoprotic weak acid of concentration C in terms of α?",
+    "text": "Which expression gives \\(K_{\\mathrm a}\\) for a dilute monoprotic weak acid of concentration C in terms of \\(\\alpha \\)?",
     "options": [
-      "C(1 − α)/α²",
-      "Cα/(1 + α)",
-      "α²/C",
-      "Cα²/(1 − α)"
+      "\\(\\frac{C(1-\\alpha)}{\\alpha^2}\\)",
+      "Cα/\\(( 1 + \\alpha  )\\)",
+      "\\(\\frac{\\alpha ^{2}}{C}\\)",
+      "Cα\\(\\frac{^{2}}{( 1 - \\alpha  )}\\)"
     ],
     "correct": "D",
-    "solution": "[H⁺] and [A⁻] each equal Cα, while [HA] equals C(1 − α)."
+    "solution": "\\([ \\mathrm{H^{+}} ]\\) and \\([ \\mathrm{A^{-}} ]\\) each equal Cα, while \\([ \\mathrm{HA} ]\\) equals \\(C ( 1 - \\alpha  )\\)."
   },
   {
     "id": "q16",
-    "text": "For a weak monoprotic acid, if C = 0.090 mol L⁻¹ and α = 0.10, what is K<sub>a</sub> using the concentration formula?",
+    "text": "For a weak monoprotic acid, if \\(C = 0.090 \\,\\mathrm{mol\\,L^{-1}}\\) and \\(\\alpha  = 0.10\\), what is \\(K_{\\mathrm a}\\) using the concentration formula?",
     "options": [
-      "1.0 × 10⁻⁴",
-      "9.0 × 10⁻³",
-      "1.0 × 10⁻²",
-      "1.0 × 10⁻³"
+      "\\(1.0 \\times 10^{-4}\\)",
+      "\\(9.0 \\times 10^{-3}\\)",
+      "\\(1.0 \\times 10^{-2}\\)",
+      "\\(1.0 \\times 10^{-3}\\)"
     ],
     "correct": "D",
-    "solution": "K<sub>a</sub> = 0.090 × 0.10²/(1 − 0.10) = 0.0010."
+    "solution": "\\[\\begin{aligned}K_{\\mathrm a}&=\\frac{C\\alpha^2}{1-\\alpha} \\\\ &=\\frac{0.090(0.10)^2}{1-0.10} \\\\ &=1.0\\times10^{-3}\\end{aligned}\\]"
   },
   {
     "id": "q17",
@@ -615,28 +619,28 @@ const Q = [
       "The battery voltage and the metal mass"
     ],
     "correct": "B",
-    "solution": "After subtracting the solvent background if needed, the very dilute solution approximates Λ°<sub>m</sub>, allowing concentration to be estimated."
+    "solution": "After subtracting the solvent background if needed, the very dilute solution approximates \\(\\Lambda ^{\\circ}_{\\mathrm{m}}\\), allowing concentration to be estimated."
   },
   {
     "id": "q18",
-    "text": "The corrected conductivity of a very dilute saturated salt solution is 1.0 × 10⁻⁵ S cm⁻¹ and Λ°<sub>m</sub> is 100 S cm² mol⁻¹. What is its approximate molar solubility?",
+    "text": "The corrected conductivity of a very dilute saturated salt solution is \\(1.0 \\times 10^{-5} \\,\\mathrm{S\\,cm^{-1}}\\) and \\(\\Lambda ^{\\circ}_{\\mathrm{m}}\\) is \\(100 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\). What is its approximate molar solubility?",
     "options": [
-      "1.0 × 10⁻⁵ mol L⁻¹",
-      "1.0 × 10⁻³ mol L⁻¹",
-      "1.0 × 10⁻⁴ mol L⁻¹",
-      "1.0 × 10⁻⁷ mol L⁻¹"
+      "\\(1.0 \\times 10^{-5} \\,\\mathrm{mol\\,L^{-1}}\\)",
+      "\\(1.0 \\times 10^{-3} \\,\\mathrm{mol\\,L^{-1}}\\)",
+      "\\(1.0 \\times 10^{-4} \\,\\mathrm{mol\\,L^{-1}}\\)",
+      "\\(1.0 \\times 10^{-7} \\,\\mathrm{mol\\,L^{-1}}\\)"
     ],
     "correct": "C",
-    "solution": "C ≈ 1000κ/Λ°<sub>m</sub> = 1000 × 10⁻⁵/100 = 10⁻⁴ mol L⁻¹."
+    "solution": "Use the limiting molar conductivity as an approximation for this very dilute solution. \\[\\begin{aligned}C&\\approx\\frac{1000\\kappa}{\\Lambda_{\\mathrm m}^\\circ} \\\\ &=\\frac{1000(1.0\\times10^{-5})}{100} \\\\ &=1.0\\times10^{-4}\\,\\mathrm{mol\\,L^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q19",
-    "text": "At infinite dilution and fixed temperature, does the limiting contribution of Cl⁻ depend on whether it came from NaCl or KCl?",
+    "text": "At infinite dilution and fixed temperature, does the limiting contribution of \\(\\mathrm{Cl^{-}}\\) depend on whether it came from \\(\\mathrm{NaCl}\\) or \\(\\mathrm{KCl}\\)?",
     "options": [
       "It depends only on the mass of the salt weighed",
-      "Yes, it is always greater in KCl",
+      "Yes, it is always greater in \\(\\mathrm{KCl}\\)",
       "No, it is the same in the same solvent",
-      "Yes, it is always zero in NaCl"
+      "Yes, it is always zero in \\(\\mathrm{NaCl}\\)"
     ],
     "correct": "C",
     "solution": "The law assigns a characteristic limiting contribution to an ion in a specified solvent at a fixed temperature."
@@ -670,7 +674,7 @@ function startQuiz() {
   document.getElementById('name-container').style.display = 'none';
   document.getElementById('quiz-container').style.display = 'block';
   buildQuestions();
-  window.MathJax?.typesetPromise?.();
+  window.MathJax?.typesetPromise?.([document.getElementById('questions-container')]);
   startTimer();
 }
 
@@ -743,7 +747,7 @@ if (q.type === "fill") {
     const optionsHTML = entries.map(([letter, opt]) => {
       return `<label class="option-item" for="${q.id}-${letter}">
                 <input type="radio" id="${q.id}-${letter}" name="${q.id}" value="${letter}" onchange="enableSubmit('${q.id}')">
-                ${letter}. ${opt}
+                <span class="quiz-option-text">${letter}. ${opt}</span>
               </label>`;
     }).join('');
 
@@ -780,7 +784,7 @@ if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.leng
     `);
   });
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+
 }
 
 
@@ -850,8 +854,6 @@ const correct = getCorrectLetter(q);
   const btnSol = document.getElementById(`btn-sol-${q.id}`);
   if (btnSol) btnSol.style.display = "none";
 
-  // re-typeset MathJax for solution if it contains LaTeX
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
 }
 
 
@@ -1000,7 +1002,7 @@ if (chosen === null || chosen === "") {
   document.getElementById('printScoreBtn').style.display = 'inline-block';
   document.getElementById('shareWhatsappBtn').style.display = 'inline-block';
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+  window.MathJax?.typesetPromise?.([document.getElementById('scorecard')]);
 }
 
 

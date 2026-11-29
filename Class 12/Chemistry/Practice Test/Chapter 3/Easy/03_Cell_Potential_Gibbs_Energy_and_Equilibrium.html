@@ -15,6 +15,10 @@
     #quiz-container{display:none;}
     .question{border:1px solid #333;padding:15px;margin-bottom:20px;border-radius:5px;background:#1e1e1e;}
     .question h3{margin:0 0 10px;}
+.solution mjx-container[display="true"], #scoreTable mjx-container[display="true"], .option-item mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:4px 0;}
+.option-item mjx-container[display="true"]{text-align:left;margin:0.3em 0 0;}
+.quiz-option-text{flex:1;min-width:0;}
+@media (max-width:360px){.question{padding-inline:11px}.question .solution{padding-inline:8px}.question mjx-container[display="true"]{font-size:90% !important;}}
     .option-item { display: flex; align-items: center; gap: 8px; margin: 6px 0; padding: 6px 8px; border-radius: 4px; background: #2a2a2a; color: #ccc; cursor: pointer; }
     .option-item input[type="radio"] { margin: 0; }
     .submit-button,.toggle-button,.dontknow-button{margin-top:10px;padding:6px 12px;background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer;margin-right:5px;}
@@ -417,17 +421,17 @@ const Q = [
     "id": "q1",
     "text": "Which equation connects reaction Gibbs energy to cell potential?",
     "options": [
-      "Δ<sub>r</sub>G = E/(nF)",
-      "Δ<sub>r</sub>G = −nFE",
-      "Δ<sub>r</sub>G = +nFE",
-      "Δ<sub>r</sub>G = nF/E"
+      "\\(\\Delta_{\\mathrm r}G=\\frac{E}{nF}\\)",
+      "\\(\\Delta _{\\mathrm{r}}G = - nFE\\)",
+      "\\(\\Delta _{\\mathrm{r}}G = + nFE\\)",
+      "\\(\\Delta_{\\mathrm r}G=\\frac{nF}{E}\\)"
     ],
     "correct": "B",
     "solution": "Electrical work from the spontaneous reaction corresponds to a decrease in Gibbs energy."
   },
   {
     "id": "q2",
-    "text": "What does n represent in Δ<sub>r</sub>G = −nFE?",
+    "text": "What does \\(n\\) represent in \\(\\Delta _{\\mathrm{r}}G = - nFE\\)?",
     "options": [
       "Moles of electrons transferred per mole of reaction as written",
       "Number of salt-bridge ions present",
@@ -439,7 +443,7 @@ const Q = [
   },
   {
     "id": "q3",
-    "text": "What is F in Δ<sub>r</sub>G = −nFE?",
+    "text": "What is F in \\(\\Delta _{\\mathrm{r}}G = - nFE\\)?",
     "options": [
       "Freezing point",
       "Frequency",
@@ -451,11 +455,11 @@ const Q = [
   },
   {
     "id": "q4",
-    "text": "Which sign of Δ<sub>r</sub>G corresponds to a spontaneous forward reaction at constant temperature and pressure?",
+    "text": "Which sign of \\(\\Delta _{\\mathrm{r}}G\\) corresponds to a spontaneous forward reaction at constant temperature and pressure?",
     "options": [
       "Negative",
       "Positive",
-      "Always the same as the sign of E",
+      "Always the same as the sign of \\(E\\)",
       "Always zero"
     ],
     "correct": "A",
@@ -463,67 +467,67 @@ const Q = [
   },
   {
     "id": "q5",
-    "text": "If the cell potential for the forward reaction is positive, what is the sign of Δ<sub>r</sub>G?",
+    "text": "If the cell potential for the forward reaction is positive, what is the sign of \\(\\Delta _{\\mathrm{r}}G\\)?",
     "options": [
-      "Undetermined even if n is positive",
+      "Undetermined even if \\(n\\) is positive",
       "Positive",
       "Zero",
       "Negative"
     ],
     "correct": "D",
-    "solution": "The negative sign in −nFE makes the two quantities have opposite signs."
+    "solution": "The negative sign in \\(- nFE\\) makes the two quantities have opposite signs."
   },
   {
     "id": "q6",
-    "text": "If the forward reaction has Δ<sub>r</sub>G greater than zero, what is the sign of its calculated cell potential?",
+    "text": "If the forward reaction has \\(\\Delta _{\\mathrm{r}}G\\) greater than zero, what is the sign of its calculated cell potential?",
     "options": [
       "Positive",
       "Negative",
       "Zero",
-      "Always exactly +1 V"
+      "Always exactly \\(+ 1 \\,\\mathrm{V}\\)"
     ],
     "correct": "B",
-    "solution": "Rearranging gives E = −Δ<sub>r</sub>G/(nF)."
+    "solution": "Rearranging gives \\(E=-\\frac{\\Delta_{\\mathrm r}G}{nF}\\)."
   },
   {
     "id": "q7",
     "text": "What is the cell potential at equilibrium for the overall reaction?",
     "options": [
-      "1 V",
-      "0.0591 V for every cell",
-      "0 V",
-      "Equal to E° in every cell"
+      "\\(1 \\,\\mathrm{V}\\)",
+      "\\(0.0591 \\,\\mathrm{V}\\) for every cell",
+      "\\(0 \\,\\mathrm{V}\\)",
+      "Equal to \\(E^{\\circ}\\) in every cell"
     ],
     "correct": "C",
-    "solution": "At equilibrium Δ<sub>r</sub>G is zero, so E is zero."
+    "solution": "At equilibrium \\(\\Delta _{\\mathrm{r}}G\\) is zero, so \\(E\\) is zero."
   },
   {
     "id": "q8",
     "text": "Which symbol denotes the standard Gibbs energy change of a reaction?",
     "options": [
-      "E°",
-      "F",
-      "Δ<sub>r</sub>G°",
-      "Q"
+      "\\(E^{\\circ}\\)",
+      "\\(\\mathrm{F}\\)",
+      "\\(\\Delta _{\\mathrm{r}}G^{\\circ}\\)",
+      "\\(Q\\)"
     ],
     "correct": "C",
     "solution": "The degree sign indicates the standard-state quantity."
   },
   {
     "id": "q9",
-    "text": "Which relation connects Δ<sub>r</sub>G° and equilibrium constant K?",
+    "text": "Which relation connects \\(\\Delta _{\\mathrm{r}}G^{\\circ}\\) and equilibrium constant K?",
     "options": [
-      "Δ<sub>r</sub>G° = RT/K",
-      "Δ<sub>r</sub>G° = +RT ln K",
-      "Δ<sub>r</sub>G° = K/RT",
-      "Δ<sub>r</sub>G° = −RT ln K"
+      "\\(\\Delta_{\\mathrm r}G^\\circ=\\frac{RT}{K}\\)",
+      "\\(\\Delta _{\\mathrm{r}}G^{\\circ} = + RT \\ln K\\)",
+      "\\(\\Delta_{\\mathrm r}G^\\circ=\\frac{K}{RT}\\)",
+      "\\(\\Delta _{\\mathrm{r}}G^{\\circ} = - RT \\ln K\\)"
     ],
     "correct": "D",
     "solution": "This is the standard thermodynamic relation for a reaction."
   },
   {
     "id": "q10",
-    "text": "If K is greater than 1, what is the sign of E° for the reaction as written?",
+    "text": "If K is greater than \\(1\\), what is the sign of \\(E^{\\circ}\\) for the reaction as written?",
     "options": [
       "Zero",
       "Negative",
@@ -531,11 +535,11 @@ const Q = [
       "Positive"
     ],
     "correct": "D",
-    "solution": "ln K is positive, so Δ<sub>r</sub>G° is negative and E° is positive."
+    "solution": "\\(\\ln K\\) is positive, so \\(\\Delta _{\\mathrm{r}}G^{\\circ}\\) is negative and \\(E^{\\circ}\\) is positive."
   },
   {
     "id": "q11",
-    "text": "If K is less than 1, what is the sign of Δ<sub>r</sub>G°?",
+    "text": "If K is less than \\(1\\), what is the sign of \\(\\Delta _{\\mathrm{r}}G^{\\circ}\\)?",
     "options": [
       "Zero",
       "It is always equal to K in joules",
@@ -543,95 +547,95 @@ const Q = [
       "Positive"
     ],
     "correct": "D",
-    "solution": "ln K is negative, and multiplying by −RT gives a positive value."
+    "solution": "\\(\\ln K\\) is negative, and multiplying by \\(- RT\\) gives a positive value."
   },
   {
     "id": "q12",
-    "text": "What is the value of K when E° = 0?",
+    "text": "What is the value of K when \\(E^{\\circ} = 0\\)?",
     "options": [
-      "0",
-      "−1",
-      "10",
-      "1"
+      "\\(0\\)",
+      "\\(- 1\\)",
+      "\\(10\\)",
+      "\\(1\\)"
     ],
     "correct": "D",
-    "solution": "E° = 0 implies Δ<sub>r</sub>G° = 0 and hence ln K = 0."
+    "solution": "\\(E^{\\circ} = 0\\) implies \\(\\Delta _{\\mathrm{r}}G^{\\circ} = 0\\) and hence \\(\\ln K = 0\\)."
   },
   {
     "id": "q13",
-    "text": "Which expression gives E° in terms of K?",
+    "text": "Which expression gives \\(E^{\\circ}\\) in terms of K?",
     "options": [
-      "E° = RT/(nFK)",
-      "E° = (RT/nF) ln K",
-      "E° = −(RT/nF) ln K",
-      "E° = (nF/RT)K"
+      "\\(E^\\circ=\\frac{RT}{nFK}\\)",
+      "\\(E^\\circ=\\frac{RT}{nF}\\ln K\\)",
+      "\\(E^\\circ=-\\frac{RT}{nF}\\ln K\\)",
+      "\\(E^\\circ=\\frac{nF}{RT}K\\)"
     ],
     "correct": "B",
-    "solution": "Equating −nFE° and −RT ln K yields the expression."
+    "solution": "Equating \\(- nFE^{\\circ}\\) and \\(- RT \\ln K\\) yields the expression."
   },
   {
     "id": "q14",
-    "text": "What is Δ<sub>r</sub>G° if n = 1 and E° = 1.00 V? Use F = 96,500 C mol⁻¹.",
+    "text": "What is \\(\\Delta _{\\mathrm{r}}G^{\\circ}\\) if \\(n = 1\\) and \\(E^{\\circ} = 1.00 \\,\\mathrm{V}\\)? Use \\(F = 96{,}500 \\,\\mathrm{C\\,mol^{-1}}\\).",
     "options": [
-      "−193 kJ mol⁻¹",
-      "−9.65 kJ mol⁻¹",
-      "−96.5 kJ mol⁻¹",
-      "+96.5 kJ mol⁻¹"
+      "\\(- 193 \\,\\mathrm{kJ\\,mol^{-1}}\\)",
+      "\\(- 9.65 \\,\\mathrm{kJ\\,mol^{-1}}\\)",
+      "\\(- 96.5 \\,\\mathrm{kJ\\,mol^{-1}}\\)",
+      "\\(+ 96.5 \\,\\mathrm{kJ\\,mol^{-1}}\\)"
     ],
     "correct": "C",
-    "solution": "−1 × 96,500 × 1.00 J mol⁻¹ equals −96.5 kJ mol⁻¹."
+    "solution": "\\[\\begin{aligned}\\Delta_{\\mathrm r}G^\\circ&=-nFE^\\circ \\\\ &=-1\\times96{,}500\\times1.00\\,\\mathrm{J\\,mol^{-1}} \\\\ &=-96.5\\,\\mathrm{kJ\\,mol^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q15",
-    "text": "What is Δ<sub>r</sub>G° if n = 2 and E° = 0.50 V? Use F = 96,500 C mol⁻¹.",
+    "text": "What is \\(\\Delta _{\\mathrm{r}}G^{\\circ}\\) if \\(n = 2\\) and \\(E^{\\circ} = 0.50 \\,\\mathrm{V}\\)? Use \\(F = 96{,}500 \\,\\mathrm{C\\,mol^{-1}}\\).",
     "options": [
-      "−48.25 kJ mol⁻¹",
-      "−96.5 kJ mol⁻¹",
-      "−193 kJ mol⁻¹",
-      "+96.5 kJ mol⁻¹"
+      "\\(- 48.25 \\,\\mathrm{kJ\\,mol^{-1}}\\)",
+      "\\(- 96.5 \\,\\mathrm{kJ\\,mol^{-1}}\\)",
+      "\\(- 193 \\,\\mathrm{kJ\\,mol^{-1}}\\)",
+      "\\(+ 96.5 \\,\\mathrm{kJ\\,mol^{-1}}\\)"
     ],
     "correct": "B",
-    "solution": "The product nE° is 2 × 0.50 = 1.00, so Δ<sub>r</sub>G° = −96.5 kJ mol⁻¹."
+    "solution": "\\[\\begin{aligned}\\Delta_{\\mathrm r}G^\\circ&=-nFE^\\circ \\\\ &=-2\\times96{,}500\\times0.50\\,\\mathrm{J\\,mol^{-1}} \\\\ &=-96.5\\,\\mathrm{kJ\\,mol^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q16",
-    "text": "What is the maximum electrical work the reaction can supply when Δ<sub>r</sub>G = −40 kJ mol⁻¹?",
+    "text": "What is the maximum electrical work the reaction can supply when \\(\\Delta _{\\mathrm{r}}G = - 40 \\,\\mathrm{kJ\\,mol^{-1}}\\)?",
     "options": [
-      "−40 kJ per mole of reaction supplied to the surroundings",
-      "40 kJ per mole of reaction",
-      "80 kJ per mole of reaction",
-      "0 kJ per mole of reaction"
+      "\\(- 40 \\,\\mathrm{kJ}\\) per mole of reaction supplied to the surroundings",
+      "\\(40 \\,\\mathrm{kJ}\\) per mole of reaction",
+      "\\(80 \\,\\mathrm{kJ}\\) per mole of reaction",
+      "\\(0 \\,\\mathrm{kJ}\\) per mole of reaction"
     ],
     "correct": "B",
-    "solution": "The magnitude of the Gibbs energy decrease is 40 kJ mol⁻¹."
+    "solution": "The maximum work supplied equals the magnitude of the Gibbs energy decrease. \\[\\begin{aligned}w_{\\text{electrical, max}}&=-\\Delta_{\\mathrm r}G \\\\ &=40\\,\\mathrm{kJ\\,mol^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q17",
-    "text": "At 298 K, E° ≈ (0.0591/n) log₁₀ K. If n = 1 and E° = 0.0591 V, what is K?",
+    "text": "At \\(298 \\,\\mathrm{K}\\), \\(E^\\circ\\approx\\frac{0.0591}{n}\\log_{10}K\\). If \\(n = 1\\) and \\(E^{\\circ} = 0.0591 \\,\\mathrm{V}\\), what is K?",
     "options": [
-      "10",
-      "1",
-      "100",
-      "0.1"
+      "\\(10\\)",
+      "\\(1\\)",
+      "\\(100\\)",
+      "\\(0.1\\)"
     ],
     "correct": "A",
-    "solution": "Substitution gives log₁₀ K = 1."
+    "solution": "\\[\\begin{aligned}\\log_{10}K&=\\frac{1\\times0.0591}{0.0591}=1 \\\\ K&=10\\end{aligned}\\]"
   },
   {
     "id": "q18",
-    "text": "At 298 K, if n = 2 and log₁₀ K = 2, what is E°?",
+    "text": "At \\(298 \\,\\mathrm{K}\\), if \\(n = 2\\) and \\(\\log_{10} K = 2\\), what is \\(E^{\\circ}\\)?",
     "options": [
-      "0.02955 V",
-      "0.1182 V",
-      "0.0591 V",
-      "0 V"
+      "\\(0.02955 \\,\\mathrm{V}\\)",
+      "\\(0.1182 \\,\\mathrm{V}\\)",
+      "\\(0.0591 \\,\\mathrm{V}\\)",
+      "\\(0 \\,\\mathrm{V}\\)"
     ],
     "correct": "C",
-    "solution": "E° = (0.0591/2) × 2 = 0.0591 V."
+    "solution": "\\[E^\\circ=\\frac{0.0591}{2}\\times2=0.0591\\,\\mathrm V\\]"
   },
   {
     "id": "q19",
-    "text": "What happens to Δ<sub>r</sub>G° when all coefficients of a balanced redox reaction are doubled?",
+    "text": "What happens to \\(\\Delta _{\\mathrm{r}}G^{\\circ}\\) when all coefficients of a balanced redox reaction are doubled?",
     "options": [
       "It doubles",
       "It becomes zero",
@@ -643,15 +647,15 @@ const Q = [
   },
   {
     "id": "q20",
-    "text": "If a balanced reaction with E° = +0.50 V is written in reverse, what is the new E°?",
+    "text": "If a balanced reaction with \\(E^{\\circ} = + 0.50 \\,\\mathrm{V}\\) is written in reverse, what is the new \\(E^{\\circ}\\)?",
     "options": [
-      "−0.50 V",
-      "+1.00 V",
-      "+0.50 V",
-      "0 V"
+      "\\(- 0.50 \\,\\mathrm{V}\\)",
+      "\\(+ 1.00 \\,\\mathrm{V}\\)",
+      "\\(+ 0.50 \\,\\mathrm{V}\\)",
+      "\\(0 \\,\\mathrm{V}\\)"
     ],
     "correct": "A",
-    "solution": "Reversing the reaction changes the signs of both Δ<sub>r</sub>G° and E°."
+    "solution": "Reversing the reaction changes the signs of both \\(\\Delta _{\\mathrm{r}}G^{\\circ}\\) and \\(E^{\\circ}\\)."
   }
 ];
 
@@ -670,7 +674,7 @@ function startQuiz() {
   document.getElementById('name-container').style.display = 'none';
   document.getElementById('quiz-container').style.display = 'block';
   buildQuestions();
-  window.MathJax?.typesetPromise?.();
+  window.MathJax?.typesetPromise?.([document.getElementById('questions-container')]);
   startTimer();
 }
 
@@ -743,7 +747,7 @@ if (q.type === "fill") {
     const optionsHTML = entries.map(([letter, opt]) => {
       return `<label class="option-item" for="${q.id}-${letter}">
                 <input type="radio" id="${q.id}-${letter}" name="${q.id}" value="${letter}" onchange="enableSubmit('${q.id}')">
-                ${letter}. ${opt}
+                <span class="quiz-option-text">${letter}. ${opt}</span>
               </label>`;
     }).join('');
 
@@ -780,7 +784,7 @@ if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.leng
     `);
   });
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+
 }
 
 
@@ -850,8 +854,6 @@ const correct = getCorrectLetter(q);
   const btnSol = document.getElementById(`btn-sol-${q.id}`);
   if (btnSol) btnSol.style.display = "none";
 
-  // re-typeset MathJax for solution if it contains LaTeX
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
 }
 
 
@@ -1000,7 +1002,7 @@ if (chosen === null || chosen === "") {
   document.getElementById('printScoreBtn').style.display = 'inline-block';
   document.getElementById('shareWhatsappBtn').style.display = 'inline-block';
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+  window.MathJax?.typesetPromise?.([document.getElementById('scorecard')]);
 }
 
 

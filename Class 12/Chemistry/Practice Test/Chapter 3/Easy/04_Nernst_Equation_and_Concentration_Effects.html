@@ -15,6 +15,10 @@
     #quiz-container{display:none;}
     .question{border:1px solid #333;padding:15px;margin-bottom:20px;border-radius:5px;background:#1e1e1e;}
     .question h3{margin:0 0 10px;}
+.solution mjx-container[display="true"], #scoreTable mjx-container[display="true"], .option-item mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:4px 0;}
+.option-item mjx-container[display="true"]{text-align:left;margin:0.3em 0 0;}
+.quiz-option-text{flex:1;min-width:0;}
+@media (max-width:360px){.question{padding-inline:11px}.question .solution{padding-inline:8px}.question mjx-container[display="true"]{font-size:90% !important;}}
     .option-item { display: flex; align-items: center; gap: 8px; margin: 6px 0; padding: 6px 8px; border-radius: 4px; background: #2a2a2a; color: #ccc; cursor: pointer; }
     .option-item input[type="radio"] { margin: 0; }
     .submit-button,.toggle-button,.dontknow-button{margin-top:10px;padding:6px 12px;background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer;margin-right:5px;}
@@ -427,19 +431,19 @@ const Q = [
   },
   {
     "id": "q2",
-    "text": "At 298 K, which is the usual base-10 form of the cell Nernst equation?",
+    "text": "At \\(298 \\,\\mathrm{K}\\), which is the usual base-\\(10\\) form of the cell Nernst equation?",
     "options": [
-      "E = E° − (n/0.0591) log₁₀ Q",
-      "E = E° − (0.0591/n) log₁₀ Q",
-      "E = E° + (0.0591/n) log₁₀ Q",
-      "E = (0.0591/n) Q"
+      "\\(E=E^\\circ-\\frac{n}{0.0591}\\log_{10}Q\\)",
+      "\\(E=E^\\circ-\\frac{0.0591}{n}\\log_{10}Q\\)",
+      "\\(E=E^\\circ+\\frac{0.0591}{n}\\log_{10}Q\\)",
+      "\\(E=\\frac{0.0591}{n}Q\\)"
     ],
     "correct": "B",
-    "solution": "The concentration correction is subtracted from E° when Q is used."
+    "solution": "The concentration correction is subtracted from \\(E^{\\circ}\\) when \\(Q\\) is used."
   },
   {
     "id": "q3",
-    "text": "What does Q mean in the Nernst equation?",
+    "text": "What does \\(Q\\) mean in the Nernst equation?",
     "options": [
       "The number of electrodes",
       "Heat released by the wire",
@@ -447,26 +451,26 @@ const Q = [
       "Reaction quotient"
     ],
     "correct": "D",
-    "solution": "Q describes the activities of products and reactants at the current composition."
+    "solution": "\\(Q\\) describes the activities of products and reactants at the current composition."
   },
   {
     "id": "q4",
-    "text": "What is Q for Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s) in the dilute-solution approximation?",
+    "text": "What is \\(Q\\) for \\(\\mathrm{Zn(s)} + \\mathrm{Cu^{2+}(aq)} \\longrightarrow \\mathrm{Zn^{2+}(aq)} + \\mathrm{Cu(s)}\\) in the dilute-solution approximation?",
     "options": [
-      "[Cu²⁺][Zn²⁺]",
-      "[Zn²⁺]²/[Cu²⁺]²",
-      "[Zn²⁺]/[Cu²⁺]",
-      "[Cu²⁺]/[Zn²⁺]"
+      "\\([ \\mathrm{Cu^{2+}} ] [ \\mathrm{Zn^{2+}} ]\\)",
+      "\\(\\frac{[ \\mathrm{Zn^{2+}} ] ^{2}}{[ \\mathrm{Cu^{2+}} ] ^{2}}\\)",
+      "\\(\\frac{[ \\mathrm{Zn^{2+}} ]}{[ \\mathrm{Cu^{2+}} ]}\\)",
+      "\\(\\frac{[ \\mathrm{Cu^{2+}} ]}{[ \\mathrm{Zn^{2+}} ]}\\)"
     ],
     "correct": "C",
-    "solution": "Pure metals are omitted, and each ion has coefficient 1 in the balanced reaction."
+    "solution": "Pure metals are omitted, and each ion has coefficient \\(1\\) in the balanced reaction."
   },
   {
     "id": "q5",
-    "text": "Why is solid copper omitted from Q for the Daniell cell?",
+    "text": "Why is solid copper omitted from \\(Q\\) for the Daniell cell?",
     "options": [
       "It is always an aqueous species",
-      "Its activity as a pure solid is 1",
+      "Its activity as a pure solid is \\(1\\)",
       "It is already included as a negative concentration",
       "It has no atoms"
     ],
@@ -475,147 +479,147 @@ const Q = [
   },
   {
     "id": "q6",
-    "text": "When Q = 1, what does the Nernst equation give?",
+    "text": "When \\(Q = 1\\), what does the Nernst equation give?",
     "options": [
-      "E = −E°",
-      "E = 2E°",
-      "E = E°",
-      "E = 0 for every cell"
+      "\\(E = - E^{\\circ}\\)",
+      "\\(E = 2 E^{\\circ}\\)",
+      "\\(E = E^{\\circ}\\)",
+      "\\(E = 0\\) for every cell"
     ],
     "correct": "C",
-    "solution": "The logarithm of 1 is zero."
+    "solution": "The logarithm of \\(1\\) is zero."
   },
   {
     "id": "q7",
-    "text": "What is the relationship between E and E° when Q is greater than 1?",
+    "text": "What is the relationship between \\(E\\) and \\(E^{\\circ}\\) when \\(Q\\) is greater than \\(1\\)?",
     "options": [
-      "E is less than E°",
-      "E always equals E°",
-      "E is greater than E°",
-      "E must be exactly zero"
+      "\\(E\\) is less than \\(E^{\\circ}\\)",
+      "\\(E\\) always equals \\(E^{\\circ}\\)",
+      "\\(E\\) is greater than \\(E^{\\circ}\\)",
+      "\\(E\\) must be exactly zero"
     ],
     "correct": "A",
-    "solution": "A positive log₁₀ Q makes the correction term positive, and it is subtracted."
+    "solution": "A positive \\(\\log_{10} Q\\) makes the correction term positive, and it is subtracted."
   },
   {
     "id": "q8",
-    "text": "What is the relationship between E and E° when Q is less than 1?",
+    "text": "What is the relationship between \\(E\\) and \\(E^{\\circ}\\) when \\(Q\\) is less than \\(1\\)?",
     "options": [
-      "E is always negative",
-      "E is less than E°",
-      "E is greater than E°",
-      "E is always 0"
+      "\\(E\\) is always negative",
+      "\\(E\\) is less than \\(E^{\\circ}\\)",
+      "\\(E\\) is greater than \\(E^{\\circ}\\)",
+      "\\(E\\) is always \\(0\\)"
     ],
     "correct": "C",
-    "solution": "A negative log₁₀ Q makes the subtracted term increase E."
+    "solution": "A negative \\(\\log_{10} Q\\) makes the subtracted term increase \\(E\\)."
   },
   {
     "id": "q9",
-    "text": "If [Zn²⁺] increases at constant [Cu²⁺] in a Daniell cell, what happens to E?",
+    "text": "If \\([ \\mathrm{Zn^{2+}} ]\\) increases at constant \\([ \\mathrm{Cu^{2+}} ]\\) in a Daniell cell, what happens to \\(E\\)?",
     "options": [
       "It does not change",
       "It decreases",
       "It increases",
-      "It becomes E° regardless of concentration"
+      "It becomes \\(E^{\\circ}\\) regardless of concentration"
     ],
     "correct": "B",
-    "solution": "Q increases, making the Nernst correction larger."
+    "solution": "\\(Q\\) increases, making the Nernst correction larger."
   },
   {
     "id": "q10",
-    "text": "If [Cu²⁺] increases at constant [Zn²⁺] in a Daniell cell, what happens to E?",
+    "text": "If \\([ \\mathrm{Cu^{2+}} ]\\) increases at constant \\([ \\mathrm{Zn^{2+}} ]\\) in a Daniell cell, what happens to \\(E\\)?",
     "options": [
-      "It always stays at 0 V",
+      "It always stays at \\(0 \\,\\mathrm{V}\\)",
       "It must change sign",
       "It increases",
       "It decreases"
     ],
     "correct": "C",
-    "solution": "The denominator of Q increases, so Q decreases and E rises."
+    "solution": "The denominator of \\(Q\\) increases, so \\(Q\\) decreases and \\(E\\) rises."
   },
   {
     "id": "q11",
-    "text": "What is the value of Q at chemical equilibrium?",
+    "text": "What is the value of \\(Q\\) at chemical equilibrium?",
     "options": [
-      "K",
-      "nF",
-      "1 for every reaction",
-      "0"
+      "\\(\\mathrm{K}\\)",
+      "\\(nF\\)",
+      "\\(1\\) for every reaction",
+      "\\(0\\)"
     ],
     "correct": "A",
     "solution": "The equilibrium constant is the value of the reaction quotient at equilibrium."
   },
   {
     "id": "q12",
-    "text": "If Q = K in the Nernst equation, what value does E have?",
+    "text": "If \\(Q = K\\) in the Nernst equation, what value does \\(E\\) have?",
     "options": [
-      "0 V",
-      "1.00 V",
-      "E° for every cell",
-      "0.0591 V for every cell"
+      "\\(0 \\,\\mathrm{V}\\)",
+      "\\(1.00 \\,\\mathrm{V}\\)",
+      "\\(E^{\\circ}\\) for every cell",
+      "\\(0.0591 \\,\\mathrm{V}\\) for every cell"
     ],
     "correct": "A",
     "solution": "There is no net driving force at equilibrium."
   },
   {
     "id": "q13",
-    "text": "At 298 K, what is the correction E° − E when n = 1 and Q = 10?",
+    "text": "At \\(298 \\,\\mathrm{K}\\), what is the correction \\(E^{\\circ} - E\\) when \\(n = 1\\) and \\(Q = 10\\)?",
     "options": [
-      "0 V",
-      "0.02955 V",
-      "0.591 V",
-      "0.0591 V"
+      "\\(0 \\,\\mathrm{V}\\)",
+      "\\(0.02955 \\,\\mathrm{V}\\)",
+      "\\(0.591 \\,\\mathrm{V}\\)",
+      "\\(0.0591 \\,\\mathrm{V}\\)"
     ],
     "correct": "D",
-    "solution": "log₁₀ 10 = 1, so the correction is 0.0591 V."
+    "solution": "\\[E^\\circ-E=\\frac{0.0591}{1}\\log_{10}(10)=0.0591\\,\\mathrm V\\]"
   },
   {
     "id": "q14",
-    "text": "At 298 K, what is E for a cell with E° = 1.10 V, n = 2, and Q = 100? Round to three decimals.",
+    "text": "At \\(298 \\,\\mathrm{K}\\), what is \\(E\\) for a cell with \\(E^{\\circ} = 1.10 \\,\\mathrm{V}\\), \\(n = 2\\), and \\(Q = 100\\)? Round to three decimals.",
     "options": [
-      "1.100 V",
-      "0.982 V",
-      "1.159 V",
-      "1.041 V"
+      "\\(1.100 \\,\\mathrm{V}\\)",
+      "\\(0.982 \\,\\mathrm{V}\\)",
+      "\\(1.159 \\,\\mathrm{V}\\)",
+      "\\(1.041 \\,\\mathrm{V}\\)"
     ],
     "correct": "D",
-    "solution": "E = 1.10 − (0.0591/2) × 2 = 1.0409 V."
+    "solution": "\\[\\begin{aligned}E&=1.10-\\frac{0.0591}{2}\\log_{10}(100) \\\\ &=1.0409\\,\\mathrm V \\\\ &\\approx1.041\\,\\mathrm V\\end{aligned}\\]"
   },
   {
     "id": "q15",
-    "text": "For a reaction with E° = 0.50 V, n = 1, and Q = 0.10 at 298 K, what is E to three decimals?",
+    "text": "For a reaction with \\(E^{\\circ} = 0.50 \\,\\mathrm{V}\\), \\(n = 1\\), and \\(Q = 0.10\\) at \\(298 \\,\\mathrm{K}\\), what is \\(E\\) to three decimals?",
     "options": [
-      "0.441 V",
-      "0.059 V",
-      "0.500 V",
-      "0.559 V"
+      "\\(0.441 \\,\\mathrm{V}\\)",
+      "\\(0.059 \\,\\mathrm{V}\\)",
+      "\\(0.500 \\,\\mathrm{V}\\)",
+      "\\(0.559 \\,\\mathrm{V}\\)"
     ],
     "correct": "D",
-    "solution": "The logarithm is −1, so E = 0.50 + 0.0591 V."
+    "solution": "\\[\\begin{aligned}E&=0.50-\\frac{0.0591}{1}\\log_{10}(0.10) \\\\ &=0.5591\\,\\mathrm V \\\\ &\\approx0.559\\,\\mathrm V\\end{aligned}\\]"
   },
   {
     "id": "q16",
-    "text": "For M²⁺ + 2e⁻ → M(s), what is the concentration-based expression for Q?",
+    "text": "For \\(\\mathrm{M^{2+}} + 2 \\mathrm{e^-} \\longrightarrow \\mathrm{M(s)}\\), what is the concentration-based expression for \\(Q\\)?",
     "options": [
-      "1/[M²⁺]",
-      "[M²⁺]²",
-      "[M²⁺]",
-      "[M²⁺]/2"
+      "\\(\\frac{1}{[ \\mathrm{M^{2+}} ]}\\)",
+      "\\([ \\mathrm{M^{2+}} ] ^{2}\\)",
+      "\\([ \\mathrm{M^{2+}} ]\\)",
+      "\\(\\frac{[ \\mathrm{M^{2+}} ]}{2}\\)"
     ],
     "correct": "A",
-    "solution": "Pure M has unit activity, and M²⁺ is a reactant with coefficient 1."
+    "solution": "Pure \\(M\\) has unit activity, and \\(\\mathrm{M^{2+}}\\) is a reactant with coefficient \\(1\\)."
   },
   {
     "id": "q17",
-    "text": "For a metal-ion reduction M²⁺ + 2e⁻ → M(s), how does its reduction potential change as [M²⁺] increases?",
+    "text": "For a metal-ion reduction \\(\\mathrm{M^{2+}} + 2 \\mathrm{e^-} \\longrightarrow \\mathrm{M(s)}\\), how does its reduction potential change as \\([ \\mathrm{M^{2+}} ]\\) increases?",
     "options": [
-      "It stays fixed at E°",
+      "It stays fixed at \\(E^{\\circ}\\)",
       "It becomes zero regardless of concentration",
       "It becomes more positive",
       "It becomes less positive"
     ],
     "correct": "C",
-    "solution": "Q = 1/[M²⁺] falls, so the reduction potential increases."
+    "solution": "\\(Q=\\frac{1}{[\\mathrm{M}^{2+}]}\\) falls, so the reduction potential increases."
   },
   {
     "id": "q18",
@@ -634,16 +638,16 @@ const Q = [
     "text": "For an ideal concentration cell with identical electrodes, what is its voltage once both ion activities are equal?",
     "options": [
       "Half of the standard voltage of a Daniell cell",
-      "0 V",
-      "0.0591 V regardless of concentration",
-      "1 V"
+      "\\(0 \\,\\mathrm{V}\\)",
+      "\\(0.0591 \\,\\mathrm{V}\\) regardless of concentration",
+      "\\(1 \\,\\mathrm{V}\\)"
     ],
     "correct": "B",
     "solution": "Equal activities give equal electrode potentials."
   },
   {
     "id": "q20",
-    "text": "What determines the value of the RT/(nF) factor in the natural-log form of the Nernst equation, apart from constants R and F?",
+    "text": "What determines the value of the \\(\\frac{RT}{nF}\\) factor in the natural-log form of the Nernst equation, apart from constants \\(R\\) and F?",
     "options": [
       "Pressure alone",
       "Temperature and the number of electrons transferred",
@@ -651,7 +655,7 @@ const Q = [
       "Salt-bridge length and wire length"
     ],
     "correct": "B",
-    "solution": "The factor is proportional to absolute temperature and inversely proportional to n."
+    "solution": "The factor is proportional to absolute temperature and inversely proportional to \\(n\\)."
   }
 ];
 
@@ -670,7 +674,7 @@ function startQuiz() {
   document.getElementById('name-container').style.display = 'none';
   document.getElementById('quiz-container').style.display = 'block';
   buildQuestions();
-  window.MathJax?.typesetPromise?.();
+  window.MathJax?.typesetPromise?.([document.getElementById('questions-container')]);
   startTimer();
 }
 
@@ -743,7 +747,7 @@ if (q.type === "fill") {
     const optionsHTML = entries.map(([letter, opt]) => {
       return `<label class="option-item" for="${q.id}-${letter}">
                 <input type="radio" id="${q.id}-${letter}" name="${q.id}" value="${letter}" onchange="enableSubmit('${q.id}')">
-                ${letter}. ${opt}
+                <span class="quiz-option-text">${letter}. ${opt}</span>
               </label>`;
     }).join('');
 
@@ -780,7 +784,7 @@ if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.leng
     `);
   });
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+
 }
 
 
@@ -850,8 +854,6 @@ const correct = getCorrectLetter(q);
   const btnSol = document.getElementById(`btn-sol-${q.id}`);
   if (btnSol) btnSol.style.display = "none";
 
-  // re-typeset MathJax for solution if it contains LaTeX
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
 }
 
 
@@ -1000,7 +1002,7 @@ if (chosen === null || chosen === "") {
   document.getElementById('printScoreBtn').style.display = 'inline-block';
   document.getElementById('shareWhatsappBtn').style.display = 'inline-block';
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+  window.MathJax?.typesetPromise?.([document.getElementById('scorecard')]);
 }
 
 

@@ -15,6 +15,10 @@
     #quiz-container{display:none;}
     .question{border:1px solid #333;padding:15px;margin-bottom:20px;border-radius:5px;background:#1e1e1e;}
     .question h3{margin:0 0 10px;}
+.solution mjx-container[display="true"], #scoreTable mjx-container[display="true"], .option-item mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:4px 0;}
+.option-item mjx-container[display="true"]{text-align:left;margin:0.3em 0 0;}
+.quiz-option-text{flex:1;min-width:0;}
+@media (max-width:360px){.question{padding-inline:11px}.question .solution{padding-inline:8px}.question mjx-container[display="true"]{font-size:90% !important;}}
     .option-item { display: flex; align-items: center; gap: 8px; margin: 6px 0; padding: 6px 8px; border-radius: 4px; background: #2a2a2a; color: #ccc; cursor: pointer; }
     .option-item input[type="radio"] { margin: 0; }
     .submit-button,.toggle-button,.dontknow-button{margin-top:10px;padding:6px 12px;background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer;margin-right:5px;}
@@ -427,79 +431,79 @@ const Q = [
   },
   {
     "id": "q2",
-    "text": "With κ in S cm⁻¹ and C in mol L⁻¹, which expression gives Λ<sub>m</sub> in S cm² mol⁻¹?",
+    "text": "With \\(\\kappa \\) in \\(\\mathrm{S\\,cm^{-1}}\\) and C in \\(\\mathrm{mol\\,L^{-1}}\\), which expression gives \\(\\Lambda _{\\mathrm{m}}\\) in \\(\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)?",
     "options": [
-      "1000κ/C",
-      "1000C/κ",
-      "κC/1000",
-      "κ/(1000C)"
+      "\\(\\frac{1000 \\kappa}{C}\\)",
+      "\\(\\frac{1000 \\,\\mathrm{C}}{\\kappa}\\)",
+      "\\(\\frac{\\kappa C}{1000}\\)",
+      "\\(\\frac{\\kappa}{( 1000 \\,\\mathrm{C} )}\\)"
     ],
     "correct": "A",
-    "solution": "The factor 1000 converts litres to cubic centimetres in this unit convention."
+    "solution": "The factor \\(1000\\) converts litres to cubic centimetres in this unit convention."
   },
   {
     "id": "q3",
     "text": "What is the SI unit of molar conductivity?",
     "options": [
-      "S m⁻² mol",
-      "S m⁻¹",
-      "S m² mol⁻¹",
-      "Ω m"
+      "\\(\\mathrm{S\\,m^{-2}\\,mol}\\)",
+      "\\(\\mathrm{S\\,m^{-1}}\\)",
+      "\\(\\mathrm{S\\,m^{2}\\,mol^{-1}}\\)",
+      "\\(\\mathrm{\\Omega\\,m}\\)"
     ],
     "correct": "C",
-    "solution": "Conductivity in S m⁻¹ divided by concentration in mol m⁻³ gives S m² mol⁻¹."
+    "solution": "Conductivity in \\(\\mathrm{S\\,m^{-1}}\\) divided by concentration in \\(\\mathrm{mol\\,m^{-3}}\\) gives \\(\\mathrm{S\\,m^{2}\\,mol^{-1}}\\)."
   },
   {
     "id": "q4",
-    "text": "If κ = 0.010 S cm⁻¹ and C = 0.10 mol L⁻¹, what is Λ<sub>m</sub>?",
+    "text": "If \\(\\kappa  = 0.010 \\,\\mathrm{S\\,cm^{-1}}\\) and \\(C = 0.10 \\,\\mathrm{mol\\,L^{-1}}\\), what is \\(\\Lambda _{\\mathrm{m}}\\)?",
     "options": [
-      "1000 S cm² mol⁻¹",
-      "10 S cm² mol⁻¹",
-      "100 S cm² mol⁻¹",
-      "1.0 S cm² mol⁻¹"
+      "\\(1000 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)",
+      "\\(10 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)",
+      "\\(100 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)",
+      "\\(1.0 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\)"
     ],
     "correct": "C",
-    "solution": "Λ<sub>m</sub> = 1000 × 0.010/0.10 = 100 S cm² mol⁻¹."
+    "solution": "Use conductivity in siemens per centimetre and concentration in moles per litre. \\[\\begin{aligned}\\Lambda_{\\mathrm m}&=\\frac{1000\\kappa}{C} \\\\ &=\\frac{1000\\times0.010}{0.10} \\\\ &=100\\,\\mathrm{S\\,cm^2\\,mol^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q5",
-    "text": "A solution has Λ<sub>m</sub> = 120 S cm² mol⁻¹ and C = 0.050 mol L⁻¹. What is κ?",
+    "text": "A solution has \\(\\Lambda _{\\mathrm{m}} = 120 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\) and \\(C = 0.050 \\,\\mathrm{mol\\,L^{-1}}\\). What is \\(\\kappa \\)?",
     "options": [
-      "0.060 S cm⁻¹",
-      "0.0060 S cm⁻¹",
-      "6.0 S cm⁻¹",
-      "0.00060 S cm⁻¹"
+      "\\(0.060 \\,\\mathrm{S\\,cm^{-1}}\\)",
+      "\\(0.0060 \\,\\mathrm{S\\,cm^{-1}}\\)",
+      "\\(6.0 \\,\\mathrm{S\\,cm^{-1}}\\)",
+      "\\(0.00060 \\,\\mathrm{S\\,cm^{-1}}\\)"
     ],
     "correct": "B",
-    "solution": "Rearranging gives κ = 120 × 0.050/1000 = 0.0060 S cm⁻¹."
+    "solution": "Rearrange the molar conductivity formula to find conductivity. \\[\\begin{aligned}\\kappa&=\\frac{\\Lambda_{\\mathrm m}C}{1000} \\\\ &=\\frac{120\\times0.050}{1000} \\\\ &=0.0060\\,\\mathrm{S\\,cm^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q6",
-    "text": "If κ = 0.0020 S cm⁻¹ and Λ<sub>m</sub> = 100 S cm² mol⁻¹, what is C?",
+    "text": "If \\(\\kappa  = 0.0020 \\,\\mathrm{S\\,cm^{-1}}\\) and \\(\\Lambda _{\\mathrm{m}} = 100 \\,\\mathrm{S\\,cm^{2}\\,mol^{-1}}\\), what is C?",
     "options": [
-      "2.0 mol L⁻¹",
-      "0.20 mol L⁻¹",
-      "0.0020 mol L⁻¹",
-      "0.020 mol L⁻¹"
+      "\\(2.0 \\,\\mathrm{mol\\,L^{-1}}\\)",
+      "\\(0.20 \\,\\mathrm{mol\\,L^{-1}}\\)",
+      "\\(0.0020 \\,\\mathrm{mol\\,L^{-1}}\\)",
+      "\\(0.020 \\,\\mathrm{mol\\,L^{-1}}\\)"
     ],
     "correct": "D",
-    "solution": "C = 1000κ/Λ<sub>m</sub> = 2.0/100 = 0.020 mol L⁻¹."
+    "solution": "Rearrange the molar conductivity formula to find concentration. \\[\\begin{aligned}C&=\\frac{1000\\kappa}{\\Lambda_{\\mathrm m}} \\\\ &=\\frac{1000\\times0.0020}{100} \\\\ &=0.020\\,\\mathrm{mol\\,L^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q7",
-    "text": "Which volume contains one mole of electrolyte in a 0.20 mol L⁻¹ solution?",
+    "text": "Which volume contains one mole of electrolyte in a \\(0.20 \\,\\mathrm{mol\\,L^{-1}}\\) solution?",
     "options": [
-      "0.50 L",
-      "2.0 L",
-      "0.20 L",
-      "5.0 L"
+      "\\(0.50 \\,\\mathrm{L}\\)",
+      "\\(2.0 \\,\\mathrm{L}\\)",
+      "\\(0.20 \\,\\mathrm{L}\\)",
+      "\\(5.0 \\,\\mathrm{L}\\)"
     ],
     "correct": "D",
-    "solution": "Volume = amount/concentration = 1/0.20 = 5.0 L."
+    "solution": "\\[\\begin{aligned}V&=\\frac{n}{C} \\\\ &=\\frac{1\\,\\mathrm{mol}}{0.20\\,\\mathrm{mol\\,L^{-1}}} \\\\ &=5.0\\,\\mathrm L\\end{aligned}\\]"
   },
   {
     "id": "q8",
-    "text": "Which quantity is needed with κ to calculate equivalent conductivity in S cm² equiv⁻¹?",
+    "text": "Which quantity is needed with \\(\\kappa \\) to calculate equivalent conductivity in \\(\\mathrm{S\\,cm^{2}\\,equiv^{-1}}\\)?",
     "options": [
       "The molar mass of the solvent alone",
       "Only the measured voltage",
@@ -507,47 +511,47 @@ const Q = [
       "The volume in millilitres without concentration"
     ],
     "correct": "C",
-    "solution": "Equivalent conductivity is κ multiplied by the solution volume containing one equivalent."
+    "solution": "Equivalent conductivity is \\(\\kappa \\) multiplied by the solution volume containing one equivalent."
   },
   {
     "id": "q9",
-    "text": "If N is in equiv L⁻¹ and κ is in S cm⁻¹, which formula gives Λ<sub>eq</sub>?",
+    "text": "If \\(N\\) is in \\(\\mathrm{equiv\\,L^{-1}}\\) and \\(\\kappa \\) is in \\(\\mathrm{S\\,cm^{-1}}\\), which formula gives \\(\\Lambda _{\\mathrm{eq}}\\)?",
     "options": [
-      "κN",
-      "1000N/κ",
-      "1000κ/N",
-      "N/(1000κ)"
+      "\\(\\kappa N\\)",
+      "\\(\\frac{1000 N}{\\kappa}\\)",
+      "\\(\\frac{1000 \\kappa}{N}\\)",
+      "\\(\\frac{N}{( 1000 \\kappa  )}\\)"
     ],
     "correct": "C",
-    "solution": "One equivalent occupies 1000/N cm³, giving Λ<sub>eq</sub> = 1000κ/N."
+    "solution": "One equivalent occupies \\(\\frac{1000}{N \\mathrm{cm^{3}}}\\), giving \\(\\Lambda_{\\mathrm{eq}}=\\frac{1000\\kappa}{N}\\)."
   },
   {
     "id": "q10",
-    "text": "If κ = 0.0080 S cm⁻¹ and N = 0.10 equiv L⁻¹, what is Λ<sub>eq</sub>?",
+    "text": "If \\(\\kappa  = 0.0080 \\,\\mathrm{S\\,cm^{-1}}\\) and \\(N = 0.10 \\,\\mathrm{equiv\\,L^{-1}}\\), what is \\(\\Lambda _{\\mathrm{eq}}\\)?",
     "options": [
-      "80 S cm² equiv⁻¹",
-      "0.08 S cm² equiv⁻¹",
-      "8 S cm² equiv⁻¹",
-      "800 S cm² equiv⁻¹"
+      "\\(80 \\,\\mathrm{S\\,cm^{2}\\,equiv^{-1}}\\)",
+      "\\(0.08 \\,\\mathrm{S\\,cm^{2}\\,equiv^{-1}}\\)",
+      "\\(8 \\,\\mathrm{S\\,cm^{2}\\,equiv^{-1}}\\)",
+      "\\(800 \\,\\mathrm{S\\,cm^{2}\\,equiv^{-1}}\\)"
     ],
     "correct": "A",
-    "solution": "Λ<sub>eq</sub> = 1000 × 0.0080/0.10 = 80 S cm² equiv⁻¹."
+    "solution": "\\[\\begin{aligned}\\Lambda_{\\mathrm{eq}}&=\\frac{1000\\kappa}{N} \\\\ &=\\frac{1000\\times0.0080}{0.10} \\\\ &=80\\,\\mathrm{S\\,cm^2\\,equiv^{-1}}\\end{aligned}\\]"
   },
   {
     "id": "q11",
-    "text": "For an electrolyte defined to have 2 equivalents per mole, how does Λ<sub>eq</sub> compare with Λ<sub>m</sub>?",
+    "text": "For an electrolyte defined to have \\(2\\) equivalents per mole, how does \\(\\Lambda _{\\mathrm{eq}}\\) compare with \\(\\Lambda _{\\mathrm{m}}\\)?",
     "options": [
-      "Λ<sub>eq</sub> is four times Λ<sub>m</sub>",
-      "Λ<sub>eq</sub> is half of Λ<sub>m</sub>",
-      "Λ<sub>eq</sub> is twice Λ<sub>m</sub>",
+      "\\(\\Lambda _{\\mathrm{eq}}\\) is four times \\(\\Lambda _{\\mathrm{m}}\\)",
+      "\\(\\Lambda _{\\mathrm{eq}}\\) is half of \\(\\Lambda _{\\mathrm{m}}\\)",
+      "\\(\\Lambda _{\\mathrm{eq}}\\) is twice \\(\\Lambda _{\\mathrm{m}}\\)",
       "They are always numerically equal"
     ],
     "correct": "B",
-    "solution": "N = 2C, so Λ<sub>eq</sub> = 1000κ/(2C)."
+    "solution": "\\(N=2C\\), so \\(\\Lambda_{\\mathrm{eq}}=\\frac{1000\\kappa}{2C}\\)."
   },
   {
     "id": "q12",
-    "text": "What usually happens to κ when an aqueous electrolyte is diluted with water at fixed temperature?",
+    "text": "What usually happens to \\(\\kappa \\) when an aqueous electrolyte is diluted with water at fixed temperature?",
     "options": [
       "It stays exactly constant",
       "It turns negative",
@@ -559,7 +563,7 @@ const Q = [
   },
   {
     "id": "q13",
-    "text": "What generally happens to Λ<sub>m</sub> for an electrolyte on dilution?",
+    "text": "What generally happens to \\(\\Lambda _{\\mathrm{m}}\\) for an electrolyte on dilution?",
     "options": [
       "It is always constant",
       "It decreases to zero",
@@ -583,19 +587,19 @@ const Q = [
   },
   {
     "id": "q15",
-    "text": "Which shows a steeper increase in molar conductivity on dilution, acetic acid or NaCl?",
+    "text": "Which shows a steeper increase in molar conductivity on dilution, acetic acid or \\(\\mathrm{NaCl}\\)?",
     "options": [
       "Acetic acid",
       "Both always increase by exactly the same amount",
       "Neither changes on dilution",
-      "NaCl"
+      "\\(\\mathrm{NaCl}\\)"
     ],
     "correct": "A",
     "solution": "Acetic acid is weak and becomes substantially more ionized on dilution."
   },
   {
     "id": "q16",
-    "text": "For a dilute strong electrolyte, plotting Λ<sub>m</sub> against which variable gives an approximately straight line?",
+    "text": "For a dilute strong electrolyte, plotting \\(\\Lambda _{\\mathrm{m}}\\) against which variable gives an approximately straight line?",
     "options": [
       "Reciprocal of concentration squared",
       "Square root of concentration",
@@ -603,11 +607,11 @@ const Q = [
       "Total volume squared"
     ],
     "correct": "B",
-    "solution": "For dilute strong electrolytes, Λ<sub>m</sub> ≈ Λ°<sub>m</sub> − A√C."
+    "solution": "For dilute strong electrolytes, \\(\\Lambda_{\\mathrm m}\\approx\\Lambda_{\\mathrm m}^{\\circ}-A\\sqrt C\\)."
   },
   {
     "id": "q17",
-    "text": "What does the intercept at √C = 0 give for a dilute strong electrolyte on this plot?",
+    "text": "What does the intercept at \\(\\sqrt C = 0\\) give for a dilute strong electrolyte on this plot?",
     "options": [
       "Limiting molar conductivity",
       "The Faraday constant",
@@ -619,19 +623,19 @@ const Q = [
   },
   {
     "id": "q18",
-    "text": "What does Λ°<sub>m</sub> denote?",
+    "text": "What does \\(\\Lambda ^{\\circ}_{\\mathrm{m}}\\) denote?",
     "options": [
       "Molar conductivity at infinite dilution",
       "The highest possible concentration",
       "The electrical charge on one mole of electrons",
-      "Molar conductivity at 1 mol L⁻¹ by definition"
+      "Molar conductivity at \\(1 \\,\\mathrm{mol\\,L^{-1}}\\) by definition"
     ],
     "correct": "A",
     "solution": "The superscript here identifies the limiting value as concentration tends to zero."
   },
   {
     "id": "q19",
-    "text": "Why is direct straight-line extrapolation of Λ<sub>m</sub> versus √C unsuitable for a weak electrolyte?",
+    "text": "Why is direct straight-line extrapolation of \\(\\Lambda _{\\mathrm{m}}\\) versus \\(\\sqrt C\\) unsuitable for a weak electrolyte?",
     "options": [
       "Weak electrolytes do not dissolve in any solvent",
       "The plot is strongly curved because ionization changes on dilution",
@@ -645,13 +649,13 @@ const Q = [
     "id": "q20",
     "text": "At fixed temperature, which symbol refers to conductivity rather than molar conductivity?",
     "options": [
-      "Λ<sub>m</sub>",
-      "Λ°<sub>m</sub>",
-      "Λ<sub>eq</sub>",
-      "κ"
+      "\\(\\Lambda _{\\mathrm{m}}\\)",
+      "\\(\\Lambda ^{\\circ}_{\\mathrm{m}}\\)",
+      "\\(\\Lambda _{\\mathrm{eq}}\\)",
+      "\\(\\kappa \\)"
     ],
     "correct": "D",
-    "solution": "κ is conductivity, while the Λ symbols describe conductivity scaled to an amount of electrolyte."
+    "solution": "\\(\\kappa \\) is conductivity, while the \\(\\Lambda \\) symbols describe conductivity scaled to an amount of electrolyte."
   }
 ];
 
@@ -670,7 +674,7 @@ function startQuiz() {
   document.getElementById('name-container').style.display = 'none';
   document.getElementById('quiz-container').style.display = 'block';
   buildQuestions();
-  window.MathJax?.typesetPromise?.();
+  window.MathJax?.typesetPromise?.([document.getElementById('questions-container')]);
   startTimer();
 }
 
@@ -743,7 +747,7 @@ if (q.type === "fill") {
     const optionsHTML = entries.map(([letter, opt]) => {
       return `<label class="option-item" for="${q.id}-${letter}">
                 <input type="radio" id="${q.id}-${letter}" name="${q.id}" value="${letter}" onchange="enableSubmit('${q.id}')">
-                ${letter}. ${opt}
+                <span class="quiz-option-text">${letter}. ${opt}</span>
               </label>`;
     }).join('');
 
@@ -780,7 +784,7 @@ if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.leng
     `);
   });
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+
 }
 
 
@@ -850,8 +854,6 @@ const correct = getCorrectLetter(q);
   const btnSol = document.getElementById(`btn-sol-${q.id}`);
   if (btnSol) btnSol.style.display = "none";
 
-  // re-typeset MathJax for solution if it contains LaTeX
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
 }
 
 
@@ -1000,7 +1002,7 @@ if (chosen === null || chosen === "") {
   document.getElementById('printScoreBtn').style.display = 'inline-block';
   document.getElementById('shareWhatsappBtn').style.display = 'inline-block';
 
-  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+  window.MathJax?.typesetPromise?.([document.getElementById('scorecard')]);
 }
 
 
