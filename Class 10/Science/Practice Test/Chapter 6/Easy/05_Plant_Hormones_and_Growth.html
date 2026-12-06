@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+
+  <title>Class 10 Science: Control and Coordination - Plant Hormones and Growth Easy Quiz</title>
+
+
+  <style>
+    body{font-family:Arial, sans-serif;padding:20px;background:#121212;color:#f0f0f0;}
+    #logo{display:block;margin:0 auto 25px;max-width:180px;}
+    #name-container{background:#1e1e1e;padding:30px;border-radius:6px;max-width:420px;margin:0 auto;}
+    #name-container input{width:100%;padding:10px;margin:10px 0 15px;border:none;border-radius:4px;font-size:16px;}
+    #quiz-container{display:none;}
+    .question{border:1px solid #333;padding:15px;margin-bottom:20px;border-radius:5px;background:#1e1e1e;}
+    .question h3{margin:0 0 10px;}
+    .option-item { display: flex; align-items: center; gap: 8px; margin: 6px 0; padding: 6px 8px; border-radius: 4px; background: #2a2a2a; color: #ccc; cursor: pointer; }
+    .option-item input[type="radio"] { margin: 0; }
+    .submit-button,.toggle-button,.dontknow-button{margin-top:10px;padding:6px 12px;background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer;margin-right:5px;}
+    .solution{display:none;margin-top:10px;background:#2d2d2d;padding:10px;border-left:4px solid #28a745;}
+    #scorecard{background:#2d2d2d;padding:15px;border-radius:6px;margin-top:30px;display:none;}
+    #timer{font-weight:bold;color:#00ffcc;}
+    #studentPrintName{text-align:center;font-size:18px;font-weight:bold;margin-top:-15px;margin-bottom:5px;display:none;}
+    #examDateTime{text-align:center;font-size:14px;margin-bottom:20px;display:none;}
+    @media print {
+      body { background: #fff; color:#000; }
+      .submit-button, .dontknow-button, .toggle-button, #reportBtn, #reportModal { display:none !important; }
+      #name-container { display:none !important; }
+    }
+    #reportBtn { position: fixed; bottom: 20px; right: 20px; background: #ff4757; color: white; border: none; padding: 12px 18px; border-radius: 50px; cursor: pointer; font-weight: bold; box-shadow: 0px 4px 10px rgba(0,0,0,0.3); z-index: 1000; }
+    #reportModal { display: none; position: fixed; bottom: 80px; right: 20px; background: #1e1e1e; border: 1px solid #444; padding: 15px; border-radius: 8px; width: 260px; z-index: 1001; }
+    #reportModal textarea { width: 100%; height: 80px; padding: 8px; border: none; border-radius: 4px; resize: none; font-size: 14px; }
+    #reportModal button { margin-top: 10px; padding: 8px 12px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+    #sendReport { background: #28a745; color: white; }
+    #closeReport { background: #dc3545; color: white; margin-left: 5px; }
+
+  /* ===== LOGIN PAGE ENHANCEMENTS ===== */
+
+#name-container {
+  background: linear-gradient(145deg, #1e1e1e, #161616);
+  padding: 35px;
+  border-radius: 12px;
+  max-width: 460px;
+  margin: 0 auto;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.6);
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 4px;
+  font-size: 26px;
+  color: #00ffcc;
+}
+
+.login-subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.instruction-box {
+  background: #111;
+  border-left: 4px solid #00ffcc;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.instruction-box h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: #00ffcc;
+}
+
+.instruction-box ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.instruction-box li {
+  margin-bottom: 6px;
+  color: #ccc;
+}
+
+.input-label {
+  font-size: 14px;
+  color: #bbb;
+}
+
+#studentNameInput {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  background: #2a2a2a;
+  color: #fff;
+}
+
+#studentNameInput:focus {
+  outline: 2px solid #00ffcc;
+}
+
+.start-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 17px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #007BFF, #00c6ff);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.start-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,123,255,0.4);
+}
+
+.login-note {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #ffbaba;
+  text-align: center;
+}
+
+  /* ===== PORTAL HEADER ===== */
+.portal-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.portal-logo {
+  height: 55px;
+  width: auto;
+}
+
+.portal-text h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.portal-text p {
+  margin: 0;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* ===== MOBILE OPTIMIZATION ===== */
+@media (max-width: 600px) {
+  .portal-header {
+    justify-content: flex-start;
+  }
+
+  .portal-logo {
+    height: 45px;
+  }
+
+  .portal-text h1 {
+    font-size: 20px;
+  }
+
+  .portal-text p {
+    font-size: 12px;
+  }
+}
+/* ===== MOBILE LOGIN BOX FIX ===== */
+@media (max-width: 600px) {
+
+  body {
+    padding: 10px;
+  }
+
+  #name-container {
+    max-width: 100%;
+    padding: 22px;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+
+  .portal-header {
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  .portal-logo {
+    height: 48px;
+  }
+
+  .portal-text h1 {
+    font-size: 21px;
+  }
+
+  .portal-text p {
+    font-size: 13px;
+  }
+
+  .instruction-box {
+    font-size: 13px;
+    padding: 12px;
+  }
+
+  .instruction-box h3 {
+    font-size: 15px;
+  }
+
+  #studentNameInput {
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  .start-btn {
+    font-size: 18px;
+    padding: 14px;
+    border-radius: 8px;
+  }
+
+  .login-note {
+    font-size: 13px;
+  }
+}
+/* ===== GLOWING LOGO EFFECT ===== */
+.portal-logo {
+  filter: drop-shadow(0 0 6px rgba(0, 255, 204, 0.6))
+          drop-shadow(0 0 14px rgba(0, 255, 204, 0.45));
+  animation: logoGlow 2.2s ease-in-out infinite alternate;
+}
+
+@keyframes logoGlow {
+  from {
+    filter: drop-shadow(0 0 6px rgba(0, 255, 204, 0.5))
+            drop-shadow(0 0 12px rgba(0, 255, 204, 0.35));
+  }
+  to {
+    filter: drop-shadow(0 0 12px rgba(0, 255, 204, 0.9))
+            drop-shadow(0 0 24px rgba(0, 255, 204, 0.6));
+  }
+}
+/* ===== WHATSAPP SHARE BUTTON (GREEN + YELLOW BORDER) ===== */
+#shareWhatsappBtn {
+  background: linear-gradient(135deg, #25D366, #1ebe5d);
+  color: #fff;
+  font-weight: bold;
+  border: 2px solid #FFD700; /* Yellow border */
+  border-radius: 8px;
+  padding: 10px 16px;
+  box-shadow:
+    0 0 0 2px rgba(255, 215, 0, 0.25),
+    0 4px 14px rgba(37, 211, 102, 0.45);
+}
+
+#shareWhatsappBtn:hover {
+  background: linear-gradient(135deg, #1ebe5d, #25D366);
+  box-shadow:
+    0 0 0 3px rgba(255, 215, 0, 0.45),
+    0 6px 20px rgba(37, 211, 102, 0.6);
+  transform: translateY(-1px);
+}
+
+#shareWhatsappBtn:active {
+  transform: scale(0.97);
+}
+
+/* Mobile friendly */
+@media (max-width: 600px) {
+  #shareWhatsappBtn {
+    font-size: 16px;
+    padding: 12px 18px;
+  }
+}
+
+
+
+  /* Keep chemistry diagrams readable against the dark quiz theme. */
+  .question img {
+    display: block;
+    width: auto;
+    max-width: min(100%, 640px) !important;
+    height: auto;
+    margin: 14px 0 !important;
+    padding: 14px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #d9d9d9;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.35);
+  }
+  @media (max-width: 600px) {
+    .question img { padding: 9px; max-width: 100% !important; }
+  }
+.quiz-diagram { display: block; width: min(100%, 540px); height: auto; margin: 12px 0; border-radius: 10px; }
+#scorecard .quiz-diagram { max-width: 260px; }
+</style>
+
+  <!-- MathJax Configuration -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(','\\)'], ['$', '$']],
+        displayMath: [['$$','$$'], ['\\[','\\]']],
+        processEscapes: true
+      },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'] }
+    };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+
+<div id="studentPrintName"></div>
+<div id="examDateTime"></div>
+
+<div id="name-container">
+<div class="portal-header">
+  <img id="logo" src="https://i.ibb.co/WNZTWPwv/LOGO-PNG-2025-fab.png" alt="G10 Logo" class="portal-logo">
+
+  <div class="portal-text">
+    <h1>Online Test Portal</h1>
+    <p>G10 Educational Platform</p>
+  </div>
+</div>
+
+
+  <div class="instruction-box">
+    <h3>📌 Instructions</h3>
+  <ul>
+  <li>Enter your <strong>full name</strong> as per school records.</li>
+  <li>Do <strong>not refresh</strong> the page during the test.</li>
+  <li>Each question carries <strong>+4 marks</strong>, wrong answer <strong>−1 mark</strong>.</li>
+  <li>Click <strong>Final Submit</strong> after completing the test.</li>
+  <li>
+    After submission, <strong>share the final result with your teacher</strong> by clicking the
+    <strong>“Share on WhatsApp”</strong> button.
+  </li>
+</ul>
+  </div>
+
+  <label for="studentNameInput" class="input-label">Student Name</label>
+  <input
+    type="text"
+    id="studentNameInput"
+    placeholder="e.g. Rahul Sharma"
+    autocomplete="off"
+  />
+
+  <button class="start-btn" onclick="startQuiz()">
+    ▶ Start Test
+  </button>
+
+  <p class="login-note">
+    ⚠ Once started, the test timer cannot be paused.
+  </p>
+</div>
+
+
+<div id="quiz-container">
+
+
+  <h2>Class 10 Science: Control and Coordination<br><small>Plant Hormones and Growth - Easy</small></h2>
+
+
+  <p><strong>Time Elapsed:</strong> <span id="timer">00:00</span></p>
+  <div id="questions-container"></div>
+
+  <div style="margin-top:30px;">
+    <button class="submit-button" onclick="finalSubmit()">Final Submit</button>
+    <button class="submit-button" onclick="printQuestions()">Print Questions</button>
+    <button class="submit-button" id="printScoreBtn" onclick="printScorecard()" style="display:none;">Save or Print Scorecard</button>
+    <button class="submit-button" id="shareWhatsappBtn" style="display:none;">SHARE on WhatsApp</button>
+  </div>
+
+ <div id="scorecard">
+  <h3>Your Scorecard</h3>
+  <p id="scoreText"></p>
+  <table id="scoreTable" border="1" cellspacing="0" cellpadding="6" style="width:100%;border-collapse:collapse;margin-top:15px;">
+    <thead style="background:#333;color:#fff;">
+      <tr>
+        <th>Q.No</th>
+        <th>Question</th>
+        <th>Your Answer</th>
+        <th>Correct Answer</th>
+        <th>Result</th>
+        <th>Solution</th>
+        <th>Marks</th>
+      </tr>
+    </thead>
+    <tbody id="scoreDetails"></tbody>
+  </table>
+</div>
+
+<button id="reportBtn">Report Mistake</button>
+
+<div id="reportModal">
+  <textarea id="reportMsg" placeholder="Describe the mistake..."></textarea>
+  <div style="text-align:right;">
+    <button id="sendReport">Send</button>
+    <button id="closeReport">Close</button>
+  </div>
+</div>
+
+<script>
+
+
+const Q = [
+  {
+    "id": "q1",
+    "text": "Which side of the shoot is shaded in the diagram?",
+    "options": [
+      "Side B",
+      "Both sides equally",
+      "Neither side",
+      "Side A"
+    ],
+    "correct": "A",
+    "solution": "The lamp illuminates side A and leaves side B shaded.",
+    "figure": "auxin",
+    "figureAlt": "The lamp shines from the left. Its rays reach side A of the shoot, while side B is shaded."
+  },
+  {
+    "id": "q2",
+    "text": "Which side elongates more in a typical shoot lit from one side?",
+    "options": [
+      "Both sides at exactly the same rate",
+      "Neither side; growth stops",
+      "The shaded side B",
+      "The illuminated side A"
+    ],
+    "correct": "C",
+    "solution": "In a common phototropic response, auxin promotes greater elongation on the shaded side.",
+    "figure": "auxin",
+    "figureAlt": "The lamp shines from the left. Its rays reach side A of the shoot, while side B is shaded."
+  },
+  {
+    "id": "q3",
+    "text": "In which direction does the shoot bend as a result?",
+    "options": [
+      "Straight down only",
+      "Towards the lamp",
+      "Neither side at any time",
+      "Away from the lamp"
+    ],
+    "correct": "B",
+    "solution": "Faster elongation on the shaded side curves the shoot towards the light.",
+    "figure": "auxin",
+    "figureAlt": "The lamp shines from the left. Its rays reach side A of the shoot, while side B is shaded."
+  },
+  {
+    "id": "q4",
+    "text": "What is a plant hormone?",
+    "options": [
+      "A mineral salt that never acts as a signal",
+      "A chemical signal that regulates plant growth or responses",
+      "A type of chlorophyll",
+      "A separate nerve cell in a leaf"
+    ],
+    "correct": "B",
+    "solution": "Plant hormones help coordinate growth, development and responses."
+  },
+  {
+    "id": "q5",
+    "text": "Which hormone commonly promotes cell elongation in young shoots?",
+    "options": [
+      "Abscisic acid",
+      "Insulin",
+      "Thyroxine",
+      "Auxin"
+    ],
+    "correct": "D",
+    "solution": "Auxin often promotes elongation in growing shoot tissue."
+  },
+  {
+    "id": "q6",
+    "text": "Where is auxin produced in a young shoot in the usual school model?",
+    "options": [
+      "Only in mature seeds",
+      "Only in dead bark",
+      "Only in older flowers",
+      "Mainly near the growing shoot tip"
+    ],
+    "correct": "D",
+    "solution": "The growing tip is a major source of auxin in young shoots."
+  },
+  {
+    "id": "q7",
+    "text": "Why does uneven auxin distribution matter to a light response?",
+    "options": [
+      "It replaces chlorophyll completely",
+      "It creates nerves in the shoot",
+      "It stops all growth on both sides",
+      "It can make opposite sides of a shoot elongate at different rates"
+    ],
+    "correct": "D",
+    "solution": "Different elongation rates produce a curved shoot."
+  },
+  {
+    "id": "q8",
+    "text": "Which plant hormone is well known for promoting stem elongation?",
+    "options": [
+      "Adrenaline",
+      "Insulin",
+      "Abscisic acid",
+      "Gibberellin"
+    ],
+    "correct": "D",
+    "solution": "Gibberellins can increase stem elongation and promote germination in some seeds."
+  },
+  {
+    "id": "q9",
+    "text": "Which plant hormones promote cell division?",
+    "options": [
+      "Thyroid hormones",
+      "Abscisic acid only",
+      "Adrenal hormones",
+      "Cytokinins"
+    ],
+    "correct": "D",
+    "solution": "Cytokinins are associated with stimulation of cell division."
+  },
+  {
+    "id": "q10",
+    "text": "Which plant hormone is commonly associated with seed dormancy?",
+    "options": [
+      "Adrenaline",
+      "Abscisic acid",
+      "Auxin only",
+      "Insulin"
+    ],
+    "correct": "B",
+    "solution": "Abscisic acid helps maintain seed dormancy under many conditions."
+  },
+  {
+    "id": "q11",
+    "text": "What does abscisic acid help a plant do during water stress?",
+    "options": [
+      "Open all stomata wider",
+      "Stop responding to water permanently",
+      "Close many stomata",
+      "Turn its leaves into roots"
+    ],
+    "correct": "C",
+    "solution": "Closure reduces water loss through transpiration."
+  },
+  {
+    "id": "q12",
+    "text": "Which plant hormone is commonly associated with fruit ripening?",
+    "options": [
+      "Ethylene",
+      "Insulin",
+      "Thyroxine",
+      "Cytokinin only"
+    ],
+    "correct": "A",
+    "solution": "Ethylene is a gaseous plant hormone involved in the ripening of many fruits."
+  },
+  {
+    "id": "q13",
+    "text": "Which listed plant hormone is a gas at room temperature?",
+    "options": [
+      "Ethylene",
+      "Auxin",
+      "Gibberellin",
+      "Abscisic acid"
+    ],
+    "correct": "A",
+    "solution": "Ethylene can diffuse as a gas within and around plant tissues."
+  },
+  {
+    "id": "q14",
+    "text": "Which pair is best matched?",
+    "options": [
+      "Thyroxine → stomatal closing in plants",
+      "Insulin → curvature of plant shoots",
+      "Cytokinin → cell division",
+      "Abscisic acid → strong promotion of shoot elongation"
+    ],
+    "correct": "C",
+    "solution": "Cytokinins can stimulate cells to divide."
+  },
+  {
+    "id": "q15",
+    "text": "Which pair is best matched for a germinating seed?",
+    "options": [
+      "Ethylene → formation of a nerve cord",
+      "Gibberellins → promotion of germination",
+      "Thyroxine → sprouting in grasses",
+      "Insulin → development of a seed coat"
+    ],
+    "correct": "B",
+    "solution": "Gibberellins help break dormancy or support germination in many seeds."
+  },
+  {
+    "id": "q16",
+    "text": "What usually happens if both sides of a growing shoot receive similar light and conditions?",
+    "options": [
+      "All cell division stops",
+      "Both sides can grow more evenly",
+      "The shoot must bend towards a random wall",
+      "The shoot always folds like Mimosa"
+    ],
+    "correct": "B",
+    "solution": "Without a strongly directional light cue, the sides can elongate more equally."
+  },
+  {
+    "id": "q17",
+    "text": "What can covering a shoot tip with an opaque cap test in a light experiment?",
+    "options": [
+      "Whether older plants contain blood",
+      "Whether soil contains salt",
+      "Whether sensing light at the tip is important for bending",
+      "Whether the roots conduct electrical signals to muscles"
+    ],
+    "correct": "C",
+    "solution": "Preventing the tip from receiving light helps test where the directional cue is sensed."
+  },
+  {
+    "id": "q18",
+    "text": "Which control is useful when investigating the effect of an opaque cap on shoot bending?",
+    "options": [
+      "A similar seedling with a transparent cap",
+      "A large plant of a different species in darkness",
+      "A seedling in a sealed dry jar",
+      "A plant with all roots removed"
+    ],
+    "correct": "A",
+    "solution": "The transparent-cap control helps distinguish lack of light from the effect of putting on a cap."
+  },
+  {
+    "id": "q19",
+    "text": "Which statement about plant coordination is accurate?",
+    "options": [
+      "Plants can coordinate growth using chemical signals",
+      "Plants use only the pituitary for control",
+      "Plants have human-like nerves and muscles",
+      "Plant growth never responds to the environment"
+    ],
+    "correct": "A",
+    "solution": "Plant responses can be coordinated by hormones moving or acting locally in tissues."
+  },
+  {
+    "id": "q20",
+    "text": "A person wants a plant to reduce water loss under drought. Which natural response helps?",
+    "options": [
+      "Abscisic acid signalling promotes stomatal closure",
+      "Insulin makes the leaf pump water",
+      "Growth hormone stops water evaporation instantly",
+      "Adrenaline triggers rapid breathing in leaves"
+    ],
+    "correct": "A",
+    "solution": "Stomatal closure lowers water loss when the plant is stressed."
+  },
+  {
+    "id": "q21",
+    "text": "Which answer identifies two plant hormones associated with promotion of growth processes?",
+    "options": [
+      "Melatonin and testosterone",
+      "Auxin and gibberellin",
+      "Thyroxine and glucagon",
+      "Insulin and adrenaline"
+    ],
+    "correct": "B",
+    "solution": "Auxin promotes elongation in many shoots, and gibberellins promote elongation and other growth processes."
+  }
+];
+
+const diagrams = {"auxin":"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"};
+function renderDiagram(question) {
+  if (!question.figure) return "";
+  return `<img class="quiz-diagram" src="data:image/png;base64,${diagrams[question.figure]}" alt="${question.figureAlt}" width="760" height="420">`;
+}
+
+let student = '';
+let timerHandle;
+let printMode = '';
+let examDateTime = '';
+
+const quizTitle = document.title.split("Quiz")[1]?.trim() || document.title;
+
+function startQuiz() {
+  const name = document.getElementById('studentNameInput').value.trim();
+  if (!name) { alert('Please enter your name.'); return; }
+  student = name;
+  examDateTime = new Date().toLocaleString();
+  document.getElementById('name-container').style.display = 'none';
+  document.getElementById('quiz-container').style.display = 'block';
+  buildQuestions();
+  if (window.MathJax) MathJax.typesetPromise();
+  startTimer();
+}
+
+function buildQuestions() {
+  const out = document.getElementById('questions-container');
+  out.innerHTML = '';
+
+  Q.forEach((q, index) => {
+    const qText = q.text || q.question || q.prompt || ''; // tolerate different keys
+
+	// Fill in the blank question
+if (q.type === "fill") {
+
+  const blanksHTML = q.blanks.map((b,i)=>`
+  <input type="text"
+    data-q="${q.id}"
+    data-i="${i}"
+    class="fill-input"
+    placeholder="1"
+    style="width:60px;padding:4px;margin:4px;"
+    oninput="enableSubmit('${q.id}')">
+  ${b.replace("___","")}
+`).join(" + ");
+
+  out.insertAdjacentHTML('beforeend', `
+    <div class="question" id="${q.id}-wrap">
+      <h3>Q${index+1}. ${qText}</h3>
+
+      <div style="margin:10px 0;font-size:18px">
+        ${blanksHTML}
+      </div>
+
+      <div id="${q.id}-buttons">
+        <button id="sub-${q.id}" class="submit-button" disabled onclick="gradeFill('${q.id}')">Submit</button>
+        <button class="dontknow-button" onclick="skip('${q.id}')">I Don’t Know</button>
+      </div>
+
+      <button class="toggle-button" id="btn-sol-${q.id}" style="display:none;" onclick="toggleSolution('sol-${q.id}')">Show Solution</button>
+
+    <div class="solution" id="sol-${q.id}">
+  <strong>Solution:</strong> ${q.solution || ''}
+  ${
+    q.solution_steps && q.solution_steps.length
+      ? "<ul style='margin-top:8px;'>" +
+        q.solution_steps.map(s => `<li>${s}</li>`).join("") +
+        "</ul>"
+      : ""
+  }
+</div>
+  `);
+
+  return;
+}
+
+    // Normalize options into an ordered array of [letter, optionText]
+    let entries = [];
+    if (Array.isArray(q.options)) {
+      entries = q.options.map((opt, i) => [String.fromCharCode(65 + i), opt]);
+    } else if (q.options && typeof q.options === 'object') {
+      const keys = Object.keys(q.options);
+      const keysAreLetters = keys.every(k => /^[A-Z]$/.test(k));
+      if (keysAreLetters) {
+        keys.sort();
+        entries = keys.map(k => [k, q.options[k]]);
+      } else {
+        entries = keys.map((k, i) => [String.fromCharCode(65 + i), q.options[k]]);
+      }
+    }
+
+    const optionsHTML = entries.map(([letter, opt]) => {
+      return `<label class="option-item" for="${q.id}-${letter}">
+                <input type="radio" id="${q.id}-${letter}" name="${q.id}" value="${letter}" onchange="enableSubmit('${q.id}')">
+                ${letter}. ${opt}
+              </label>`;
+    }).join('');
+
+    const imageHTML = renderDiagram(q);
+
+    // Handle solution steps if they exist
+let solutionStepsHTML = '';
+if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.length > 0) {
+  solutionStepsHTML = '<ul style="margin-top:10px;">' +
+    q.solution_steps.map(step => {
+      if (step.includes("\n")) {
+        return `<li><pre style="background:#111; padding:6px; border-radius:4px; overflow-x:auto;">${step}</pre></li>`;
+      }
+      return `<li>${step}</li>`;
+    }).join('') +
+    '</ul>';
+}
+
+
+    out.insertAdjacentHTML('beforeend', `
+      <div class="question" id="${q.id}-wrap">
+        <h3>Q${index + 1}. ${qText}</h3>
+        ${imageHTML}
+        <div class="options">${optionsHTML}</div>
+        <div id="${q.id}-buttons">
+          <button id="sub-${q.id}" class="submit-button" disabled onclick="grade('${q.id}')">Submit</button>
+          <button class="dontknow-button" onclick="skip('${q.id}')">I Don’t Know</button>
+        </div>
+        <button class="toggle-button" id="btn-sol-${q.id}" style="display:none;" onclick="toggleSolution('sol-${q.id}')">Show Solution</button>
+        <div class="solution" id="sol-${q.id}">
+          <strong>Solution:</strong> ${q.solution || ''} ${solutionStepsHTML}
+        </div>
+      </div>
+    `);
+  });
+
+  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+}
+
+
+
+function enableSubmit(qid) { document.getElementById(`sub-${qid}`).disabled = false; }
+
+
+function getCorrectLetter(q) {
+  let ans = q.correct || q.answer || q.key || q.correctAnswer;
+
+  // If answer is a number like "2"
+  if (!isNaN(ans)) {
+    return String.fromCharCode(65 + Number(ans) - 1);
+  }
+
+  // If answer is already A/B/C/D
+  return ans;
+}
+
+
+function grade(qid) {
+  const q = Q.find(x => x.id === qid);
+  // accept different possible field names for the correct answer
+
+
+const correct = getCorrectLetter(q);
+
+
+  const chosen = document.querySelector(`input[name="${qid}"]:checked`);
+  if (!chosen) return;
+
+  // lock options
+  document.querySelectorAll(`input[name="${qid}"]`).forEach(i => i.disabled = true);
+
+  // the chosen label
+  const chosenLabel = chosen.closest('label.option-item');
+
+  // find input that matches the correct letter
+  const correctInput = document.querySelector(`input[name="${qid}"][value="${correct}"]`);
+  const correctLabel = correctInput ? correctInput.closest('label.option-item') : null;
+
+  if (chosen.value === correct) {
+    // correct
+    if (chosenLabel) {
+      chosenLabel.style.background = '#28a745';
+      chosenLabel.style.color = '#fff';
+    }
+  } else {
+    // wrong: mark chosen red, mark correct green (if found)
+    if (chosenLabel) {
+      chosenLabel.style.background = '#dc3545';
+      chosenLabel.style.color = '#fff';
+    }
+    if (correctLabel) {
+      correctLabel.style.background = '#28a745';
+      correctLabel.style.color = '#fff';
+    }
+  }
+
+  // show solution immediately
+  const solElem = document.getElementById(`sol-${qid}`);
+  if (solElem) solElem.style.display = "block";
+
+  // hide the buttons for this question
+  const buttons = document.getElementById(`${qid}-buttons`);
+  if (buttons) buttons.style.display = "none";
+  const btnSol = document.getElementById(`btn-sol-${q.id}`);
+  if (btnSol) btnSol.style.display = "none";
+
+  // re-typeset MathJax for solution if it contains LaTeX
+  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+}
+
+
+
+
+
+function gradeFill(qid){
+
+  const q = Q.find(x=>x.id===qid);
+
+  const inputs = document.querySelectorAll(`input[data-q="${qid}"]`);
+
+  let correct = true;
+
+  inputs.forEach((inp,i)=>{
+    let user = inp.value.trim();
+if(user === "") user = "1";
+    const ans = q.answer[i];
+
+    if(user === ans){
+      inp.style.background = "#28a745";
+      inp.style.color = "#fff";
+    }else{
+      inp.style.background = "#dc3545";
+      inp.style.color = "#fff";
+      correct = false;
+    }
+
+    inp.disabled = true;
+  });
+
+  document.getElementById(`${qid}-buttons`).style.display="none";
+
+  document.getElementById(`sol-${qid}`).style.display="block";
+}
+
+
+
+
+function skip(qid) { document.querySelectorAll(`input[name="${qid}"]`).forEach(r => r.disabled = true); showSolutionButton(qid); }
+function showSolutionButton(qid) { document.getElementById(`btn-sol-${qid}`).style.display = 'inline-block'; document.getElementById(`${qid}-buttons`).style.display = 'none'; }
+function toggleSolution(id) { const elem = document.getElementById(id); elem.style.display = elem.style.display === 'block' ? 'none' : 'block'; }
+
+function startTimer() {
+  const display = document.getElementById('timer');
+  const started = Date.now();
+  timerHandle = setInterval(() => { const s = Math.floor((Date.now() - started) / 1000); display.textContent = `${String((s / 60) | 0).padStart(2,'0')}:${String(s % 60).padStart(2,'0')}`; }, 1000);
+}
+
+function finalSubmit() {
+  clearInterval(timerHandle);
+  document.querySelectorAll("input[type=radio]").forEach(r => r.disabled = true);
+  document.querySelectorAll(".submit-button, .dontknow-button").forEach(btn => btn.style.display = "none");
+
+  let totalMarks = 0;
+  let negativeMarks = 0;
+  let possibleMarks = Q.length * 4;
+  let detailHTML = '';
+
+  Q.forEach((q, index) => {
+ let chosen = null;
+let correctLetter = "";
+
+// ===== Handle FILL questions =====
+if(q.type === "fill"){
+
+  const inputs = document.querySelectorAll(`input[data-q="${q.id}"]`);
+
+  let userAnswers = [];
+
+  inputs.forEach(inp=>{
+    let v = inp.value.trim();
+    if(v === "") v = "1";   // blank = coefficient 1
+    userAnswers.push(v);
+  });
+
+  chosen = userAnswers.join(",");
+
+  correctLetter = q.answer.join(",");
+
+}else{
+
+  // ===== Handle MCQ questions =====
+  const checked = document.querySelector(`input[name="${q.id}"]:checked`);
+  chosen = checked ? checked.value : null;
+  correctLetter = getCorrectLetter(q);
+
+}
+
+
+
+
+
+    let marks = 0;
+    let resultText = "";
+
+if (chosen === null || chosen === "") {
+      marks = 0;
+      resultText = "⚪ Not Attempted / I Don’t Know (0)";
+    } else if (chosen === correctLetter) {
+      marks = 4;
+      resultText = "✅ Correct (+4)";
+    } else {
+      marks = -1;
+      resultText = "❌ Incorrect (-1)";
+    }
+
+    totalMarks += marks > 0 ? marks : 0;
+    negativeMarks += marks < 0 ? marks : 0;
+
+    let solutionStepsHTML = '';
+    if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.length > 0) {
+      solutionStepsHTML = '<ul style="margin-top:5px;">' +
+        q.solution_steps.map(step => `<li>${step}</li>`).join('') +
+        '</ul>';
+    }
+
+    detailHTML += `
+      <tr>
+        <td>${index + 1}</td>
+        <td>${q.text || q.question}${renderDiagram(q)}</td>
+        <td>${chosen || 'Not Answered'}</td>
+        <td>${correctLetter}</td>
+        <td>${resultText}</td>
+        <td>${q.solution || ''}${solutionStepsHTML}</td>
+        <td>${marks}</td>
+      </tr>`;
+  });
+
+  const finalScore = totalMarks + negativeMarks;
+
+  document.getElementById('scoreText').textContent = `${student}, here is your result:`;
+  document.getElementById('scoreDetails').innerHTML = detailHTML;
+
+  const summaryHTML = `
+    <div style="margin-top:20px; font-weight:bold;">
+      <p>Total Marks (Possible): ${possibleMarks}</p>
+      <p>Total Marks (Correct Answers): ${totalMarks}</p>
+      <p>Negative Marks (Wrong Answers): ${negativeMarks}</p>
+      <p>Final Score: ${finalScore}</p>
+    </div>
+  `;
+  document.getElementById('scorecard').insertAdjacentHTML('beforeend', summaryHTML);
+
+  document.getElementById('scorecard').style.display = 'block';
+  document.getElementById('printScoreBtn').style.display = 'inline-block';
+  document.getElementById('shareWhatsappBtn').style.display = 'inline-block';
+
+  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+}
+
+
+
+
+
+
+function printQuestions() { printMode = "questions"; window.print(); }
+function printScorecard() { document.getElementById("studentPrintName").innerText = student; document.getElementById("examDateTime").innerText = "Exam Date & Time: " + examDateTime; printMode = "scorecard"; window.print(); }
+
+window.addEventListener('beforeprint', () => {
+  if (printMode === "questions") { document.querySelector("#questions-container").style.display = "block"; document.querySelector("#scorecard").style.display = "none"; document.querySelector("#logo").style.display = "none"; document.querySelector("#name-container").style.display = "none"; document.querySelector("#timer").style.display = "none"; document.querySelector("#studentPrintName").style.display = "none"; document.querySelector("#examDateTime").style.display = "none"; }
+  if (printMode === "scorecard") { document.querySelector("#questions-container").style.display = "none"; document.querySelector("#scorecard").style.display = "block"; document.querySelector("#logo").style.display = "block"; document.querySelector("#name-container").style.display = "none"; document.querySelector("#studentPrintName").style.display = "block"; document.querySelector("#examDateTime").style.display = "block"; }
+});
+window.addEventListener('afterprint', () => { document.querySelector("#questions-container").style.display = ""; document.querySelector("#scorecard").style.display = ""; document.querySelector("#logo").style.display = ""; document.querySelector("#name-container").style.display = ""; document.querySelector("#timer").style.display = ""; document.querySelector("#studentPrintName").style.display = "none"; document.querySelector("#examDateTime").style.display = "none"; });
+
+
+
+
+document.getElementById("shareWhatsappBtn").addEventListener("click", function () {
+  const whatsappNumber = "916003582005";
+
+  if (!student) {
+    alert("Please complete the quiz first.");
+    return;
+  }
+
+  const scoreText = document.getElementById('scoreText').innerText || "Result not available";
+
+  let totalMarks = 0;
+  let negativeMarks = 0;
+  let possibleMarks = Q.length * 4;
+
+  let details = "";
+
+  Q.forEach((q, i) => {
+    const qNum = i + 1;
+    const checked = document.querySelector(`input[name="${q.id}"]:checked`);
+    let userAns = checked ? checked.value : null;
+
+
+
+
+
+const correctAns = getCorrectLetter(q);
+
+
+
+    let marks = 0;
+    let resultText = "";
+
+    if (userAns === null) {
+      marks = 0;
+      resultText = "⚪ Not Attempted / I Don’t Know (0)";
+      userAns = "Not Answered";
+    } else if (userAns === correctAns) {
+      marks = 4;
+      resultText = "✅ Correct (+4)";
+    } else {
+      marks = -1;
+      resultText = "❌ Incorrect (-1)";
+    }
+
+    totalMarks += marks > 0 ? marks : 0;
+    negativeMarks += marks < 0 ? marks : 0;
+
+    details += `Q${qNum} → ${resultText} (Your Ans: ${userAns} | Correct: ${correctAns})\n`;
+  });
+
+  const finalScore = totalMarks + negativeMarks;
+
+  const message = `Sir, I have shared my Test Result for checking. Thank you!\n\n📘 Quiz Title: ${quizTitle}\n👤 Student: ${student}\n\n${scoreText}\n\n📊 Summary:\n✔ Total Marks (Possible): ${possibleMarks}\n✔ Total Marks (Correct Answers): ${totalMarks}\n✔ Negative Marks (Wrong Answers): ${negativeMarks}\n✔ Final Score: ${finalScore}\n\nDetails:\n${details}`;
+
+  const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+  window.open(waUrl, "_blank");
+});
+
+
+const reportBtn = document.getElementById("reportBtn");
+const reportModal = document.getElementById("reportModal");
+const sendReport = document.getElementById("sendReport");
+const closeReport = document.getElementById("closeReport");
+const reportMsg = document.getElementById("reportMsg");
+
+reportBtn.onclick = () => { reportModal.style.display = "block"; };
+closeReport.onclick = () => { reportModal.style.display = "none"; reportMsg.value = ""; };
+sendReport.onclick = () => {
+  const msg = reportMsg.value.trim();
+  if (!msg) { alert("Please write your message before sending."); return; }
+  const whatsappNumber = "916003582005";
+  const message = `⚠️ Reported Mistake\n\n📘 Quiz Title: ${quizTitle}\n👤 Student: ${student || "Anonymous"}\n\n📝 Message:\n${msg}`;
+  const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+  window.open(waUrl, "_blank");
+  reportModal.style.display = "none";
+  reportMsg.value = "";
+};
+</script>
+  <script src="https://gurulinkindia-jpg.github.io/Complete-Study-Materials/g10-practice-result-bridge.js?v=20260904" defer></script>
+</body>
+</html>
