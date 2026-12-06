@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+
+  <title>Class 10 Science: Metals and Non-Metals - Ionic Bonding and Ionic Compounds Easy Quiz</title>
+
+
+  <style>
+    body{font-family:Arial, sans-serif;padding:20px;background:#121212;color:#f0f0f0;}
+    #logo{display:block;margin:0 auto 25px;max-width:180px;}
+    #name-container{background:#1e1e1e;padding:30px;border-radius:6px;max-width:420px;margin:0 auto;}
+    #name-container input{width:100%;padding:10px;margin:10px 0 15px;border:none;border-radius:4px;font-size:16px;}
+    #quiz-container{display:none;}
+    .question{border:1px solid #333;padding:15px;margin-bottom:20px;border-radius:5px;background:#1e1e1e;}
+    .question h3{margin:0 0 10px;}
+    .option-item { display: flex; align-items: center; gap: 8px; margin: 6px 0; padding: 6px 8px; border-radius: 4px; background: #2a2a2a; color: #ccc; cursor: pointer; }
+    .option-item input[type="radio"] { margin: 0; }
+    .submit-button,.toggle-button,.dontknow-button{margin-top:10px;padding:6px 12px;background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer;margin-right:5px;}
+    .solution{display:none;margin-top:10px;background:#2d2d2d;padding:10px;border-left:4px solid #28a745;}
+    #scorecard{background:#2d2d2d;padding:15px;border-radius:6px;margin-top:30px;display:none;}
+    #timer{font-weight:bold;color:#00ffcc;}
+    #studentPrintName{text-align:center;font-size:18px;font-weight:bold;margin-top:-15px;margin-bottom:5px;display:none;}
+    #examDateTime{text-align:center;font-size:14px;margin-bottom:20px;display:none;}
+    @media print {
+      body { background: #fff; color:#000; }
+      .submit-button, .dontknow-button, .toggle-button, #reportBtn, #reportModal { display:none !important; }
+      #name-container { display:none !important; }
+    }
+    #reportBtn { position: fixed; bottom: 20px; right: 20px; background: #ff4757; color: white; border: none; padding: 12px 18px; border-radius: 50px; cursor: pointer; font-weight: bold; box-shadow: 0px 4px 10px rgba(0,0,0,0.3); z-index: 1000; }
+    #reportModal { display: none; position: fixed; bottom: 80px; right: 20px; background: #1e1e1e; border: 1px solid #444; padding: 15px; border-radius: 8px; width: 260px; z-index: 1001; }
+    #reportModal textarea { width: 100%; height: 80px; padding: 8px; border: none; border-radius: 4px; resize: none; font-size: 14px; }
+    #reportModal button { margin-top: 10px; padding: 8px 12px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+    #sendReport { background: #28a745; color: white; }
+    #closeReport { background: #dc3545; color: white; margin-left: 5px; }
+
+  /* ===== LOGIN PAGE ENHANCEMENTS ===== */
+
+#name-container {
+  background: linear-gradient(145deg, #1e1e1e, #161616);
+  padding: 35px;
+  border-radius: 12px;
+  max-width: 460px;
+  margin: 0 auto;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.6);
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 4px;
+  font-size: 26px;
+  color: #00ffcc;
+}
+
+.login-subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.instruction-box {
+  background: #111;
+  border-left: 4px solid #00ffcc;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.instruction-box h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: #00ffcc;
+}
+
+.instruction-box ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.instruction-box li {
+  margin-bottom: 6px;
+  color: #ccc;
+}
+
+.input-label {
+  font-size: 14px;
+  color: #bbb;
+}
+
+#studentNameInput {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  background: #2a2a2a;
+  color: #fff;
+}
+
+#studentNameInput:focus {
+  outline: 2px solid #00ffcc;
+}
+
+.start-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 17px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #007BFF, #00c6ff);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.start-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,123,255,0.4);
+}
+
+.login-note {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #ffbaba;
+  text-align: center;
+}
+
+  /* ===== PORTAL HEADER ===== */
+.portal-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.portal-logo {
+  height: 55px;
+  width: auto;
+}
+
+.portal-text h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.portal-text p {
+  margin: 0;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* ===== MOBILE OPTIMIZATION ===== */
+@media (max-width: 600px) {
+  .portal-header {
+    justify-content: flex-start;
+  }
+
+  .portal-logo {
+    height: 45px;
+  }
+
+  .portal-text h1 {
+    font-size: 20px;
+  }
+
+  .portal-text p {
+    font-size: 12px;
+  }
+}
+/* ===== MOBILE LOGIN BOX FIX ===== */
+@media (max-width: 600px) {
+
+  body {
+    padding: 10px;
+  }
+
+  #name-container {
+    max-width: 100%;
+    padding: 22px;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+
+  .portal-header {
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  .portal-logo {
+    height: 48px;
+  }
+
+  .portal-text h1 {
+    font-size: 21px;
+  }
+
+  .portal-text p {
+    font-size: 13px;
+  }
+
+  .instruction-box {
+    font-size: 13px;
+    padding: 12px;
+  }
+
+  .instruction-box h3 {
+    font-size: 15px;
+  }
+
+  #studentNameInput {
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  .start-btn {
+    font-size: 18px;
+    padding: 14px;
+    border-radius: 8px;
+  }
+
+  .login-note {
+    font-size: 13px;
+  }
+}
+/* ===== GLOWING LOGO EFFECT ===== */
+.portal-logo {
+  filter: drop-shadow(0 0 6px rgba(0, 255, 204, 0.6))
+          drop-shadow(0 0 14px rgba(0, 255, 204, 0.45));
+  animation: logoGlow 2.2s ease-in-out infinite alternate;
+}
+
+@keyframes logoGlow {
+  from {
+    filter: drop-shadow(0 0 6px rgba(0, 255, 204, 0.5))
+            drop-shadow(0 0 12px rgba(0, 255, 204, 0.35));
+  }
+  to {
+    filter: drop-shadow(0 0 12px rgba(0, 255, 204, 0.9))
+            drop-shadow(0 0 24px rgba(0, 255, 204, 0.6));
+  }
+}
+/* ===== WHATSAPP SHARE BUTTON (GREEN + YELLOW BORDER) ===== */
+#shareWhatsappBtn {
+  background: linear-gradient(135deg, #25D366, #1ebe5d);
+  color: #fff;
+  font-weight: bold;
+  border: 2px solid #FFD700; /* Yellow border */
+  border-radius: 8px;
+  padding: 10px 16px;
+  box-shadow:
+    0 0 0 2px rgba(255, 215, 0, 0.25),
+    0 4px 14px rgba(37, 211, 102, 0.45);
+}
+
+#shareWhatsappBtn:hover {
+  background: linear-gradient(135deg, #1ebe5d, #25D366);
+  box-shadow:
+    0 0 0 3px rgba(255, 215, 0, 0.45),
+    0 6px 20px rgba(37, 211, 102, 0.6);
+  transform: translateY(-1px);
+}
+
+#shareWhatsappBtn:active {
+  transform: scale(0.97);
+}
+
+/* Mobile friendly */
+@media (max-width: 600px) {
+  #shareWhatsappBtn {
+    font-size: 16px;
+    padding: 12px 18px;
+  }
+}
+
+
+
+  /* Keep chemistry diagrams readable against the dark quiz theme. */
+  .question img {
+    display: block;
+    width: auto;
+    max-width: min(100%, 640px) !important;
+    height: auto;
+    margin: 14px 0 !important;
+    padding: 14px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #d9d9d9;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.35);
+  }
+  @media (max-width: 600px) {
+    .question img { padding: 9px; max-width: 100% !important; }
+  }
+.quiz-diagram { display: block; width: min(100%, 540px); height: auto; margin: 12px 0; border-radius: 10px; }
+#scorecard .quiz-diagram { max-width: 260px; }
+</style>
+
+  <!-- MathJax Configuration -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(','\\)'], ['$', '$']],
+        displayMath: [['$$','$$'], ['\\[','\\]']],
+        processEscapes: true
+      },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'] }
+    };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+
+<div id="studentPrintName"></div>
+<div id="examDateTime"></div>
+
+<div id="name-container">
+<div class="portal-header">
+  <img id="logo" src="https://i.ibb.co/WNZTWPwv/LOGO-PNG-2025-fab.png" alt="G10 Logo" class="portal-logo">
+
+  <div class="portal-text">
+    <h1>Online Test Portal</h1>
+    <p>G10 Educational Platform</p>
+  </div>
+</div>
+
+
+  <div class="instruction-box">
+    <h3>📌 Instructions</h3>
+  <ul>
+  <li>Enter your <strong>full name</strong> as per school records.</li>
+  <li>Do <strong>not refresh</strong> the page during the test.</li>
+  <li>Each question carries <strong>+4 marks</strong>, wrong answer <strong>−1 mark</strong>.</li>
+  <li>Click <strong>Final Submit</strong> after completing the test.</li>
+  <li>
+    After submission, <strong>share the final result with your teacher</strong> by clicking the
+    <strong>“Share on WhatsApp”</strong> button.
+  </li>
+</ul>
+  </div>
+
+  <label for="studentNameInput" class="input-label">Student Name</label>
+  <input
+    type="text"
+    id="studentNameInput"
+    placeholder="e.g. Rahul Sharma"
+    autocomplete="off"
+  />
+
+  <button class="start-btn" onclick="startQuiz()">
+    ▶ Start Test
+  </button>
+
+  <p class="login-note">
+    ⚠ Once started, the test timer cannot be paused.
+  </p>
+</div>
+
+
+<div id="quiz-container">
+
+
+  <h2>Class 10 Science: Metals and Non-Metals<br><small>Ionic Bonding and Ionic Compounds - Easy</small></h2>
+
+
+  <p><strong>Time Elapsed:</strong> <span id="timer">00:00</span></p>
+  <div id="questions-container"></div>
+
+  <div style="margin-top:30px;">
+    <button class="submit-button" onclick="finalSubmit()">Final Submit</button>
+    <button class="submit-button" onclick="printQuestions()">Print Questions</button>
+    <button class="submit-button" id="printScoreBtn" onclick="printScorecard()" style="display:none;">Save or Print Scorecard</button>
+    <button class="submit-button" id="shareWhatsappBtn" style="display:none;">SHARE on WhatsApp</button>
+  </div>
+
+ <div id="scorecard">
+  <h3>Your Scorecard</h3>
+  <p id="scoreText"></p>
+  <table id="scoreTable" border="1" cellspacing="0" cellpadding="6" style="width:100%;border-collapse:collapse;margin-top:15px;">
+    <thead style="background:#333;color:#fff;">
+      <tr>
+        <th>Q.No</th>
+        <th>Question</th>
+        <th>Your Answer</th>
+        <th>Correct Answer</th>
+        <th>Result</th>
+        <th>Solution</th>
+        <th>Marks</th>
+      </tr>
+    </thead>
+    <tbody id="scoreDetails"></tbody>
+  </table>
+</div>
+
+<button id="reportBtn">Report Mistake</button>
+
+<div id="reportModal">
+  <textarea id="reportMsg" placeholder="Describe the mistake..."></textarea>
+  <div style="text-align:right;">
+    <button id="sendReport">Send</button>
+    <button id="closeReport">Close</button>
+  </div>
+</div>
+
+<script>
+
+
+const Q = [
+  {
+    "id": "q1",
+    "text": "What is the charge on ion X after the transfer?",
+    "options": [
+      "+2",
+      "+1",
+      "0",
+      "−1"
+    ],
+    "correct": "B",
+    "solution": "Sodium loses one negative electron so it becomes Na⁺.",
+    "figure": "electron",
+    "figureAlt": "An arrow shows one electron moving from a sodium atom to a chlorine atom. The resulting sodium and chlorine ions are marked X and Y."
+  },
+  {
+    "id": "q2",
+    "text": "What is the charge on ion Y after the transfer?",
+    "options": [
+      "+1",
+      "0",
+      "−2",
+      "−1"
+    ],
+    "correct": "D",
+    "solution": "Chlorine gains one electron and becomes Cl⁻.",
+    "figure": "electron",
+    "figureAlt": "An arrow shows one electron moving from a sodium atom to a chlorine atom. The resulting sodium and chlorine ions are marked X and Y."
+  },
+  {
+    "id": "q3",
+    "text": "Which force holds the resulting ions together?",
+    "options": [
+      "Repulsion between unlike charges",
+      "Only magnetism",
+      "Only gravity",
+      "Attraction between unlike charges"
+    ],
+    "correct": "D",
+    "solution": "The oppositely charged ions attract, forming an ionic bond.",
+    "figure": "electron",
+    "figureAlt": "An arrow shows one electron moving from a sodium atom to a chlorine atom. The resulting sodium and chlorine ions are marked X and Y."
+  },
+  {
+    "id": "q4",
+    "text": "How does a sodium atom form Na⁺?",
+    "options": [
+      "It gains one neutron",
+      "It loses one proton",
+      "It gains one electron",
+      "It loses one electron"
+    ],
+    "correct": "D",
+    "solution": "Losing an electron leaves one more proton than electrons."
+  },
+  {
+    "id": "q5",
+    "text": "How does a chlorine atom form Cl⁻?",
+    "options": [
+      "It loses one neutron",
+      "It loses one electron",
+      "It gains one proton",
+      "It gains one electron"
+    ],
+    "correct": "D",
+    "solution": "An extra electron gives the chloride ion a negative charge."
+  },
+  {
+    "id": "q6",
+    "text": "What holds positive and negative ions together in an ionic solid?",
+    "options": [
+      "A shared pair between every atom",
+      "Magnetic attraction only",
+      "Gravity only",
+      "Electrostatic attraction"
+    ],
+    "correct": "D",
+    "solution": "Oppositely charged ions attract each other."
+  },
+  {
+    "id": "q7",
+    "text": "Which ion forms when magnesium loses two electrons?",
+    "options": [
+      "Mg²⁻",
+      "Mg²⁺",
+      "Mg⁻",
+      "Mg⁺"
+    ],
+    "correct": "B",
+    "solution": "Losing two electrons gives magnesium a charge of +2."
+  },
+  {
+    "id": "q8",
+    "text": "Which ion results when an oxygen atom gains two electrons?",
+    "options": [
+      "O²⁺",
+      "O⁺",
+      "O²⁻",
+      "O⁻"
+    ],
+    "correct": "C",
+    "solution": "The oxide ion carries two extra negative charges."
+  },
+  {
+    "id": "q9",
+    "text": "What is the formula of magnesium chloride?",
+    "options": [
+      "MgCl₂",
+      "Mg₂Cl",
+      "MgCl",
+      "Mg₂Cl₃"
+    ],
+    "correct": "A",
+    "solution": "Two chloride ions balance one Mg²⁺ ion."
+  },
+  {
+    "id": "q10",
+    "text": "What is the formula of sodium oxide?",
+    "options": [
+      "Na₂O",
+      "NaO₂",
+      "NaO",
+      "Na₂O₃"
+    ],
+    "correct": "A",
+    "solution": "Two Na⁺ ions balance one O²⁻ ion."
+  },
+  {
+    "id": "q11",
+    "text": "What is the formula of calcium oxide?",
+    "options": [
+      "CaO₂",
+      "Ca₂O",
+      "CaO",
+      "Ca₃O₂"
+    ],
+    "correct": "C",
+    "solution": "The +2 and −2 charges balance in a one-to-one ratio."
+  },
+  {
+    "id": "q12",
+    "text": "What ratio of Na⁺ ions to Cl⁻ ions does NaCl represent?",
+    "options": [
+      "2:3",
+      "1:1",
+      "1:2",
+      "2:1"
+    ],
+    "correct": "B",
+    "solution": "One sodium ion balances one chloride ion."
+  },
+  {
+    "id": "q13",
+    "text": "Which symbol represents a cation?",
+    "options": [
+      "S²⁻",
+      "Ca²⁺",
+      "Cl⁻",
+      "O²⁻"
+    ],
+    "correct": "B",
+    "solution": "Cations have a positive charge."
+  },
+  {
+    "id": "q14",
+    "text": "Which symbol represents an anion?",
+    "options": [
+      "Na⁺",
+      "K⁺",
+      "Cl⁻",
+      "Mg²⁺"
+    ],
+    "correct": "C",
+    "solution": "Anions have a negative charge."
+  },
+  {
+    "id": "q15",
+    "text": "Why does solid sodium chloride conduct poorly?",
+    "options": [
+      "Its ions are held in fixed positions",
+      "It contains no charged particles",
+      "Its electrons flow only when cooled",
+      "Its ions are all uncharged"
+    ],
+    "correct": "A",
+    "solution": "Charge carriers must move for current to flow."
+  },
+  {
+    "id": "q16",
+    "text": "Why does molten sodium chloride conduct electricity?",
+    "options": [
+      "Its ions can move",
+      "Its ions are fixed in a rigid crystal",
+      "It has no ions",
+      "Its salt changes fully into neutral atoms"
+    ],
+    "correct": "A",
+    "solution": "Mobile ions transport charge through the molten salt."
+  },
+  {
+    "id": "q17",
+    "text": "Why can sodium chloride solution conduct electricity?",
+    "options": [
+      "Water removes the charges from the ions",
+      "Sodium atoms remain fixed in a lattice",
+      "The dissolved ions move through the water",
+      "Solid grains carry all the current"
+    ],
+    "correct": "C",
+    "solution": "Dissolved sodium and chloride ions carry charge."
+  },
+  {
+    "id": "q18",
+    "text": "Why do many ionic solids have high melting points?",
+    "options": [
+      "Their charged particles are very far apart",
+      "Strong attractions between ions require energy to overcome",
+      "They are already liquid at room temperature",
+      "Their ions have no attraction"
+    ],
+    "correct": "B",
+    "solution": "Melting requires enough energy to overcome much of the lattice attraction."
+  },
+  {
+    "id": "q19",
+    "text": "Why can an ionic crystal crack when its layers are shifted?",
+    "options": [
+      "The ions change into gases immediately",
+      "Ions with like charges can be pushed next to one another",
+      "Layers always bend without strain",
+      "Charges vanish from the crystal"
+    ],
+    "correct": "B",
+    "solution": "Repulsion between like charges can split the crystal."
+  },
+  {
+    "id": "q20",
+    "text": "What happens to the total charge of a formula unit of a simple ionic compound?",
+    "options": [
+      "It changes randomly",
+      "It has a net negative charge in every case",
+      "Its positive and negative charges balance",
+      "It has a net positive charge in every case"
+    ],
+    "correct": "C",
+    "solution": "The simplest ratio of ions gives a neutral formula unit."
+  },
+  {
+    "id": "q21",
+    "text": "Which example involves electron transfer from metal to non-metal?",
+    "options": [
+      "Formation of sodium chloride",
+      "Formation of a hydrogen molecule",
+      "Formation of an oxygen molecule",
+      "Formation of a nitrogen molecule"
+    ],
+    "correct": "A",
+    "solution": "Sodium transfers an electron to chlorine in the simple ionic bonding model."
+  }
+];
+
+const diagrams = {"electron":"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"};
+function renderDiagram(question) {
+  if (!question.figure) return "";
+  return `<img class="quiz-diagram" src="data:image/png;base64,${diagrams[question.figure]}" alt="${question.figureAlt}" width="760" height="420">`;
+}
+
+let student = '';
+let timerHandle;
+let printMode = '';
+let examDateTime = '';
+
+const quizTitle = document.title.split("Quiz")[1]?.trim() || document.title;
+
+function startQuiz() {
+  const name = document.getElementById('studentNameInput').value.trim();
+  if (!name) { alert('Please enter your name.'); return; }
+  student = name;
+  examDateTime = new Date().toLocaleString();
+  document.getElementById('name-container').style.display = 'none';
+  document.getElementById('quiz-container').style.display = 'block';
+  buildQuestions();
+  if (window.MathJax) MathJax.typesetPromise();
+  startTimer();
+}
+
+function buildQuestions() {
+  const out = document.getElementById('questions-container');
+  out.innerHTML = '';
+
+  Q.forEach((q, index) => {
+    const qText = q.text || q.question || q.prompt || ''; // tolerate different keys
+
+	// Fill in the blank question
+if (q.type === "fill") {
+
+  const blanksHTML = q.blanks.map((b,i)=>`
+  <input type="text"
+    data-q="${q.id}"
+    data-i="${i}"
+    class="fill-input"
+    placeholder="1"
+    style="width:60px;padding:4px;margin:4px;"
+    oninput="enableSubmit('${q.id}')">
+  ${b.replace("___","")}
+`).join(" + ");
+
+  out.insertAdjacentHTML('beforeend', `
+    <div class="question" id="${q.id}-wrap">
+      <h3>Q${index+1}. ${qText}</h3>
+
+      <div style="margin:10px 0;font-size:18px">
+        ${blanksHTML}
+      </div>
+
+      <div id="${q.id}-buttons">
+        <button id="sub-${q.id}" class="submit-button" disabled onclick="gradeFill('${q.id}')">Submit</button>
+        <button class="dontknow-button" onclick="skip('${q.id}')">I Don’t Know</button>
+      </div>
+
+      <button class="toggle-button" id="btn-sol-${q.id}" style="display:none;" onclick="toggleSolution('sol-${q.id}')">Show Solution</button>
+
+    <div class="solution" id="sol-${q.id}">
+  <strong>Solution:</strong> ${q.solution || ''}
+  ${
+    q.solution_steps && q.solution_steps.length
+      ? "<ul style='margin-top:8px;'>" +
+        q.solution_steps.map(s => `<li>${s}</li>`).join("") +
+        "</ul>"
+      : ""
+  }
+</div>
+  `);
+
+  return;
+}
+
+    // Normalize options into an ordered array of [letter, optionText]
+    let entries = [];
+    if (Array.isArray(q.options)) {
+      entries = q.options.map((opt, i) => [String.fromCharCode(65 + i), opt]);
+    } else if (q.options && typeof q.options === 'object') {
+      const keys = Object.keys(q.options);
+      const keysAreLetters = keys.every(k => /^[A-Z]$/.test(k));
+      if (keysAreLetters) {
+        keys.sort();
+        entries = keys.map(k => [k, q.options[k]]);
+      } else {
+        entries = keys.map((k, i) => [String.fromCharCode(65 + i), q.options[k]]);
+      }
+    }
+
+    const optionsHTML = entries.map(([letter, opt]) => {
+      return `<label class="option-item" for="${q.id}-${letter}">
+                <input type="radio" id="${q.id}-${letter}" name="${q.id}" value="${letter}" onchange="enableSubmit('${q.id}')">
+                ${letter}. ${opt}
+              </label>`;
+    }).join('');
+
+    const imageHTML = renderDiagram(q);
+
+    // Handle solution steps if they exist
+let solutionStepsHTML = '';
+if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.length > 0) {
+  solutionStepsHTML = '<ul style="margin-top:10px;">' +
+    q.solution_steps.map(step => {
+      if (step.includes("\n")) {
+        return `<li><pre style="background:#111; padding:6px; border-radius:4px; overflow-x:auto;">${step}</pre></li>`;
+      }
+      return `<li>${step}</li>`;
+    }).join('') +
+    '</ul>';
+}
+
+
+    out.insertAdjacentHTML('beforeend', `
+      <div class="question" id="${q.id}-wrap">
+        <h3>Q${index + 1}. ${qText}</h3>
+        ${imageHTML}
+        <div class="options">${optionsHTML}</div>
+        <div id="${q.id}-buttons">
+          <button id="sub-${q.id}" class="submit-button" disabled onclick="grade('${q.id}')">Submit</button>
+          <button class="dontknow-button" onclick="skip('${q.id}')">I Don’t Know</button>
+        </div>
+        <button class="toggle-button" id="btn-sol-${q.id}" style="display:none;" onclick="toggleSolution('sol-${q.id}')">Show Solution</button>
+        <div class="solution" id="sol-${q.id}">
+          <strong>Solution:</strong> ${q.solution || ''} ${solutionStepsHTML}
+        </div>
+      </div>
+    `);
+  });
+
+  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+}
+
+
+
+function enableSubmit(qid) { document.getElementById(`sub-${qid}`).disabled = false; }
+
+
+function getCorrectLetter(q) {
+  let ans = q.correct || q.answer || q.key || q.correctAnswer;
+
+  // If answer is a number like "2"
+  if (!isNaN(ans)) {
+    return String.fromCharCode(65 + Number(ans) - 1);
+  }
+
+  // If answer is already A/B/C/D
+  return ans;
+}
+
+
+function grade(qid) {
+  const q = Q.find(x => x.id === qid);
+  // accept different possible field names for the correct answer
+
+
+const correct = getCorrectLetter(q);
+
+
+  const chosen = document.querySelector(`input[name="${qid}"]:checked`);
+  if (!chosen) return;
+
+  // lock options
+  document.querySelectorAll(`input[name="${qid}"]`).forEach(i => i.disabled = true);
+
+  // the chosen label
+  const chosenLabel = chosen.closest('label.option-item');
+
+  // find input that matches the correct letter
+  const correctInput = document.querySelector(`input[name="${qid}"][value="${correct}"]`);
+  const correctLabel = correctInput ? correctInput.closest('label.option-item') : null;
+
+  if (chosen.value === correct) {
+    // correct
+    if (chosenLabel) {
+      chosenLabel.style.background = '#28a745';
+      chosenLabel.style.color = '#fff';
+    }
+  } else {
+    // wrong: mark chosen red, mark correct green (if found)
+    if (chosenLabel) {
+      chosenLabel.style.background = '#dc3545';
+      chosenLabel.style.color = '#fff';
+    }
+    if (correctLabel) {
+      correctLabel.style.background = '#28a745';
+      correctLabel.style.color = '#fff';
+    }
+  }
+
+  // show solution immediately
+  const solElem = document.getElementById(`sol-${qid}`);
+  if (solElem) solElem.style.display = "block";
+
+  // hide the buttons for this question
+  const buttons = document.getElementById(`${qid}-buttons`);
+  if (buttons) buttons.style.display = "none";
+  const btnSol = document.getElementById(`btn-sol-${q.id}`);
+  if (btnSol) btnSol.style.display = "none";
+
+  // re-typeset MathJax for solution if it contains LaTeX
+  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+}
+
+
+
+
+
+function gradeFill(qid){
+
+  const q = Q.find(x=>x.id===qid);
+
+  const inputs = document.querySelectorAll(`input[data-q="${qid}"]`);
+
+  let correct = true;
+
+  inputs.forEach((inp,i)=>{
+    let user = inp.value.trim();
+if(user === "") user = "1";
+    const ans = q.answer[i];
+
+    if(user === ans){
+      inp.style.background = "#28a745";
+      inp.style.color = "#fff";
+    }else{
+      inp.style.background = "#dc3545";
+      inp.style.color = "#fff";
+      correct = false;
+    }
+
+    inp.disabled = true;
+  });
+
+  document.getElementById(`${qid}-buttons`).style.display="none";
+
+  document.getElementById(`sol-${qid}`).style.display="block";
+}
+
+
+
+
+function skip(qid) { document.querySelectorAll(`input[name="${qid}"]`).forEach(r => r.disabled = true); showSolutionButton(qid); }
+function showSolutionButton(qid) { document.getElementById(`btn-sol-${qid}`).style.display = 'inline-block'; document.getElementById(`${qid}-buttons`).style.display = 'none'; }
+function toggleSolution(id) { const elem = document.getElementById(id); elem.style.display = elem.style.display === 'block' ? 'none' : 'block'; }
+
+function startTimer() {
+  const display = document.getElementById('timer');
+  const started = Date.now();
+  timerHandle = setInterval(() => { const s = Math.floor((Date.now() - started) / 1000); display.textContent = `${String((s / 60) | 0).padStart(2,'0')}:${String(s % 60).padStart(2,'0')}`; }, 1000);
+}
+
+function finalSubmit() {
+  clearInterval(timerHandle);
+  document.querySelectorAll("input[type=radio]").forEach(r => r.disabled = true);
+  document.querySelectorAll(".submit-button, .dontknow-button").forEach(btn => btn.style.display = "none");
+
+  let totalMarks = 0;
+  let negativeMarks = 0;
+  let possibleMarks = Q.length * 4;
+  let detailHTML = '';
+
+  Q.forEach((q, index) => {
+ let chosen = null;
+let correctLetter = "";
+
+// ===== Handle FILL questions =====
+if(q.type === "fill"){
+
+  const inputs = document.querySelectorAll(`input[data-q="${q.id}"]`);
+
+  let userAnswers = [];
+
+  inputs.forEach(inp=>{
+    let v = inp.value.trim();
+    if(v === "") v = "1";   // blank = coefficient 1
+    userAnswers.push(v);
+  });
+
+  chosen = userAnswers.join(",");
+
+  correctLetter = q.answer.join(",");
+
+}else{
+
+  // ===== Handle MCQ questions =====
+  const checked = document.querySelector(`input[name="${q.id}"]:checked`);
+  chosen = checked ? checked.value : null;
+  correctLetter = getCorrectLetter(q);
+
+}
+
+
+
+
+
+    let marks = 0;
+    let resultText = "";
+
+if (chosen === null || chosen === "") {
+      marks = 0;
+      resultText = "⚪ Not Attempted / I Don’t Know (0)";
+    } else if (chosen === correctLetter) {
+      marks = 4;
+      resultText = "✅ Correct (+4)";
+    } else {
+      marks = -1;
+      resultText = "❌ Incorrect (-1)";
+    }
+
+    totalMarks += marks > 0 ? marks : 0;
+    negativeMarks += marks < 0 ? marks : 0;
+
+    let solutionStepsHTML = '';
+    if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.length > 0) {
+      solutionStepsHTML = '<ul style="margin-top:5px;">' +
+        q.solution_steps.map(step => `<li>${step}</li>`).join('') +
+        '</ul>';
+    }
+
+    detailHTML += `
+      <tr>
+        <td>${index + 1}</td>
+        <td>${q.text || q.question}${renderDiagram(q)}</td>
+        <td>${chosen || 'Not Answered'}</td>
+        <td>${correctLetter}</td>
+        <td>${resultText}</td>
+        <td>${q.solution || ''}${solutionStepsHTML}</td>
+        <td>${marks}</td>
+      </tr>`;
+  });
+
+  const finalScore = totalMarks + negativeMarks;
+
+  document.getElementById('scoreText').textContent = `${student}, here is your result:`;
+  document.getElementById('scoreDetails').innerHTML = detailHTML;
+
+  const summaryHTML = `
+    <div style="margin-top:20px; font-weight:bold;">
+      <p>Total Marks (Possible): ${possibleMarks}</p>
+      <p>Total Marks (Correct Answers): ${totalMarks}</p>
+      <p>Negative Marks (Wrong Answers): ${negativeMarks}</p>
+      <p>Final Score: ${finalScore}</p>
+    </div>
+  `;
+  document.getElementById('scorecard').insertAdjacentHTML('beforeend', summaryHTML);
+
+  document.getElementById('scorecard').style.display = 'block';
+  document.getElementById('printScoreBtn').style.display = 'inline-block';
+  document.getElementById('shareWhatsappBtn').style.display = 'inline-block';
+
+  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+}
+
+
+
+
+
+
+function printQuestions() { printMode = "questions"; window.print(); }
+function printScorecard() { document.getElementById("studentPrintName").innerText = student; document.getElementById("examDateTime").innerText = "Exam Date & Time: " + examDateTime; printMode = "scorecard"; window.print(); }
+
+window.addEventListener('beforeprint', () => {
+  if (printMode === "questions") { document.querySelector("#questions-container").style.display = "block"; document.querySelector("#scorecard").style.display = "none"; document.querySelector("#logo").style.display = "none"; document.querySelector("#name-container").style.display = "none"; document.querySelector("#timer").style.display = "none"; document.querySelector("#studentPrintName").style.display = "none"; document.querySelector("#examDateTime").style.display = "none"; }
+  if (printMode === "scorecard") { document.querySelector("#questions-container").style.display = "none"; document.querySelector("#scorecard").style.display = "block"; document.querySelector("#logo").style.display = "block"; document.querySelector("#name-container").style.display = "none"; document.querySelector("#studentPrintName").style.display = "block"; document.querySelector("#examDateTime").style.display = "block"; }
+});
+window.addEventListener('afterprint', () => { document.querySelector("#questions-container").style.display = ""; document.querySelector("#scorecard").style.display = ""; document.querySelector("#logo").style.display = ""; document.querySelector("#name-container").style.display = ""; document.querySelector("#timer").style.display = ""; document.querySelector("#studentPrintName").style.display = "none"; document.querySelector("#examDateTime").style.display = "none"; });
+
+
+
+
+document.getElementById("shareWhatsappBtn").addEventListener("click", function () {
+  const whatsappNumber = "916003582005";
+
+  if (!student) {
+    alert("Please complete the quiz first.");
+    return;
+  }
+
+  const scoreText = document.getElementById('scoreText').innerText || "Result not available";
+
+  let totalMarks = 0;
+  let negativeMarks = 0;
+  let possibleMarks = Q.length * 4;
+
+  let details = "";
+
+  Q.forEach((q, i) => {
+    const qNum = i + 1;
+    const checked = document.querySelector(`input[name="${q.id}"]:checked`);
+    let userAns = checked ? checked.value : null;
+
+
+
+
+
+const correctAns = getCorrectLetter(q);
+
+
+
+    let marks = 0;
+    let resultText = "";
+
+    if (userAns === null) {
+      marks = 0;
+      resultText = "⚪ Not Attempted / I Don’t Know (0)";
+      userAns = "Not Answered";
+    } else if (userAns === correctAns) {
+      marks = 4;
+      resultText = "✅ Correct (+4)";
+    } else {
+      marks = -1;
+      resultText = "❌ Incorrect (-1)";
+    }
+
+    totalMarks += marks > 0 ? marks : 0;
+    negativeMarks += marks < 0 ? marks : 0;
+
+    details += `Q${qNum} → ${resultText} (Your Ans: ${userAns} | Correct: ${correctAns})\n`;
+  });
+
+  const finalScore = totalMarks + negativeMarks;
+
+  const message = `Sir, I have shared my Test Result for checking. Thank you!\n\n📘 Quiz Title: ${quizTitle}\n👤 Student: ${student}\n\n${scoreText}\n\n📊 Summary:\n✔ Total Marks (Possible): ${possibleMarks}\n✔ Total Marks (Correct Answers): ${totalMarks}\n✔ Negative Marks (Wrong Answers): ${negativeMarks}\n✔ Final Score: ${finalScore}\n\nDetails:\n${details}`;
+
+  const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+  window.open(waUrl, "_blank");
+});
+
+
+const reportBtn = document.getElementById("reportBtn");
+const reportModal = document.getElementById("reportModal");
+const sendReport = document.getElementById("sendReport");
+const closeReport = document.getElementById("closeReport");
+const reportMsg = document.getElementById("reportMsg");
+
+reportBtn.onclick = () => { reportModal.style.display = "block"; };
+closeReport.onclick = () => { reportModal.style.display = "none"; reportMsg.value = ""; };
+sendReport.onclick = () => {
+  const msg = reportMsg.value.trim();
+  if (!msg) { alert("Please write your message before sending."); return; }
+  const whatsappNumber = "916003582005";
+  const message = `⚠️ Reported Mistake\n\n📘 Quiz Title: ${quizTitle}\n👤 Student: ${student || "Anonymous"}\n\n📝 Message:\n${msg}`;
+  const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+  window.open(waUrl, "_blank");
+  reportModal.style.display = "none";
+  reportMsg.value = "";
+};
+</script>
+  <script src="https://gurulinkindia-jpg.github.io/Complete-Study-Materials/g10-practice-result-bridge.js?v=20260904" defer></script>
+</body>
+</html>

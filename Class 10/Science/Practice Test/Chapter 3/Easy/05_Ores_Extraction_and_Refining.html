@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+
+  <title>Class 10 Science: Metals and Non-Metals - Ores Extraction and Refining Easy Quiz</title>
+
+
+  <style>
+    body{font-family:Arial, sans-serif;padding:20px;background:#121212;color:#f0f0f0;}
+    #logo{display:block;margin:0 auto 25px;max-width:180px;}
+    #name-container{background:#1e1e1e;padding:30px;border-radius:6px;max-width:420px;margin:0 auto;}
+    #name-container input{width:100%;padding:10px;margin:10px 0 15px;border:none;border-radius:4px;font-size:16px;}
+    #quiz-container{display:none;}
+    .question{border:1px solid #333;padding:15px;margin-bottom:20px;border-radius:5px;background:#1e1e1e;}
+    .question h3{margin:0 0 10px;}
+    .option-item { display: flex; align-items: center; gap: 8px; margin: 6px 0; padding: 6px 8px; border-radius: 4px; background: #2a2a2a; color: #ccc; cursor: pointer; }
+    .option-item input[type="radio"] { margin: 0; }
+    .submit-button,.toggle-button,.dontknow-button{margin-top:10px;padding:6px 12px;background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer;margin-right:5px;}
+    .solution{display:none;margin-top:10px;background:#2d2d2d;padding:10px;border-left:4px solid #28a745;}
+    #scorecard{background:#2d2d2d;padding:15px;border-radius:6px;margin-top:30px;display:none;}
+    #timer{font-weight:bold;color:#00ffcc;}
+    #studentPrintName{text-align:center;font-size:18px;font-weight:bold;margin-top:-15px;margin-bottom:5px;display:none;}
+    #examDateTime{text-align:center;font-size:14px;margin-bottom:20px;display:none;}
+    @media print {
+      body { background: #fff; color:#000; }
+      .submit-button, .dontknow-button, .toggle-button, #reportBtn, #reportModal { display:none !important; }
+      #name-container { display:none !important; }
+    }
+    #reportBtn { position: fixed; bottom: 20px; right: 20px; background: #ff4757; color: white; border: none; padding: 12px 18px; border-radius: 50px; cursor: pointer; font-weight: bold; box-shadow: 0px 4px 10px rgba(0,0,0,0.3); z-index: 1000; }
+    #reportModal { display: none; position: fixed; bottom: 80px; right: 20px; background: #1e1e1e; border: 1px solid #444; padding: 15px; border-radius: 8px; width: 260px; z-index: 1001; }
+    #reportModal textarea { width: 100%; height: 80px; padding: 8px; border: none; border-radius: 4px; resize: none; font-size: 14px; }
+    #reportModal button { margin-top: 10px; padding: 8px 12px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+    #sendReport { background: #28a745; color: white; }
+    #closeReport { background: #dc3545; color: white; margin-left: 5px; }
+
+  /* ===== LOGIN PAGE ENHANCEMENTS ===== */
+
+#name-container {
+  background: linear-gradient(145deg, #1e1e1e, #161616);
+  padding: 35px;
+  border-radius: 12px;
+  max-width: 460px;
+  margin: 0 auto;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.6);
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 4px;
+  font-size: 26px;
+  color: #00ffcc;
+}
+
+.login-subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.instruction-box {
+  background: #111;
+  border-left: 4px solid #00ffcc;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.instruction-box h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: #00ffcc;
+}
+
+.instruction-box ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.instruction-box li {
+  margin-bottom: 6px;
+  color: #ccc;
+}
+
+.input-label {
+  font-size: 14px;
+  color: #bbb;
+}
+
+#studentNameInput {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  background: #2a2a2a;
+  color: #fff;
+}
+
+#studentNameInput:focus {
+  outline: 2px solid #00ffcc;
+}
+
+.start-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 17px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #007BFF, #00c6ff);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.start-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,123,255,0.4);
+}
+
+.login-note {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #ffbaba;
+  text-align: center;
+}
+
+  /* ===== PORTAL HEADER ===== */
+.portal-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.portal-logo {
+  height: 55px;
+  width: auto;
+}
+
+.portal-text h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.portal-text p {
+  margin: 0;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* ===== MOBILE OPTIMIZATION ===== */
+@media (max-width: 600px) {
+  .portal-header {
+    justify-content: flex-start;
+  }
+
+  .portal-logo {
+    height: 45px;
+  }
+
+  .portal-text h1 {
+    font-size: 20px;
+  }
+
+  .portal-text p {
+    font-size: 12px;
+  }
+}
+/* ===== MOBILE LOGIN BOX FIX ===== */
+@media (max-width: 600px) {
+
+  body {
+    padding: 10px;
+  }
+
+  #name-container {
+    max-width: 100%;
+    padding: 22px;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+
+  .portal-header {
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  .portal-logo {
+    height: 48px;
+  }
+
+  .portal-text h1 {
+    font-size: 21px;
+  }
+
+  .portal-text p {
+    font-size: 13px;
+  }
+
+  .instruction-box {
+    font-size: 13px;
+    padding: 12px;
+  }
+
+  .instruction-box h3 {
+    font-size: 15px;
+  }
+
+  #studentNameInput {
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  .start-btn {
+    font-size: 18px;
+    padding: 14px;
+    border-radius: 8px;
+  }
+
+  .login-note {
+    font-size: 13px;
+  }
+}
+/* ===== GLOWING LOGO EFFECT ===== */
+.portal-logo {
+  filter: drop-shadow(0 0 6px rgba(0, 255, 204, 0.6))
+          drop-shadow(0 0 14px rgba(0, 255, 204, 0.45));
+  animation: logoGlow 2.2s ease-in-out infinite alternate;
+}
+
+@keyframes logoGlow {
+  from {
+    filter: drop-shadow(0 0 6px rgba(0, 255, 204, 0.5))
+            drop-shadow(0 0 12px rgba(0, 255, 204, 0.35));
+  }
+  to {
+    filter: drop-shadow(0 0 12px rgba(0, 255, 204, 0.9))
+            drop-shadow(0 0 24px rgba(0, 255, 204, 0.6));
+  }
+}
+/* ===== WHATSAPP SHARE BUTTON (GREEN + YELLOW BORDER) ===== */
+#shareWhatsappBtn {
+  background: linear-gradient(135deg, #25D366, #1ebe5d);
+  color: #fff;
+  font-weight: bold;
+  border: 2px solid #FFD700; /* Yellow border */
+  border-radius: 8px;
+  padding: 10px 16px;
+  box-shadow:
+    0 0 0 2px rgba(255, 215, 0, 0.25),
+    0 4px 14px rgba(37, 211, 102, 0.45);
+}
+
+#shareWhatsappBtn:hover {
+  background: linear-gradient(135deg, #1ebe5d, #25D366);
+  box-shadow:
+    0 0 0 3px rgba(255, 215, 0, 0.45),
+    0 6px 20px rgba(37, 211, 102, 0.6);
+  transform: translateY(-1px);
+}
+
+#shareWhatsappBtn:active {
+  transform: scale(0.97);
+}
+
+/* Mobile friendly */
+@media (max-width: 600px) {
+  #shareWhatsappBtn {
+    font-size: 16px;
+    padding: 12px 18px;
+  }
+}
+
+
+
+  /* Keep chemistry diagrams readable against the dark quiz theme. */
+  .question img {
+    display: block;
+    width: auto;
+    max-width: min(100%, 640px) !important;
+    height: auto;
+    margin: 14px 0 !important;
+    padding: 14px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #d9d9d9;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.35);
+  }
+  @media (max-width: 600px) {
+    .question img { padding: 9px; max-width: 100% !important; }
+  }
+.quiz-diagram { display: block; width: min(100%, 540px); height: auto; margin: 12px 0; border-radius: 10px; }
+#scorecard .quiz-diagram { max-width: 260px; }
+</style>
+
+  <!-- MathJax Configuration -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(','\\)'], ['$', '$']],
+        displayMath: [['$$','$$'], ['\\[','\\]']],
+        processEscapes: true
+      },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'] }
+    };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+
+<div id="studentPrintName"></div>
+<div id="examDateTime"></div>
+
+<div id="name-container">
+<div class="portal-header">
+  <img id="logo" src="https://i.ibb.co/WNZTWPwv/LOGO-PNG-2025-fab.png" alt="G10 Logo" class="portal-logo">
+
+  <div class="portal-text">
+    <h1>Online Test Portal</h1>
+    <p>G10 Educational Platform</p>
+  </div>
+</div>
+
+
+  <div class="instruction-box">
+    <h3>📌 Instructions</h3>
+  <ul>
+  <li>Enter your <strong>full name</strong> as per school records.</li>
+  <li>Do <strong>not refresh</strong> the page during the test.</li>
+  <li>Each question carries <strong>+4 marks</strong>, wrong answer <strong>−1 mark</strong>.</li>
+  <li>Click <strong>Final Submit</strong> after completing the test.</li>
+  <li>
+    After submission, <strong>share the final result with your teacher</strong> by clicking the
+    <strong>“Share on WhatsApp”</strong> button.
+  </li>
+</ul>
+  </div>
+
+  <label for="studentNameInput" class="input-label">Student Name</label>
+  <input
+    type="text"
+    id="studentNameInput"
+    placeholder="e.g. Rahul Sharma"
+    autocomplete="off"
+  />
+
+  <button class="start-btn" onclick="startQuiz()">
+    ▶ Start Test
+  </button>
+
+  <p class="login-note">
+    ⚠ Once started, the test timer cannot be paused.
+  </p>
+</div>
+
+
+<div id="quiz-container">
+
+
+  <h2>Class 10 Science: Metals and Non-Metals<br><small>Ores Extraction and Refining - Easy</small></h2>
+
+
+  <p><strong>Time Elapsed:</strong> <span id="timer">00:00</span></p>
+  <div id="questions-container"></div>
+
+  <div style="margin-top:30px;">
+    <button class="submit-button" onclick="finalSubmit()">Final Submit</button>
+    <button class="submit-button" onclick="printQuestions()">Print Questions</button>
+    <button class="submit-button" id="printScoreBtn" onclick="printScorecard()" style="display:none;">Save or Print Scorecard</button>
+    <button class="submit-button" id="shareWhatsappBtn" style="display:none;">SHARE on WhatsApp</button>
+  </div>
+
+ <div id="scorecard">
+  <h3>Your Scorecard</h3>
+  <p id="scoreText"></p>
+  <table id="scoreTable" border="1" cellspacing="0" cellpadding="6" style="width:100%;border-collapse:collapse;margin-top:15px;">
+    <thead style="background:#333;color:#fff;">
+      <tr>
+        <th>Q.No</th>
+        <th>Question</th>
+        <th>Your Answer</th>
+        <th>Correct Answer</th>
+        <th>Result</th>
+        <th>Solution</th>
+        <th>Marks</th>
+      </tr>
+    </thead>
+    <tbody id="scoreDetails"></tbody>
+  </table>
+</div>
+
+<button id="reportBtn">Report Mistake</button>
+
+<div id="reportModal">
+  <textarea id="reportMsg" placeholder="Describe the mistake..."></textarea>
+  <div style="text-align:right;">
+    <button id="sendReport">Send</button>
+    <button id="closeReport">Close</button>
+  </div>
+</div>
+
+<script>
+
+
+const Q = [
+  {
+    "id": "q1",
+    "text": "Which stage shown is refining?",
+    "options": [
+      "B to C",
+      "C to B",
+      "C to A",
+      "A to B"
+    ],
+    "correct": "A",
+    "solution": "Refining removes impurities from the crude metal to give pure metal.",
+    "figure": "ore",
+    "figureAlt": "A flow diagram shows stage A as concentrated ore, B as crude metal, and C as pure metal."
+  },
+  {
+    "id": "q2",
+    "text": "What is present at stage A?",
+    "options": [
+      "Crude metal",
+      "A finished alloy",
+      "Concentrated ore",
+      "Pure metal"
+    ],
+    "correct": "C",
+    "solution": "Stage A supplies the mineral-rich material for extraction.",
+    "figure": "ore",
+    "figureAlt": "A flow diagram shows stage A as concentrated ore, B as crude metal, and C as pure metal."
+  },
+  {
+    "id": "q3",
+    "text": "Which stage yields the main product of the extraction step?",
+    "options": [
+      "C, pure metal only",
+      "B, crude metal",
+      "Both A and C before extraction",
+      "A, concentrated ore"
+    ],
+    "correct": "B",
+    "solution": "Extraction gives crude metal; refining then increases its purity.",
+    "figure": "ore",
+    "figureAlt": "A flow diagram shows stage A as concentrated ore, B as crude metal, and C as pure metal."
+  },
+  {
+    "id": "q4",
+    "text": "What is an ore?",
+    "options": [
+      "A finished metal product",
+      "A mineral source from which a metal can be extracted economically",
+      "A pure non-metal gas",
+      "Any rock in a river"
+    ],
+    "correct": "B",
+    "solution": "An ore contains enough useful material for practical extraction."
+  },
+  {
+    "id": "q5",
+    "text": "What is gangue?",
+    "options": [
+      "A purified metal",
+      "An electrode carrying positive charge",
+      "A gas used in electrolysis",
+      "Unwanted material mixed with an ore"
+    ],
+    "correct": "D",
+    "solution": "Sand and earthy impurities in ores are examples of gangue."
+  },
+  {
+    "id": "q6",
+    "text": "What is the purpose of concentrating an ore?",
+    "options": [
+      "To coat the ore with paint",
+      "To add impurities",
+      "To turn all ore into an alloy",
+      "To remove much of the gangue"
+    ],
+    "correct": "D",
+    "solution": "Concentration increases the useful mineral fraction."
+  },
+  {
+    "id": "q7",
+    "text": "Which method is commonly used to concentrate sulfide ores?",
+    "options": [
+      "Painting",
+      "Electroplating",
+      "Galvanisation",
+      "Froth flotation"
+    ],
+    "correct": "D",
+    "solution": "Froth flotation can separate sulfide particles from much of the gangue."
+  },
+  {
+    "id": "q8",
+    "text": "What is calcination typically used for in this chapter?",
+    "options": [
+      "Coating iron with zinc",
+      "Heating a sulfide ore in excess air",
+      "Dissolving pure metal in water",
+      "Heating a carbonate ore with limited or no air to form an oxide"
+    ],
+    "correct": "D",
+    "solution": "Carbonates decompose on heating to form oxides and release carbon dioxide."
+  },
+  {
+    "id": "q9",
+    "text": "What is roasting in the usual treatment of sulfide ores?",
+    "options": [
+      "Cooling below freezing",
+      "Heating only under water",
+      "Beating an ore into a sheet",
+      "Heating strongly in excess air"
+    ],
+    "correct": "D",
+    "solution": "Oxygen in the air reacts with the sulfide, commonly producing an oxide and sulfur dioxide."
+  },
+  {
+    "id": "q10",
+    "text": "Which gas usually leaves zinc carbonate when it is calcined?",
+    "options": [
+      "Chlorine",
+      "Carbon dioxide",
+      "Hydrogen",
+      "Oxygen"
+    ],
+    "correct": "B",
+    "solution": "ZnCO₃ decomposes to ZnO and CO₂."
+  },
+  {
+    "id": "q11",
+    "text": "Which gas is normally released when zinc sulfide is roasted to zinc oxide?",
+    "options": [
+      "Hydrogen",
+      "Nitrogen",
+      "Sulfur dioxide",
+      "Water vapour"
+    ],
+    "correct": "C",
+    "solution": "Sulfur in the ore combines with oxygen to form sulfur dioxide."
+  },
+  {
+    "id": "q12",
+    "text": "In which process is oxygen removed from a metal oxide to obtain the metal?",
+    "options": [
+      "Reduction",
+      "Oxidation",
+      "Galvanisation",
+      "Crystallisation only"
+    ],
+    "correct": "A",
+    "solution": "Removal of oxygen from an oxide is reduction."
+  },
+  {
+    "id": "q13",
+    "text": "Which substance is commonly used to reduce zinc oxide in school metallurgy examples?",
+    "options": [
+      "Carbon",
+      "Chlorine",
+      "Water",
+      "Sodium chloride"
+    ],
+    "correct": "A",
+    "solution": "Carbon removes oxygen from zinc oxide under suitable industrial conditions."
+  },
+  {
+    "id": "q14",
+    "text": "Why can highly reactive metals such as sodium be extracted by electrolysis?",
+    "options": [
+      "They are always found free",
+      "Their compounds have no ions when molten",
+      "Their compounds are too stable for ordinary reduction with carbon",
+      "They are non-metals"
+    ],
+    "correct": "C",
+    "solution": "Electrical energy can reduce these metal ions where carbon is unsuitable."
+  },
+  {
+    "id": "q15",
+    "text": "At which electrode do positive metal ions gain electrons in electrolytic extraction?",
+    "options": [
+      "Anode",
+      "Cathode",
+      "Neither electrode",
+      "Both electrodes equally"
+    ],
+    "correct": "B",
+    "solution": "Positive ions are reduced at the cathode."
+  },
+  {
+    "id": "q16",
+    "text": "What is the impure metal connected as in electrolytic refining?",
+    "options": [
+      "Salt bridge",
+      "Anode",
+      "Cathode",
+      "Insulator"
+    ],
+    "correct": "B",
+    "solution": "The impure anode supplies metal ions to the electrolyte."
+  },
+  {
+    "id": "q17",
+    "text": "On which electrode does pure metal collect during electrolytic refining?",
+    "options": [
+      "Anode",
+      "Both electrodes equally",
+      "Cathode",
+      "Neither electrode"
+    ],
+    "correct": "C",
+    "solution": "Metal ions gain electrons and deposit at the cathode."
+  },
+  {
+    "id": "q18",
+    "text": "What is anode mud in electrolytic refining?",
+    "options": [
+      "Insoluble impurities that settle below the anode",
+      "Pure metal plated on the cathode",
+      "An oxide film used for galvanisation",
+      "Water formed during electrolysis"
+    ],
+    "correct": "A",
+    "solution": "Some impurities do not dissolve, and they collect below the impure anode."
+  },
+  {
+    "id": "q19",
+    "text": "Which metal may be obtained from its oxide by simple heating in the usual cinnabar example?",
+    "options": [
+      "Mercury",
+      "Sodium",
+      "Aluminium",
+      "Potassium"
+    ],
+    "correct": "A",
+    "solution": "Mercury oxide decomposes on heating, forming mercury and oxygen."
+  },
+  {
+    "id": "q20",
+    "text": "Why are sulfide and carbonate ores often converted to oxides before reduction?",
+    "options": [
+      "Many metal oxides are easier to reduce",
+      "Oxides are always pure metals",
+      "All oxides dissolve in cold water",
+      "Oxides can never react"
+    ],
+    "correct": "A",
+    "solution": "A suitable oxide is a convenient intermediate for extracting many metals."
+  },
+  {
+    "id": "q21",
+    "text": "Which sequence represents the usual broad stages of metallurgy?",
+    "options": [
+      "Alloying → pollution → concentration",
+      "Concentration → extraction → refining",
+      "Corrosion → painting → oxidation",
+      "Refining → extraction → concentration"
+    ],
+    "correct": "B",
+    "solution": "The ore is concentrated, the metal extracted and then purified as needed."
+  }
+];
+
+const diagrams = {"ore":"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"};
+function renderDiagram(question) {
+  if (!question.figure) return "";
+  return `<img class="quiz-diagram" src="data:image/png;base64,${diagrams[question.figure]}" alt="${question.figureAlt}" width="760" height="420">`;
+}
+
+let student = '';
+let timerHandle;
+let printMode = '';
+let examDateTime = '';
+
+const quizTitle = document.title.split("Quiz")[1]?.trim() || document.title;
+
+function startQuiz() {
+  const name = document.getElementById('studentNameInput').value.trim();
+  if (!name) { alert('Please enter your name.'); return; }
+  student = name;
+  examDateTime = new Date().toLocaleString();
+  document.getElementById('name-container').style.display = 'none';
+  document.getElementById('quiz-container').style.display = 'block';
+  buildQuestions();
+  if (window.MathJax) MathJax.typesetPromise();
+  startTimer();
+}
+
+function buildQuestions() {
+  const out = document.getElementById('questions-container');
+  out.innerHTML = '';
+
+  Q.forEach((q, index) => {
+    const qText = q.text || q.question || q.prompt || ''; // tolerate different keys
+
+	// Fill in the blank question
+if (q.type === "fill") {
+
+  const blanksHTML = q.blanks.map((b,i)=>`
+  <input type="text"
+    data-q="${q.id}"
+    data-i="${i}"
+    class="fill-input"
+    placeholder="1"
+    style="width:60px;padding:4px;margin:4px;"
+    oninput="enableSubmit('${q.id}')">
+  ${b.replace("___","")}
+`).join(" + ");
+
+  out.insertAdjacentHTML('beforeend', `
+    <div class="question" id="${q.id}-wrap">
+      <h3>Q${index+1}. ${qText}</h3>
+
+      <div style="margin:10px 0;font-size:18px">
+        ${blanksHTML}
+      </div>
+
+      <div id="${q.id}-buttons">
+        <button id="sub-${q.id}" class="submit-button" disabled onclick="gradeFill('${q.id}')">Submit</button>
+        <button class="dontknow-button" onclick="skip('${q.id}')">I Don’t Know</button>
+      </div>
+
+      <button class="toggle-button" id="btn-sol-${q.id}" style="display:none;" onclick="toggleSolution('sol-${q.id}')">Show Solution</button>
+
+    <div class="solution" id="sol-${q.id}">
+  <strong>Solution:</strong> ${q.solution || ''}
+  ${
+    q.solution_steps && q.solution_steps.length
+      ? "<ul style='margin-top:8px;'>" +
+        q.solution_steps.map(s => `<li>${s}</li>`).join("") +
+        "</ul>"
+      : ""
+  }
+</div>
+  `);
+
+  return;
+}
+
+    // Normalize options into an ordered array of [letter, optionText]
+    let entries = [];
+    if (Array.isArray(q.options)) {
+      entries = q.options.map((opt, i) => [String.fromCharCode(65 + i), opt]);
+    } else if (q.options && typeof q.options === 'object') {
+      const keys = Object.keys(q.options);
+      const keysAreLetters = keys.every(k => /^[A-Z]$/.test(k));
+      if (keysAreLetters) {
+        keys.sort();
+        entries = keys.map(k => [k, q.options[k]]);
+      } else {
+        entries = keys.map((k, i) => [String.fromCharCode(65 + i), q.options[k]]);
+      }
+    }
+
+    const optionsHTML = entries.map(([letter, opt]) => {
+      return `<label class="option-item" for="${q.id}-${letter}">
+                <input type="radio" id="${q.id}-${letter}" name="${q.id}" value="${letter}" onchange="enableSubmit('${q.id}')">
+                ${letter}. ${opt}
+              </label>`;
+    }).join('');
+
+    const imageHTML = renderDiagram(q);
+
+    // Handle solution steps if they exist
+let solutionStepsHTML = '';
+if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.length > 0) {
+  solutionStepsHTML = '<ul style="margin-top:10px;">' +
+    q.solution_steps.map(step => {
+      if (step.includes("\n")) {
+        return `<li><pre style="background:#111; padding:6px; border-radius:4px; overflow-x:auto;">${step}</pre></li>`;
+      }
+      return `<li>${step}</li>`;
+    }).join('') +
+    '</ul>';
+}
+
+
+    out.insertAdjacentHTML('beforeend', `
+      <div class="question" id="${q.id}-wrap">
+        <h3>Q${index + 1}. ${qText}</h3>
+        ${imageHTML}
+        <div class="options">${optionsHTML}</div>
+        <div id="${q.id}-buttons">
+          <button id="sub-${q.id}" class="submit-button" disabled onclick="grade('${q.id}')">Submit</button>
+          <button class="dontknow-button" onclick="skip('${q.id}')">I Don’t Know</button>
+        </div>
+        <button class="toggle-button" id="btn-sol-${q.id}" style="display:none;" onclick="toggleSolution('sol-${q.id}')">Show Solution</button>
+        <div class="solution" id="sol-${q.id}">
+          <strong>Solution:</strong> ${q.solution || ''} ${solutionStepsHTML}
+        </div>
+      </div>
+    `);
+  });
+
+  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+}
+
+
+
+function enableSubmit(qid) { document.getElementById(`sub-${qid}`).disabled = false; }
+
+
+function getCorrectLetter(q) {
+  let ans = q.correct || q.answer || q.key || q.correctAnswer;
+
+  // If answer is a number like "2"
+  if (!isNaN(ans)) {
+    return String.fromCharCode(65 + Number(ans) - 1);
+  }
+
+  // If answer is already A/B/C/D
+  return ans;
+}
+
+
+function grade(qid) {
+  const q = Q.find(x => x.id === qid);
+  // accept different possible field names for the correct answer
+
+
+const correct = getCorrectLetter(q);
+
+
+  const chosen = document.querySelector(`input[name="${qid}"]:checked`);
+  if (!chosen) return;
+
+  // lock options
+  document.querySelectorAll(`input[name="${qid}"]`).forEach(i => i.disabled = true);
+
+  // the chosen label
+  const chosenLabel = chosen.closest('label.option-item');
+
+  // find input that matches the correct letter
+  const correctInput = document.querySelector(`input[name="${qid}"][value="${correct}"]`);
+  const correctLabel = correctInput ? correctInput.closest('label.option-item') : null;
+
+  if (chosen.value === correct) {
+    // correct
+    if (chosenLabel) {
+      chosenLabel.style.background = '#28a745';
+      chosenLabel.style.color = '#fff';
+    }
+  } else {
+    // wrong: mark chosen red, mark correct green (if found)
+    if (chosenLabel) {
+      chosenLabel.style.background = '#dc3545';
+      chosenLabel.style.color = '#fff';
+    }
+    if (correctLabel) {
+      correctLabel.style.background = '#28a745';
+      correctLabel.style.color = '#fff';
+    }
+  }
+
+  // show solution immediately
+  const solElem = document.getElementById(`sol-${qid}`);
+  if (solElem) solElem.style.display = "block";
+
+  // hide the buttons for this question
+  const buttons = document.getElementById(`${qid}-buttons`);
+  if (buttons) buttons.style.display = "none";
+  const btnSol = document.getElementById(`btn-sol-${q.id}`);
+  if (btnSol) btnSol.style.display = "none";
+
+  // re-typeset MathJax for solution if it contains LaTeX
+  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+}
+
+
+
+
+
+function gradeFill(qid){
+
+  const q = Q.find(x=>x.id===qid);
+
+  const inputs = document.querySelectorAll(`input[data-q="${qid}"]`);
+
+  let correct = true;
+
+  inputs.forEach((inp,i)=>{
+    let user = inp.value.trim();
+if(user === "") user = "1";
+    const ans = q.answer[i];
+
+    if(user === ans){
+      inp.style.background = "#28a745";
+      inp.style.color = "#fff";
+    }else{
+      inp.style.background = "#dc3545";
+      inp.style.color = "#fff";
+      correct = false;
+    }
+
+    inp.disabled = true;
+  });
+
+  document.getElementById(`${qid}-buttons`).style.display="none";
+
+  document.getElementById(`sol-${qid}`).style.display="block";
+}
+
+
+
+
+function skip(qid) { document.querySelectorAll(`input[name="${qid}"]`).forEach(r => r.disabled = true); showSolutionButton(qid); }
+function showSolutionButton(qid) { document.getElementById(`btn-sol-${qid}`).style.display = 'inline-block'; document.getElementById(`${qid}-buttons`).style.display = 'none'; }
+function toggleSolution(id) { const elem = document.getElementById(id); elem.style.display = elem.style.display === 'block' ? 'none' : 'block'; }
+
+function startTimer() {
+  const display = document.getElementById('timer');
+  const started = Date.now();
+  timerHandle = setInterval(() => { const s = Math.floor((Date.now() - started) / 1000); display.textContent = `${String((s / 60) | 0).padStart(2,'0')}:${String(s % 60).padStart(2,'0')}`; }, 1000);
+}
+
+function finalSubmit() {
+  clearInterval(timerHandle);
+  document.querySelectorAll("input[type=radio]").forEach(r => r.disabled = true);
+  document.querySelectorAll(".submit-button, .dontknow-button").forEach(btn => btn.style.display = "none");
+
+  let totalMarks = 0;
+  let negativeMarks = 0;
+  let possibleMarks = Q.length * 4;
+  let detailHTML = '';
+
+  Q.forEach((q, index) => {
+ let chosen = null;
+let correctLetter = "";
+
+// ===== Handle FILL questions =====
+if(q.type === "fill"){
+
+  const inputs = document.querySelectorAll(`input[data-q="${q.id}"]`);
+
+  let userAnswers = [];
+
+  inputs.forEach(inp=>{
+    let v = inp.value.trim();
+    if(v === "") v = "1";   // blank = coefficient 1
+    userAnswers.push(v);
+  });
+
+  chosen = userAnswers.join(",");
+
+  correctLetter = q.answer.join(",");
+
+}else{
+
+  // ===== Handle MCQ questions =====
+  const checked = document.querySelector(`input[name="${q.id}"]:checked`);
+  chosen = checked ? checked.value : null;
+  correctLetter = getCorrectLetter(q);
+
+}
+
+
+
+
+
+    let marks = 0;
+    let resultText = "";
+
+if (chosen === null || chosen === "") {
+      marks = 0;
+      resultText = "⚪ Not Attempted / I Don’t Know (0)";
+    } else if (chosen === correctLetter) {
+      marks = 4;
+      resultText = "✅ Correct (+4)";
+    } else {
+      marks = -1;
+      resultText = "❌ Incorrect (-1)";
+    }
+
+    totalMarks += marks > 0 ? marks : 0;
+    negativeMarks += marks < 0 ? marks : 0;
+
+    let solutionStepsHTML = '';
+    if (q.solution_steps && Array.isArray(q.solution_steps) && q.solution_steps.length > 0) {
+      solutionStepsHTML = '<ul style="margin-top:5px;">' +
+        q.solution_steps.map(step => `<li>${step}</li>`).join('') +
+        '</ul>';
+    }
+
+    detailHTML += `
+      <tr>
+        <td>${index + 1}</td>
+        <td>${q.text || q.question}${renderDiagram(q)}</td>
+        <td>${chosen || 'Not Answered'}</td>
+        <td>${correctLetter}</td>
+        <td>${resultText}</td>
+        <td>${q.solution || ''}${solutionStepsHTML}</td>
+        <td>${marks}</td>
+      </tr>`;
+  });
+
+  const finalScore = totalMarks + negativeMarks;
+
+  document.getElementById('scoreText').textContent = `${student}, here is your result:`;
+  document.getElementById('scoreDetails').innerHTML = detailHTML;
+
+  const summaryHTML = `
+    <div style="margin-top:20px; font-weight:bold;">
+      <p>Total Marks (Possible): ${possibleMarks}</p>
+      <p>Total Marks (Correct Answers): ${totalMarks}</p>
+      <p>Negative Marks (Wrong Answers): ${negativeMarks}</p>
+      <p>Final Score: ${finalScore}</p>
+    </div>
+  `;
+  document.getElementById('scorecard').insertAdjacentHTML('beforeend', summaryHTML);
+
+  document.getElementById('scorecard').style.display = 'block';
+  document.getElementById('printScoreBtn').style.display = 'inline-block';
+  document.getElementById('shareWhatsappBtn').style.display = 'inline-block';
+
+  if (window.MathJax && typeof MathJax.typesetPromise === 'function') MathJax.typesetPromise();
+}
+
+
+
+
+
+
+function printQuestions() { printMode = "questions"; window.print(); }
+function printScorecard() { document.getElementById("studentPrintName").innerText = student; document.getElementById("examDateTime").innerText = "Exam Date & Time: " + examDateTime; printMode = "scorecard"; window.print(); }
+
+window.addEventListener('beforeprint', () => {
+  if (printMode === "questions") { document.querySelector("#questions-container").style.display = "block"; document.querySelector("#scorecard").style.display = "none"; document.querySelector("#logo").style.display = "none"; document.querySelector("#name-container").style.display = "none"; document.querySelector("#timer").style.display = "none"; document.querySelector("#studentPrintName").style.display = "none"; document.querySelector("#examDateTime").style.display = "none"; }
+  if (printMode === "scorecard") { document.querySelector("#questions-container").style.display = "none"; document.querySelector("#scorecard").style.display = "block"; document.querySelector("#logo").style.display = "block"; document.querySelector("#name-container").style.display = "none"; document.querySelector("#studentPrintName").style.display = "block"; document.querySelector("#examDateTime").style.display = "block"; }
+});
+window.addEventListener('afterprint', () => { document.querySelector("#questions-container").style.display = ""; document.querySelector("#scorecard").style.display = ""; document.querySelector("#logo").style.display = ""; document.querySelector("#name-container").style.display = ""; document.querySelector("#timer").style.display = ""; document.querySelector("#studentPrintName").style.display = "none"; document.querySelector("#examDateTime").style.display = "none"; });
+
+
+
+
+document.getElementById("shareWhatsappBtn").addEventListener("click", function () {
+  const whatsappNumber = "916003582005";
+
+  if (!student) {
+    alert("Please complete the quiz first.");
+    return;
+  }
+
+  const scoreText = document.getElementById('scoreText').innerText || "Result not available";
+
+  let totalMarks = 0;
+  let negativeMarks = 0;
+  let possibleMarks = Q.length * 4;
+
+  let details = "";
+
+  Q.forEach((q, i) => {
+    const qNum = i + 1;
+    const checked = document.querySelector(`input[name="${q.id}"]:checked`);
+    let userAns = checked ? checked.value : null;
+
+
+
+
+
+const correctAns = getCorrectLetter(q);
+
+
+
+    let marks = 0;
+    let resultText = "";
+
+    if (userAns === null) {
+      marks = 0;
+      resultText = "⚪ Not Attempted / I Don’t Know (0)";
+      userAns = "Not Answered";
+    } else if (userAns === correctAns) {
+      marks = 4;
+      resultText = "✅ Correct (+4)";
+    } else {
+      marks = -1;
+      resultText = "❌ Incorrect (-1)";
+    }
+
+    totalMarks += marks > 0 ? marks : 0;
+    negativeMarks += marks < 0 ? marks : 0;
+
+    details += `Q${qNum} → ${resultText} (Your Ans: ${userAns} | Correct: ${correctAns})\n`;
+  });
+
+  const finalScore = totalMarks + negativeMarks;
+
+  const message = `Sir, I have shared my Test Result for checking. Thank you!\n\n📘 Quiz Title: ${quizTitle}\n👤 Student: ${student}\n\n${scoreText}\n\n📊 Summary:\n✔ Total Marks (Possible): ${possibleMarks}\n✔ Total Marks (Correct Answers): ${totalMarks}\n✔ Negative Marks (Wrong Answers): ${negativeMarks}\n✔ Final Score: ${finalScore}\n\nDetails:\n${details}`;
+
+  const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+  window.open(waUrl, "_blank");
+});
+
+
+const reportBtn = document.getElementById("reportBtn");
+const reportModal = document.getElementById("reportModal");
+const sendReport = document.getElementById("sendReport");
+const closeReport = document.getElementById("closeReport");
+const reportMsg = document.getElementById("reportMsg");
+
+reportBtn.onclick = () => { reportModal.style.display = "block"; };
+closeReport.onclick = () => { reportModal.style.display = "none"; reportMsg.value = ""; };
+sendReport.onclick = () => {
+  const msg = reportMsg.value.trim();
+  if (!msg) { alert("Please write your message before sending."); return; }
+  const whatsappNumber = "916003582005";
+  const message = `⚠️ Reported Mistake\n\n📘 Quiz Title: ${quizTitle}\n👤 Student: ${student || "Anonymous"}\n\n📝 Message:\n${msg}`;
+  const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+  window.open(waUrl, "_blank");
+  reportModal.style.display = "none";
+  reportMsg.value = "";
+};
+</script>
+  <script src="https://gurulinkindia-jpg.github.io/Complete-Study-Materials/g10-practice-result-bridge.js?v=20260904" defer></script>
+</body>
+</html>
