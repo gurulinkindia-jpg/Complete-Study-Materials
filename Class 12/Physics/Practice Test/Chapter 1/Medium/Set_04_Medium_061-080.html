@@ -645,6 +645,45 @@ answerSheetButton.addEventListener('click', async () => {
 });
 
 const PDFJS_WORKER = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+const PDFJS_BACKUP = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/';
+let pdfReaderPromise;
+
+function loadPdfReader(){
+  if (window.pdfjsLib) {
+    window.pdfjsLib.GlobalWorkerOptions.workerSrc ||= PDFJS_WORKER;
+    return Promise.resolve(window.pdfjsLib);
+  }
+  pdfReaderPromise ||= new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = PDFJS_BACKUP + 'pdf.min.js';
+    script.onload = () => {
+      if (!window.pdfjsLib) {
+        reject(new Error('The PDF reader did not initialize'));
+        return;
+      }
+      window.pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS_BACKUP + 'pdf.worker.min.js';
+      resolve(window.pdfjsLib);
+    };
+    script.onerror = () => reject(new Error('The PDF reader could not be loaded'));
+    document.head.append(script);
+  }).catch(error => {
+    pdfReaderPromise = undefined;
+    throw error;
+  });
+  return pdfReaderPromise;
+}
+
+async function fetchPdfBytes(url) {
+  for (const cache of ['default', 'reload']) {
+    try {
+      const response = await fetch(url, { cache, signal: AbortSignal.timeout(12000) });
+      if (!response.ok) throw new Error('PDF request returned HTTP ' + response.status);
+      return new Uint8Array(await response.arrayBuffer());
+    } catch (error) {
+      if (cache === 'reload') throw error;
+    }
+  }
+}
 const pdfViewStates = new WeakMap();
 const PDF_MIN_ZOOM = 0.75;
 const PDF_MAX_ZOOM = 3;
@@ -668,7 +707,18 @@ function showPdfError(state, error){
   if(pdfViewStates.get(state.host) !== state) return;
   console.error('Protected PDF render failed:', error);
   removePdfToolbar(state);
-  state.host.innerHTML = '<div class="protected-pdf-status">The PDF could not be displayed. Please check the file URL and internet connection.</div>';
+  const status = document.createElement('div');
+  status.className = 'protected-pdf-status';
+  status.setAttribute('role', 'status');
+  const message = document.createElement('p');
+  message.textContent = 'The PDF could not be displayed.';
+  const retry = document.createElement('button');
+  retry.type = 'button';
+  retry.className = 'btn primary';
+  retry.textContent = 'Retry PDF';
+  retry.addEventListener('click', () => renderProtectedPdf(state.url, state.host));
+  status.append(message, retry);
+  state.host.replaceChildren(status);
 }
 
 function applyPdfZoom(state, nextZoom){
@@ -866,12 +916,9 @@ async function renderProtectedPdf(url, host){
   host.innerHTML = '<div class="protected-pdf-status">Loading protected PDF…</div>';
 
   try{
-    if(!window.pdfjsLib){
-      throw new Error('PDF reader library could not be loaded. Check the internet connection.');
-    }
-
-    pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS_WORKER;
-    state.pdf = await pdfjsLib.getDocument({url}).promise;
+    const [reader, data] = await Promise.all([loadPdfReader(), fetchPdfBytes(url)]);
+    if (pdfViewStates.get(host) !== state) return;
+    state.pdf = await reader.getDocument({data, isEvalSupported:false}).promise;
     await drawProtectedPdf(state);
   }catch(error){
     showPdfError(state, error);
