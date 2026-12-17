@@ -18,6 +18,8 @@
     /* ↓↓↓ Smaller Logo Title ↓↓↓ */
     h1{font-size:15px;margin:0;display:flex;gap:10px;align-items:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:60vw;}
     h1 span.logo{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;overflow:hidden;}
+    h1 span.logo button{display:grid;place-items:center;width:100%;height:100%;border:0;padding:0;background:none;cursor:pointer}
+    h1 span.logo button:focus-visible{outline:2px solid var(--ring);outline-offset:-2px}
     h1 span.logo img{width:100%;height:100%;object-fit:contain;}
 
     .controls{display:flex;gap:10px;align-items:center;flex-wrap:nowrap;}
@@ -512,9 +514,9 @@ main.solutionMode #scorePanel{grid-column:1/-1;margin-top:20px;}
     <div class="wrap">
       <h1>
   <span class="logo">
-    <a href="https://drive.google.com/uc?export=view&id=1-dDr5ZRq-GcFVilGEt-S9VthYwRz62Mh" target="_blank" rel="noopener">
-      <img src="https://learn.g10educationalplatformindia.co.in/g10-logo.png" alt="Logo">
-    </a>
+    <button type="button" id="downloadAnswerSheet" aria-label="Download this set’s answer sheet" title="Download this set’s answer sheet">
+      <img src="https://learn.g10educationalplatformindia.co.in/g10-logo.png" alt="">
+    </button>
   </span>
 
 
@@ -617,6 +619,30 @@ main.solutionMode #scorePanel{grid-column:1/-1;margin-top:20px;}
 
 
     const $=id=>document.getElementById(id);
+
+const answerSheetButton = $('downloadAnswerSheet');
+answerSheetButton.addEventListener('click', async () => {
+  answerSheetButton.disabled = true;
+  try {
+    const response = await fetch(config.solutionUrl);
+    if (!response.ok) throw new Error('Answer sheet request failed');
+    const pdf = await response.blob();
+    if (pdf.type !== 'application/pdf') throw new Error('Answer sheet is not a PDF');
+    const objectUrl = URL.createObjectURL(pdf);
+    const link = document.createElement('a');
+    link.href = objectUrl;
+    link.download = new URL(config.solutionUrl).pathname.split('/').pop();
+    document.body.append(link);
+    link.click();
+    link.remove();
+    window.setTimeout(() => URL.revokeObjectURL(objectUrl), 30000);
+  } catch (error) {
+    console.error('Answer sheet download failed', error);
+    window.alert('The answer sheet could not be downloaded. Please try again.');
+  } finally {
+    answerSheetButton.disabled = false;
+  }
+});
 
 const PDFJS_WORKER = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
 const pdfViewStates = new WeakMap();
