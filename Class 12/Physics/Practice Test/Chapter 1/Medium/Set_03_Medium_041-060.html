@@ -111,6 +111,7 @@ main.scoreMode {
     .panel .content{padding:12px 14px}
     .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
     .card{background:#0b1220;border:1px solid #1f2937;border-radius:10px;padding:6px;font-size:13px}
+    .review-note{margin:4px 0 0;color:var(--muted);line-height:1.4}
     .qhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;font-size:12px}
     .choices{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
     .choice{position:relative;}
@@ -499,7 +500,7 @@ main.solutionMode #scorePanel{grid-column:1/-1;margin-top:20px;}
 
     <h2>Electric Charges and Fields - Medium Set 03</h2>
     <p>Questions 41-60 · 18 scored · 60 minutes</p>
-    <p>Questions 49, 51 are for review and have no OMR answer fields.</p>
+    <p>Questions 49, 51 are under review and do not affect your score.</p>
     <input id="studentName" type="text" placeholder="Student Name" />
     <button class="btn primary" id="startBtn">Start Test</button>
     <p id="errorMsg" style="color:#ef4444;font-size:13px;display:none;">Please enter your name</p>
@@ -585,6 +586,7 @@ main.solutionMode #scorePanel{grid-column:1/-1;margin-top:20px;}
     59,
     60
   ],
+  "reviewQuestionNumbers": [49, 51],
   "answerKey": {
     "41": "C",
     "42": "B",
@@ -933,7 +935,7 @@ function initTest(){
 
   }
 
-  renderOMR(config.questionNumbers);
+  renderOMR();
 
 }
 
@@ -942,11 +944,16 @@ function initTest(){
       return `<div class="choice"><input type="${type}" name="q${q}" id="q${q}_${l}" value="${l}"><label for="q${q}_${l}">${l}</label></div>`;
     }
 
-    function renderOMR(questionNumbers){
+    function renderOMR(){
       const g=$('omrGrid');
       g.innerHTML='';
       const L=['A','B','C','D','N']; // includes N for Not Attempted
+      const questionNumbers = [...config.questionNumbers, ...config.reviewQuestionNumbers].sort((a, b) => a - b);
       for (const q of questionNumbers) {
+        if (config.reviewQuestionNumbers.includes(q)) {
+          g.innerHTML += `<div class="card"><div class="qhead"><strong>Q${q}</strong></div><p class="review-note">This question is under review and does not affect your score.</p></div>`;
+          continue;
+        }
         const rawKey=(config.answerKey[q]||'').toString().replace(/\s+/g,'').toUpperCase();
         const keyLen = rawKey.length;
         const type = keyLen > 1 ? 'checkbox' : 'radio';
